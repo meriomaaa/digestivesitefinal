@@ -1,0 +1,4029 @@
+{
+  "subject": "biochemistry",
+  "subjectTitle": "Biochemistry",
+  "subjectTitleFr": "Biochimie",
+  "subjectTitleEn": "Biochemistry",
+  "examQuestionCount": 15,
+  "lessons": [
+    {
+      "id": "biochemistry_lesson1",
+      "title": "الفيتامينات",
+      "titleFr": "Les vitamines",
+      "titleEn": "Vitamins",
+      "questions": [
+        {
+          "id": "biochemistry_q2",
+          "question": "",
+          "questionFr": "Laquelle de ces molécules n'est pas une vitamine ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'Aneurine",
+            "Le ßcarotène",
+            "Phytoménadione",
+            "Avidine",
+            "Acide folique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "الأفيدين بروتين سكري يرتبط بالبيوتين ويعطّل امتصاصه وليس فيتامينًا.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'avidine (protéine du blanc d'œuf cru) forme un complexe insoluble avec la biotine et empêche son absorption"
+        },
+        {
+          "id": "biochemistry_q3",
+          "question": "",
+          "questionFr": "Parmi les affirmations relatives aux vitamines du groupe B, laquelle est Inexacte ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La pyridoxine est impliquée dans les réactions de transamination.",
+            "La vitamine B1 participe aux réactions de décarboxylation des acides a-cétoniques.",
+            "Des groupements méthyl peuvent être transférés par l'acide folique.",
+            "Le méthotrexate est un activateur de la folate réductase",
+            "Le foie est le site principal de stockage de la vitamine B12"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "الميثوتريكسات مثبط تنافسي لإنزيم الديهيدروفولات ريدوكتاز وليس منشطًا.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le méthotrexate est un analogue structural et un inhibiteur compétitif puissant de la dihydrofolate réductase"
+        },
+        {
+          "id": "biochemistry_q4",
+          "question": "",
+          "questionFr": "Concernant les vitamines, quelle proposition est exacte ?\n1. Une carence sévère en vitamine PP provoque le Béribéri\n2. L'absorption de la vitamine K se fait en présence de sels biliaires\n3. Les besoins en acide pantothénique sont facilement couverts par l'alimentation\n4. La thiamine peut être synthétisée à partir de l'acide aminé Tyrosine",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1,2",
+            "1,3",
+            "1,4",
+            "2,3",
+            "3,4"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "نقص فيتامين PP يسبب البلاغرا وليس البري بري، وامتصاص الفيتامينات الذائبة في الدهون يتطلب الأملاح الصفراوية.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Carence en Vit B3 : la pellagre"
+        },
+        {
+          "id": "biochemistry_q5",
+          "question": "",
+          "questionFr": "A propos des vitamines, cocher la proposition exacte :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Ce sont des substances minérales sans valeur énergétique, et que l'homme ne peut synthétiser en quantité suffisante",
+            "Aucune vitamine hydrosoluble n'est stockée dans l'organisme",
+            "Elles proviennent toujours de l'alimentation",
+            "Il y a 13 vitamines hydrosolubles",
+            "Les propositions A, B, C et D sont fausses"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الفيتامينات مواد عضوية وليست معدنية، وفيتامين B12 يُخزَّن في الكبد، وعدد الفيتامينات الذائبة في الماء 9 وليس 13.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Ce sont des substances organiques, de faible poids moléculaire sans valeur énergétique"
+        },
+        {
+          "id": "biochemistry_q7",
+          "question": "",
+          "questionFr": "Parmi les substances suivantes, une seule joue un rôle important dans la formation de résidus Y-carboxyglutamiques, de laquelle s'agit-il ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La vit A",
+            "La vit E",
+            "La vit D",
+            "L'acide ascorbique",
+            "La vit K"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "فيتامين K تميم إنزيمي لإنزيم الكربوكسيلاز المسؤول عن كربكسلة حمض الغلوتاميك إلى γ-carboxyglutamate.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "cofacteur de la coagulation : vit K"
+        },
+        {
+          "id": "biochemistry_q8",
+          "question": "",
+          "questionFr": "La carence en vitamine B9 augmente le risque de : cocher la proposition exacte :\n1- De développer un cancer du poumon\n2- Chez la femme enceinte de malformation du tube neural\n3- D'installation d'une hypohomocystéinémie\n4- D'avoir le scorbut\n5- De développer un ralentissement de l'hématopoïèse",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1,2",
+            "2,3",
+            "2,4",
+            "2,5",
+            "3,5"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "نقص الفولات يؤدي إلى تشوهات الأنبوب العصبي وفقر دم ناتج عن بطء تكوّن الدم، مع ارتفاع الهوموسيستين وليس انخفاضه.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "risque de spina bifida (malformation du tube neural) chez le fœtus"
+        },
+        {
+          "id": "biochemistry_q10",
+          "question": "",
+          "questionFr": "Un individu qui se nourrit exclusivement de protéines d'origine animale peut développer une carence vitaminique, de laquelle s'agit-il ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Vit A",
+            "Acide ascorbique",
+            "Cobalamine",
+            "Thiamine",
+            "La Niacine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "فيتامين C مصدره النباتات والخضار والفواكه الطازجة وينعدم في اللحوم.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La vitamine C est apportée exclusivement par les végétaux frais (fruits et légumes), elle est absente des aliments d'origine animale"
+        },
+        {
+          "id": "biochemistry_q11",
+          "question": "",
+          "questionFr": "Le critère de classification des vitamines est:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le poids moléculaire.",
+            "Le point de fusion.",
+            "La solubilité",
+            "Le pouvoir rotatoire",
+            "L'indice de réfraction"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Classification selon leur solubilité : Vitamines liposolubles (A, D, E, K) et Vitamines hydrosolubles (groupe B et vitamine C)"
+        },
+        {
+          "id": "biochemistry_q12",
+          "question": "",
+          "questionFr": "Les vitamines liposolubles sont :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "A, D, E, K",
+            "A, K, C, E, D.",
+            "A, K, B12, C, E",
+            "A, D, F, B6, K.",
+            "A, D, F, K, C"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Les vitamines liposolubles sont au nombre de 4 : Vitamine A, Vitamine D, Vitamine E, Vitamine K"
+        },
+        {
+          "id": "biochemistry_q13",
+          "question": "",
+          "questionFr": "Le site d'absorption de la vitamine B12 est:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Duodénum",
+            "Jéjunum",
+            "Iléon",
+            "Côlon",
+            "Duodénum et jéjunum"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "maximale au niveau du jéjunum, minimale au niveau de l'iléon à l'exception de la vit C et la vitB12 (absorption iléale+++)"
+        },
+        {
+          "id": "biochemistry_q14",
+          "question": "",
+          "questionFr": "La principale source de la vitamine B1:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Les huîtres",
+            "La levure de bière",
+            "La banane",
+            "Les épinards",
+            "Le foie de boeuf"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Sources alimentaires : La levure de bière est la source la plus riche en thiamine (vitamine B1) ainsi que les céréales complètes"
+        },
+        {
+          "id": "biochemistry_q15",
+          "question": "",
+          "questionFr": "Le précurseur de NAD et NADP est:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La vitamine B1.",
+            "La vitamine B2.",
+            "La vitamine B3.",
+            "La vitamine B6.",
+            "La vitamine B9."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Vitamine B3 (PP) ou Niacine [...] Formes actives coenzymatiques : NAD+ et NADP+"
+        },
+        {
+          "id": "biochemistry_q16",
+          "question": "",
+          "questionFr": "Une carence en vitamine K provoque:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des troubles neurologiques.",
+            "Des troubles digestifs.",
+            "Une coagulation intra-vasculaire.",
+            "Le scorbut.",
+            "Des hémorragies."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "فيتامين K ضروري لتصنيع عوامل التخثر (II, VII, IX, X) ونقصه يؤدي إلى متلازمة نزفية.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "cofacteur de la coagulation : vit K"
+        },
+        {
+          "id": "biochemistry_q17",
+          "question": "",
+          "questionFr": "L'hydroxylation de la vitamine D en position 1 se fait au niveau de:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'intestin",
+            "Le pancréas",
+            "Le foie",
+            "Le rein",
+            "Le cœur"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La 25-hydroxycholécalciférol subit une seconde hydroxylation en position 1 au niveau du rein par la 1-alpha-hydroxylase pour former la forme active : le calcitriol (1,25-(OH)2-D3)"
+        },
+        {
+          "id": "biochemistry_q27",
+          "question": "",
+          "questionFr": "Laquelle de ces protéines n'est pas impliquée dans le métabolisme du cuivre ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Les métallothionéines",
+            "La DCT1",
+            "La CTR1",
+            "La superoxyde dismutase a cuivre et a zinc",
+            "La carboxylase a biotine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "كربوكسيلاز البيوتين لا علاقة لها بالنحاس.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "C'est un groupement prosthétique des carboxylases [...] Elle fixe réversiblement une molécule de CO2"
+        },
+        {
+          "id": "biochemistry_q28",
+          "question": "",
+          "questionFr": "A propos du tétrahydrofolate ; cocher la proposition exacte :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Ses besoins journaliers sont couverts par l'alimentation végétale",
+            "Il possède de l'acide para aminobenzoïque qui est synthétisé par les bactéries intestinales",
+            "C'est un donneur de méthylène pour la synthèse des bases nucléotidiques",
+            "Sa carence entraîne une hypo homocystéinémie",
+            "Le méthotrexate inhibe sa formation en inhibant la folate oxydase"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le THF intervient comme transporteur et donneur d'unités monocarbonées (méthylène, méthyle, formyle) indispensables à la synthèse des purines et de la thymine (bases nucléotidiques de l'ADN)"
+        },
+        {
+          "id": "biochemistry_q30",
+          "question": "",
+          "questionFr": "Le tocophérol: quelle est la combinaison exacte ?\n1. Empêche l'agglutination des plaquettes sanguines\n2. A un effet antioxydant puissant\n3. C'est une vitamine qui est stockée au niveau cytoplasmique des cellules adipeuses\n4. Le bêtatocophérol est la forme la plus biologiquement active\n5. Le B-tocophérol et le Y-tocophérol possèdent 7 groupements CH3 (Me) dans leur structure",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1,2,3",
+            "1,2,4",
+            "1,2,5",
+            "2,3,5",
+            "2,4,5"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "ألفا توكوفيرول هو الشكل الأكثر نشاطًا وليس بيتا؛ وهو مضاد أكسدة ويمنع تراكم الصفائح.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'alpha-tocophérol est la forme la plus active biologiquement"
+        },
+        {
+          "id": "biochemistry_q31",
+          "question": "",
+          "questionFr": "Les vitamines liposolubles; cocher la proposition fausse :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Elles sont contenues uniquement dans les aliments d'origine animale",
+            "Elles sont véhiculées dans le sang par les chylomicrons et des protéines spécifiques",
+            "Elles peuvent être fabriquées par la flore bactérienne intestinale",
+            "Les vitamines A et D ont des fonctions hormonales",
+            "Les coumarines ont des propriétés antivitamine K"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "توجد الفيتامينات الذائبة في الدهون أيضًا في النباتات (الكاروتين، فيتامين E في الزيوت النباتية، فيتامين K1 في الخضار الورقية).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La vitamine E est abondante dans les huiles végétales [...] Vitamine K1 dans les légumes verts"
+        },
+        {
+          "id": "biochemistry_q32",
+          "question": "",
+          "questionFr": "A propos des vitamines, cochez la proposition fausse :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Les vitamines sont, par définition, indispensables à la vie.",
+            "Les surplus de vitamines dans le corps sont rares",
+            "Les vitamines n'interviennent pas dans les réactions enzymatiques.",
+            "La biotine est à l'origine du transport du CO2.",
+            "Les vitamines sont thermostables à l'exception de la vitamine C qui est dénaturée à 100°C"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Fonction co-enzymatique : plusieurs vitamines sont les précurseurs de plusieurs enzymes du métabolisme (glucides, lipides, aa et protéines)"
+        },
+        {
+          "id": "biochemistry_q33",
+          "question": "",
+          "questionFr": "Un apport insuffisant en vitamine D entraîne : (cocher la proposition fausse)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Une fragilité osseuse",
+            "Un rachitisme",
+            "Une ostéomalacie",
+            "Déformations osseuses",
+            "Un dysfonctionnement de la 25 hydroxylase hépatique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "نقص الوارد الغذائي يسبب الكساح وتلين العظام، لكنه لا يعطّل الإنزيم الكبدي نفسه.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La carence entraîne le rachitisme chez l'enfant et l'ostéomalacie chez l'adulte avec fragilité et déformations osseuses"
+        },
+        {
+          "id": "biochemistry_q34",
+          "question": "",
+          "questionFr": "Parmi les affirmations relatives aux vitamines du groupe B, laquelle est inexacte ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La pyridoxine est impliquée dans les réactions de transamination.",
+            "La vitamine B1 participe aux réactions de décarboxylation des acides a-cétoniques.",
+            "L'acide folique permet la synthèse de la méthionine à partir de l'homocystéine",
+            "Le méthotrexate est un activateur de la dihydrofolate réductase",
+            "La cobalamine intervient dans la synthèse de la myéline"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "الميثوتريكسات مثبط قوي لإنزيم الديهيدروفولات ريدوكتاز وليس منشطًا.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le méthotrexate [...] est un puissant inhibiteur de la dihydrofolate réductase"
+        },
+        {
+          "id": "biochemistry_q35",
+          "question": "",
+          "questionFr": "La vitamine B12 : cocher la ou les propositions exactes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "C'est le cofacteur de la méthionine synthétase",
+            "Elle est déficitaire chez une personne dont le régime est végétarien",
+            "Sa carence entraîne une atteinte neurologique.",
+            "Sa synthèse au niveau intestinal nécessite la présence du facteur intrinsèque.",
+            "Elle peut être excrétée par la bile et retourner au foie par la veine porte"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "العبارات A و B و C و E صحيحة؛ العبارة D خاطئة لأن العامل الداخلي مخصص للامتصاص وليس للتصنيع. (إجابة متعددة: A,B,C,E)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "coenzyme de la méthionine synthase"
+        },
+        {
+          "id": "biochemistry_q36",
+          "question": "",
+          "questionFr": "A propos de la vitamine C, cocher la ou les propositions exactes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Elle peut être synthétisée à partir de l'acide ascorbique",
+            "Sa forme active a une fonction cétone sur le carbone 5",
+            "Elle intervient dans la formation des acides biliaires",
+            "Son absorption intestinale est majoritairement iléale",
+            "Elle est éliminée par voie rénale"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "العبارات C و D و E صحيحة. (إجابة متعددة: C,D,E)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "à l'exception de la vit C et la vitB12 (absorption iléale+++)"
+        },
+        {
+          "id": "biochemistry_q37",
+          "question": "",
+          "questionFr": "Concernant les carences vitaminiques: cocher la ou les propositions exactes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le déficit en vit B2 entraîne des lésions des muqueuses buccales",
+            "Le déficit en vit B6 entraîne l'hyperhomocystéinémie",
+            "Le déficit en rétinol entraîne la cécité",
+            "Déficit en vit B5 se voit dans les cas de malnutrition sévère",
+            "Le déficit en thiamine entraîne la pellagre"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "العبارات A و B و C و D صحيحة؛ E خاطئة لأن نقص الثيامين يسبب البري بري. (إجابة متعددة: A,B,C,D)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Carence en Vit B2 : lésions de la peau et des muqueuses (lèvres crevassées)"
+        },
+        {
+          "id": "biochemistry_q38",
+          "question": "",
+          "questionFr": "Les vitamines qui peuvent être synthétisées par la flore intestinale sont : cocher la ou les propositions inexactes:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'acide folique",
+            "L'acide pantothénique",
+            "La riboflavine",
+            "La Biotine",
+            "L'aneurine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الثيامين (B1) لا تصنعه الفلورا المعوية ويجب تأمينه كليًا من الغذاء.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": null
+        },
+        {
+          "id": "biochemistry_q39",
+          "question": "",
+          "questionFr": "En ce qui concerne l'acide folique, cocher la ou les propositions exactes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "C'est une vitamine liposoluble",
+            "Il contient de l'aspartate dans sa structure",
+            "C'est une substance sans valeur énergétique",
+            "C'est un donneur de groupement méthyl pour la synthèse des bases nucléotidiques",
+            "Son absorption se fait au niveau du jéjunum proximal"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "العبارات C و D و E صحيحة؛ بنيته تحتوي على الغلوتامات وليس الأسبارتات. (إجابة متعددة: C,D,E)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "formé d'un noyau ptéridine, de l'acide para-amino benzoïque et de glutamate"
+        },
+        {
+          "id": "biochemistry_q41",
+          "question": "",
+          "questionFr": "Chez un individu qui se nourrit exclusivement de protéines d'origine animale, il se peut qu'il développera une carence vitaminique, laquelle :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'acide pantothénique",
+            "La thiamine",
+            "L'acide ascorbique",
+            "La niacine",
+            "La cobalamine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La vitamine C est exclusivement apportée par les végétaux frais [...] elle est absente des aliments d'origine animale"
+        },
+        {
+          "id": "biochemistry_q44",
+          "question": "",
+          "questionFr": "Parmi les affirmations suivantes relatives aux vitamines du groupe B, laquelle est exacte ?\n1. Le foie est le site principal de stockage de la vitamine B12\n2. Le méthotrexate est inhibiteur de la thymidylate synthase\n3. Des groupements formyl peuvent être transférés par l'acide folique\n4. La vitamine B1 participe aux réactions de décarboxylation des acides a-cétoniques\n5. La pyridoxine est impliquée dans les réactions de désamination",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1,2,3,4,5",
+            "1,2,3,4",
+            "1,3,4,5",
+            "1,3,4",
+            "1,2,4"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "الميثوتريكسات يثبط الديهيدروفولات ريدوكتاز وليس الثيميديلات سينثاز مباشرة.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le foie est le réservoir majeur de la vitamine B12"
+        },
+        {
+          "id": "biochemistry_q45",
+          "question": "",
+          "questionFr": "Cocher la proposition exacte parmi les suivantes :\n1. La vitamine C est indispensable à la formation du collagène\n2. La vitamine B2 donne naissance à des cofacteurs nécessaires à l'action de déshydrogénase\n3. Une carence en vitamine B6 conduit à des troubles hémorragiques\n4. La forme active de la vitamine B1 joue un rôle dans la transmission de l'influx nerveux\n5. Une carence en vitamine B12 peut apparaître en cas de régime végétarien total",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1,2,3,4",
+            "1,2,4,5",
+            "1,2,4",
+            "1,2,5",
+            "2,3,5"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "النزف سببه نقص فيتامين K وليس B6.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "indispensable à la synthèse du collagène"
+        },
+        {
+          "id": "biochemistry_q46",
+          "question": "",
+          "questionFr": "Les symptômes de carence en thiamine sont représentés par les propositions suivantes sauf une, laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Asthénie",
+            "Des signes neurologiques",
+            "Atteinte cardiaque",
+            "Perte de mémoire",
+            "Infertilité"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le béribéri se caractérise par : asthénie, anorexie, troubles neurologiques périphériques (polynévrite), insuffisance cardiaque, et encéphalopathie de Wernicke (troubles de la mémoire)"
+        },
+        {
+          "id": "biochemistry_q47",
+          "question": "",
+          "questionFr": "A propos du ß-carotène, quelle est la proposition inexacte ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Il est scindé en 2 molécules de vit A dans le foie",
+            "Il est retrouvé dans les fruits secs",
+            "Il circule sous forme liée au RBP dans le sang",
+            "La vit A stimule la synthèse du collagène des os",
+            "Un déficit sévère en vit A provoque la cécité"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "الريتينول الحر هو الذي يرتبط بـ RBP، أما البيتاكاروتين فينتقل عبر البروتينات الشحمية.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le rétinol est transporté dans le plasma lié à la RBP (Retinol Binding Protein)"
+        },
+        {
+          "id": "biochemistry_q48",
+          "question": "",
+          "questionFr": "Quelle est la vitamine qui a un noyau imidazole dans sa structure ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Vitamine B9",
+            "Biotine",
+            "Vitamine B12",
+            "Acide folique",
+            "Vitamine C"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Sa structure est complexe, elle est formée d'un noyau imidazole, d'un noyau thiophène et d'une chaîne latérale à COOH terminal libre"
+        },
+        {
+          "id": "biochemistry_q50",
+          "question": "",
+          "questionFr": "Le déficit en vitamine K peut se manifester au cours de l'une des circonstances suivantes, laquelle :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Absence totale de viandes dans le régime alimentaire",
+            "Développement important de la flore bactérienne intestinale",
+            "Hypercholestérolémie",
+            "Administration de Coumarine pour prévenir l'apparition de thromboses veineuses",
+            "Surcharge alimentaire en légumes verts"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Les dérivés de la coumarine sont des antivitamines K qui inhibent la régénération de la forme active de la vitamine K et provoquent un déficit fonctionnel"
+        },
+        {
+          "id": "biochemistry_q51",
+          "question": "",
+          "questionFr": "La carence en vitamine B9 augmente le risque de : cocher la proposition exacte :\n1- de développer un cancer du poumon\n2- de malformation du tube neural chez la femme enceinte\n3- de maladie cardiovasculaire",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Seule la proposition 2 est exacte",
+            "Les propositions 1 et 2 sont exactes",
+            "Toutes les propositions sont exactes",
+            "Les propositions 3 et 4 sont exactes",
+            "Les propositions 2 et 3 sont exactes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "نقص الفولات يسبب تشوهات الأنبوب العصبي ويرفع الهوموسيستين وهو عامل خطر قلبي وعائي.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'élévation de l'homocystéine (hyperhomocystéinémie) consécutive au déficit en folates constitue un facteur de risque cardiovasculaire majeur"
+        },
+        {
+          "id": "biochemistry_q52",
+          "question": "",
+          "questionFr": "A propos de la vitamine C, quelle est la proposition inexacte :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La cuisson des aliments la détruit",
+            "Sa forme active nécessite le départ de H2 de sa molécule",
+            "Facilite l'absorption intestinale du fer en le réduisant",
+            "Intervient dans la synthèse des acides biliaires",
+            "C'est un antioxydant qui peut être synthétisé dans l'organisme"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الإنسان لا يستطيع تصنيع فيتامين C بكمية كافية فيجب تأمينه من الغذاء.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "l'homme ne peut synthétiser en quantité suffisante, donc elles doivent être apportées par l'alimentation"
+        },
+        {
+          "id": "biochemistry_q53",
+          "question": "",
+          "questionFr": "Concernant la vitamine B12, cocher la proposition exacte :\n1- elle est également appelée Transcobalamine\n2- elle est stockée dans le foie\n3- elle est diminuée dans le sang en cas d'atrophie villositaire\n4- permet la régénération du Tétrahydrofolate (THF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Toutes ces propositions sont exactes",
+            "les réponses 1,2 et 3 sont exactes",
+            "les propositions 2,3 et 4 sont exactes",
+            "les propositions 2 et 3 sont exactes",
+            "les propositions 1,3 et 4 sont exactes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "الترانسكوبالامين بروتين نقل في الدم وليس اسم الفيتامين نفسه.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "régénération du THF à partir du N5-méthyl-THF"
+        },
+        {
+          "id": "biochemistry_q54",
+          "question": "",
+          "questionFr": "Un composé est formé des éléments suivants: l'acide glutamique, de l'acide paraaminobenzoïque et d'un noyau ptéridine, duquel s'agit-il?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Riboflavine",
+            "vitamine PP",
+            "folate",
+            "vitamine B1",
+            "aucun composé parmi les 4 cités"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "De structure complexe, il est formé d'un noyau ptéridine, de l'acide para-amino benzoïque et de glutamate"
+        },
+        {
+          "id": "biochemistry_q55",
+          "question": "",
+          "questionFr": "Concernant les vitamines, cocher la proposition inexacte :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "une maladie hépatique entraîne un déficit en vitamine A",
+            "le risque d'hypervitaminose ne concerne pas les vitamines liposolubles",
+            "les vitamines liposolubles arrivent aux tissus périphériques grâce aux chylomicrons",
+            "l'Avidine empêche l'absorption intestinale de la vitamine B8",
+            "la vitamine K est le cofacteur des enzymes permettant l'activation de certains facteurs de la coagulation"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "خطر فرط الفيتامين يخص تحديدًا الفيتامينات الذائبة في الدهون لتراكمها.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "pas de risque d'hypervitaminose pour les hydrosolubles [...] alors que les vitamines liposolubles s'accumulent dans l'organisme créant un risque d'hypervitaminose toxique"
+        },
+        {
+          "id": "biochemistry_q57",
+          "question": "",
+          "questionFr": "Un déficit en vitamine K peut se manifester au cours de l'une des situations suivantes, laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Absence totale de viande dans un régime alimentaire purement végétarien",
+            "développement important de la flore bactérienne intestinale",
+            "hypercholestérolémie",
+            "administration de Coumarine pour prévenir l'apparition de thromboses veineuses",
+            "Surcharge alimentaire en légumes verts"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "les coumarines [...] ont des propriétés anti vitamines K (utilisée comme traitement anticoagulant chez les cardiopathes)"
+        },
+        {
+          "id": "biochemistry_q60",
+          "question": "",
+          "questionFr": "Le Méthotrexate utilisé pour le traitement de certaines maladies (cancers) est inhibiteur de la formation de l'une des substances suivantes, laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Tétrahydrofolate",
+            "Flavoprotéines",
+            "Cobalamine",
+            "Acide pantothénique",
+            "Riboflavines"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "الميثوتريكسات يثبط إنزيم الديهيدروفولات ريدوكتاز فيمنع تشكل التتراهيدروفولات.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le méthotrexate est un inhibiteur puissant de la dihydrofolate réductase, empêchant la synthèse du tétrahydrofolate (THF) actif"
+        },
+        {
+          "id": "biochemistry_q62",
+          "question": "",
+          "questionFr": "Quelle vitamine est aussi appelée vitamine PP ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "la thiamine",
+            "la riboflavine",
+            "la niacine",
+            "l'acide pantothénique",
+            "la pyridoxine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Vitamine B3 (PP) ou Niacine [...] Appelée Vit PP (Pellagre Preventing) car préventive d'une maladie appelée Pellagre"
+        },
+        {
+          "id": "biochemistry_q79",
+          "question": "",
+          "questionFr": "L'enzyme responsable de l'hydroxylation de la vitamine D au niveau rénal est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La 25-hydroxylase",
+            "La 1-alpha-hydroxylase",
+            "La 7-alpha-hydroxylase",
+            "La lysyl-oxydase",
+            "La tyrosinase"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La 25-hydroxycholécalciférol subit une seconde hydroxylation en position 1 au niveau du rein par la 1-alpha-hydroxylase pour former la forme active : le calcitriol"
+        },
+        {
+          "id": "biochemistry_q80",
+          "question": "",
+          "questionFr": "La vitamine D active (calcitriol) exerce principalement son action sur le métabolisme de :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Fer et Cuivre",
+            "Calcium et Phosphore",
+            "Sodium et Potassium",
+            "Zinc et Manganèse",
+            "Iode et Sélénium"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le calcitriol régule l'homéostasie phosphocalcique en augmentant l'absorption intestinale et la réabsorption rénale du calcium et du phosphore"
+        },
+        {
+          "id": "biochemistry_q81",
+          "question": "",
+          "questionFr": "La vitamine antioxydante majeure protégeant les lipides membranaires de la peroxydation est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La vitamine B1",
+            "La vitamine B12",
+            "La vitamine E",
+            "La vitamine D",
+            "La vitamine K"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Fonction antioxydante : Vit C, Vit E"
+        },
+        {
+          "id": "biochemistry_q82",
+          "question": "",
+          "questionFr": "La carence en vitamine B1 chez les populations se nourrissant exclusivement de riz poli provoque :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le scorbut",
+            "La pellagre",
+            "Le béribéri",
+            "Le rachitisme",
+            "La cécité crépusculaire"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Elle est responsable de la maladie « Beri beri » : Maladie grave répandue dans les populations pauvres d'ASIE vivant de riz poli"
+        },
+        {
+          "id": "biochemistry_q83",
+          "question": "",
+          "questionFr": "Les formes coenzymatiques actives dérivées de la riboflavine (vitamine B2) sont :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "NAD+ et NADP+",
+            "FMN et FAD",
+            "TPP et PLP",
+            "CoA et THF",
+            "Biocytyne et Cobamide"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Formes actives coenzymatiques : FMN (Flavine Mononucléotide) et FAD (Flavine Adénine Dinucléotide)"
+        },
+        {
+          "id": "biochemistry_q84",
+          "question": "",
+          "questionFr": "La vitamine hydrosoluble dont la structure comporte un noyau thiophène accolé à un noyau imidazole est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La vitamine B6",
+            "La biotine (vitamine B8)",
+            "L'acide folique",
+            "La thiamine",
+            "La niacine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Sa structure est complexe, elle est formée d'un noyau imidazole, d'un noyau thiophène et d'une chaîne latérale à COOH terminal libre"
+        },
+        {
+          "id": "biochemistry_q85",
+          "question": "",
+          "questionFr": "La consommation d'œufs crus riches en avidine entraîne un risque de déficit en :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Vitamine C",
+            "Vitamine B1",
+            "Vitamine B8 (Biotine)",
+            "Vitamine B12",
+            "Vitamine A"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'avidine : protéine thermosensible du blanc d'œuf forme un complexe avec la biotine au niveau de l'intestin, ce qui empêche son absorption"
+        },
+        {
+          "id": "biochemistry_q86",
+          "question": "",
+          "questionFr": "L'enzyme présente dans la chair crue de certains poissons d'eau douce détruisant la thiamine est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La thiaminase",
+            "L'amylase",
+            "La carboxylase",
+            "La catalase",
+            "La collagénase"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La thiaminase : enzyme thermosensible qui détruit la thiamine (vit B1) elle se trouve dans la chair crue de certains poissons d'eau douce (hareng, saumon…)"
+        },
+        {
+          "id": "biochemistry_q87",
+          "question": "",
+          "questionFr": "Le dérivé coenzymatique de la vitamine B6 indispensable aux réactions de transamination est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le pyridoxal phosphate (PLP)",
+            "Le pyrophosphate de thiamine (TPP)",
+            "Le flavine mononucléotide (FMN)",
+            "Le coenzyme A",
+            "Le méthyl-THF"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Sa forme active est le phosphate de pyridoxal (PLP), cofacteur majeur des transaminases (ASAT, ALAT) et des décarboxylases d'acides aminés"
+        },
+        {
+          "id": "biochemistry_q88",
+          "question": "",
+          "questionFr": "La forme active de la vitamine C qui dérive de l'acide L-ascorbique par perte de deux atomes d'hydrogène (-H2) est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'acide ascorbique réduit",
+            "L'acide déhydroascorbique",
+            "L'ascorbate de calcium",
+            "L'acide glucuronique",
+            "Le rétinal"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Sa forme active est l'acide déhydroascorbique"
+        },
+        {
+          "id": "biochemistry_q89",
+          "question": "",
+          "questionFr": "La vitamine C intervient comme cofacteur essentiel dans la biosynthèse du collagène en permettant :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La carboxylation des résidus glutamate",
+            "La réduction de la proline en hydroxyproline",
+            "La transamination de l'alanine",
+            "La décarboxylation de l'histidine",
+            "La désamination de la glycine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "intervient dans la réduction de la proline en hydroxyproline. Ce dernier est un acide aminé important dans le collagène"
+        },
+        {
+          "id": "biochemistry_q90",
+          "question": "",
+          "questionFr": "Le scorbut, maladie causée par la carence en vitamine C, se caractérise cliniquement par :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Une cécité nocturne et une xérophtalmie",
+            "Des déformations osseuses et une craniotabès",
+            "Une asthénie, une anémie et des hémorragies gingivales purulentes",
+            "Une démence, une dermatite et une diarrhée",
+            "Un œdème généralisé et une cardiomyopathie"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le déficit en vitamine C cause le scorbut : c'est une maladie grave caractérisée par une forte asthénie, une anémie et des hémorragies gingivales purulentes"
+        },
+        {
+          "id": "biochemistry_q99",
+          "question": "",
+          "questionFr": "La vitamine hydrosoluble dont la carence provoque la Pellagre (caractérisée par la dermatite, la diarrhée et la démence) est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La vitamine B1",
+            "La vitamine B2",
+            "La vitamine B3 (PP)",
+            "La vitamine B6",
+            "La vitamine B12"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Appelée Vit PP (Pellagre Preventing) car préventive d'une maladie appelée Pellagre"
+        }
+      ]
+    },
+    {
+      "id": "biochemistry_lesson2",
+      "title": "العناصر النزرة",
+      "titleFr": "Les oligoéléments",
+      "titleEn": "Trace elements",
+      "questions": [
+        {
+          "id": "biochemistry_q1",
+          "question": "",
+          "questionFr": "Quelle est la proposition exacte concernant l'iode :\n1- Son déficit entraîne un retard mental\n2- Son action est potentialisée par le Sélénium\n3- Les besoins en iode dépassent les 200 µg/j chez la femme allaitante\n4- Il stimule la thermogenèse\n5- Le thé en est une source importante",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1,2,4",
+            "1,3,4",
+            "2,3,4",
+            "2,4,5",
+            "3,4,5"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "العبارات 1 و3 و4 صحيحة والعبارة 5 خاطئة لأن الشاي مصدر للفلور وليس لليود. (ملاحظة: المصدر يذكر A أو B)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Une carence pendant la grossesse peut provoquer un crétinisme, c'est-à-dire un ensemble d'anomalies, notamment un retard mental chez l'enfant"
+        },
+        {
+          "id": "biochemistry_q6",
+          "question": "",
+          "questionFr": "Concernant les oligoéléments, cocher la proposition inexacte parmi les suivantes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le fer joue un rôle essentiel dans la chaine respiratoire mitochondriale",
+            "Le sélénium peut être synthétisé par la flore intestinale",
+            "Le cuivre est indispensable au développement normal du foetus",
+            "La ceruléoplasmine intervient dans le métabolisme du fer",
+            "Une baisse de la ceruléoplasmine dans le sang se voit dans la maladie de Menkes et la maladie de Wilson"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "الإنسان لا يصنّع السيلينيوم.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'Homme ne synthétise pas de sélénium, il doit le trouver dans les végétaux cultivés sur sols sélénifères et dans les protéines"
+        },
+        {
+          "id": "biochemistry_q9",
+          "question": "",
+          "questionFr": "Concernant le métabolisme du fer, cocher la proposition exacte :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'hémochromatose de type 4 est due à une mutation du gène de la Ferroportine",
+            "Le stockage du fer dans l'organisme se fait par la transferrine et l'hémosidérine",
+            "L'Hepcidine dégrade la Ferroportine",
+            "En cas de réserve en fer élevée, la synthèse de la transferrine augmente"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "الصحيحتان هما 1 و3؛ يتم تخزين الحديد عبر الفيريتين والهيموسيدرين وليس الترانسفيرين. (إجابة متعددة: 1,3)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Hepcidine : contrôle la sortie du fer en bloquant et dégradant la ferroportine"
+        },
+        {
+          "id": "biochemistry_q18",
+          "question": "",
+          "questionFr": "Le fer a comme transporteur sanguin:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La transferrine.",
+            "La ferritine.",
+            "La céruléoplasmine.",
+            "Une métallothionéine.",
+            "La transcobalamine."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Dans le plasma, le fer ferrique (Fe3+) est transporté par une protéine spécifique : la transferrine (ou sidérophiline)"
+        },
+        {
+          "id": "biochemistry_q19",
+          "question": "",
+          "questionFr": "La toxicité par l'iode entraîne:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Une hypothyroïdie.",
+            "Une altération des fonctions cognitives.",
+            "Un crétinisme.",
+            "Une anémie.",
+            "Une hyperthyroïdie"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Une consommation journalière de 2000 µg d'iode entraîne un dysfonctionnement thyroïdien par thyrotoxicose"
+        },
+        {
+          "id": "biochemistry_q20",
+          "question": "",
+          "questionFr": "Le cuivre :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Favorise l'absorption de zinc.",
+            "Favorise l'absorption de fer.",
+            "Inhibe l'absorption de calcium.",
+            "Inhibe l'absorption de zinc.",
+            "Inhibe l'absorption de fer."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "le cuivre est le cofacteur de la céruloplasmine : une ferroxydase qui permet la mobilisation du fer à partir des réserves pour être utilisé par la moelle osseuse"
+        },
+        {
+          "id": "biochemistry_q21",
+          "question": "",
+          "questionFr": "Les besoins journaliers en zinc sont fixés à:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1504 g",
+            "2 mg",
+            "12 mg",
+            "900 mg",
+            "3 g"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "احتياجات الزنك لدى البالغ تقدر بـ 10 إلى 15 ملغ/يوم.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": null
+        },
+        {
+          "id": "biochemistry_q22",
+          "question": "",
+          "questionFr": "La toxicité par le sélénium se manifeste par:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Intolérance au glucose.",
+            "Des troubles cardiovasculaires.",
+            "Une baisse de l'acuité visuelle.",
+            "Une anémie.",
+            "Des stries horizontales au niveau des ongles."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La sélénose se manifeste par des altérations des phanères : ongles cassants avec stries horizontales, chute de cheveux"
+        },
+        {
+          "id": "biochemistry_q23",
+          "question": "",
+          "questionFr": "Dans l'hémochromatose, le traitement repose sur:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des transfusions répétées",
+            "Une supplémentation en fer.",
+            "Une supplémentation en vitamine B12.",
+            "Des saignées répétées",
+            "Une supplémentation en vitamine B9."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le traitement de référence de l'hémochromatose repose sur les saignées répétées (phlébotomies) pour éliminer l'excès de fer de l'organisme"
+        },
+        {
+          "id": "biochemistry_q24",
+          "question": "",
+          "questionFr": "Laquelle de ces vitamines possède un oligoélément dans sa structure?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Vit A",
+            "Vit C",
+            "Acide folique",
+            "Vit B12",
+            "Vit D"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "C'est le cas du cobalt complexé au sein du cycle corrinique de la vitamine B 12"
+        },
+        {
+          "id": "biochemistry_q25",
+          "question": "",
+          "questionFr": "A propos de la céruléoplasmine, cocher la combinaison exacte :\n1. Elle est synthétisée en présence d'atomes de cuivre\n2. Elle a une activité enzymatique\n3. Elle est élevée en cas de traitement par les oestrogènes\n4. L'ATP7A est indispensable à sa synthèse\n5. Elle est déficitaire dans la maladie de Menkes",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1,2,3,4",
+            "1,3,4,5",
+            "1,2,3,5",
+            "1,2,4,5",
+            "2,3,4,5"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "للسيرولوبلازمين نشاط إنزيمي (ferroxydase) ويرتفع مع الإستروجين؛ والمسؤول عن تصنيعها في الكبد هو ATP7B وليس ATP7A.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "incorporé à l'Apo-céruléoplasmine (6-8 atomes de cuivre par molécule) pour former la céruléoplasmine"
+        },
+        {
+          "id": "biochemistry_q26",
+          "question": "",
+          "questionFr": "A propos de la protéine WILSON, cocher la proposition exacte :\n1. Elle possède une analogie structurale avec l'ATP7B\n2. Elle est déficitaire dans la maladie de Wilson\n3. Elle est exprimée principalement au niveau entérocytaire\n4. Elle permet l'élimination du cuivre par voie biliaire\n5. Elle est synthétisée en grande quantité en cas d'élévation du taux d'Apocéruléoplasmine",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "1,2,3",
+            "1,3,4",
+            "2,3,4",
+            "2,4",
+            "3,4,5"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "العبارتان 2 و4 صحيحتان.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'ATPase 7B ou protéine ATP7B appelée protéine Wilson [...] libère le cuivre dans la bile [...] exprimé principalement au niveau hépatique"
+        },
+        {
+          "id": "biochemistry_q29",
+          "question": "",
+          "questionFr": "Cocher la proposition fausse parmi les suivantes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le déficit en vitamine B entraîne une hyperhomocystéinémie",
+            "Les huîtres sont particulièrement riches en Zinc",
+            "Dans la maladie de keshan le taux de Sélénium est élevé",
+            "Les besoins en iode sont plus élevés chez la femme qui allaite",
+            "Le sélénium a un effet antioxydant"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Une valeur effondrée (<0,40 μmol/L) est retrouvée dans les maladies de Keshan (cardiomyopathie) et de Kashin-Beck"
+        },
+        {
+          "id": "biochemistry_q40",
+          "question": "",
+          "questionFr": "Concernant les oligoéléments, cocher la ou les propositions fausses :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Ils sont de nature exclusivement organique",
+            "Le cuivre, zinc, manganèse, sélénium sont des oligoéléments antioxydants.",
+            "Ils circulent librement dans le sang",
+            "Le vanadium est à élimination essentiellement biliaire",
+            "Leur stockage est le plus souvent hépatique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "العبارتان الخاطئتان هما A و C. (إجابة متعددة: A,C)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le transport sanguin : les oligo-éléments ne sont pas sous forme d'ions libres mais liés à divers types de transporteurs"
+        },
+        {
+          "id": "biochemistry_q42",
+          "question": "",
+          "questionFr": "L'absorption du fer dans l'intestin est augmentée dans chacune des circonstances suivantes, sauf une, laquelle :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un régime alimentaire contenant une proportion élevée de fer sous forme hème que sous la forme non hème",
+            "Une certaine quantité d'acide ascorbique est prise par voie orale en même temps que le fer non hème",
+            "En cas d'hémorragie importante",
+            "En cas d'un exercice musculaire intensif",
+            "Le fer d'origine alimentaire sous la forme non hème se trouve à l'état ferreux"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "الجهد العضلي الشديد يرفع الهيبسيدين الالتهابي فيثبّط الامتصاص.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La vitamine C favorise l'absorption du fer non héminique"
+        },
+        {
+          "id": "biochemistry_q43",
+          "question": "",
+          "questionFr": "La ou les proposition(s) suivante(s) concerne (ent) la maladie de Wilson, laquelle ou lesquelles :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'anneau de Kayser-Fleischer est dû au dépôt de cuivre dans la rétine",
+            "L'apocéruléoplasmine intrahépatique ne fixe pas de cuivre",
+            "Le cuivre libre sanguin est diminué",
+            "L'élimination urinaire du cuivre se trouve élevée",
+            "Le gène ATP7A est déficitaire"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "الصحيحتان هما B و D؛ ترسب النحاس يكون في القرنية وليس الشبكية، والنحاس الحر مرتفع. (إجابة متعددة: B,D)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Hypercuprurie due à une élévation de l'élimination urinaire du cuivre"
+        },
+        {
+          "id": "biochemistry_q49",
+          "question": "",
+          "questionFr": "Quelle est la proposition exacte parmi les suivantes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le zinc doit être apporté quotidiennement par l'alimentation",
+            "La maladie de Kashin-Beck est due à un déficit profond en Silicium",
+            "L'excès de manganèse est toxique pour le système nerveux",
+            "Le silicium potentialise l'action du zinc",
+            "La silicose est une maladie professionnelle due à l'inhalation chronique de sélénium"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "الصحيحتان هما 1 و3؛ مرض كاشين-بيك سببه نقص السيلينيوم وليس السيليسيوم. (إجابة متعددة: 1,3)",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'inhalation chronique de poussières de manganèse entraîne des troubles neurologiques graves (manganisme)"
+        },
+        {
+          "id": "biochemistry_q56",
+          "question": "",
+          "questionFr": "Quelle proposition est inexacte parmi les suivantes ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La céruléoplasmine permet le transport du cuivre de l'intestin vers le foie",
+            "La protéine CTR1 permet l'entrée du cuivre dans le foie",
+            "Les protéines de transport du cuivre Menkes et Wilson ont une analogie structurale",
+            "Le cuivre peut être également transporté dans le sang par l'Histidine",
+            "En cas de toxicose cuprique, le taux sanguin de céruléoplasmine est élevé"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "ينتقل النحاس من الأمعاء إلى الكبد بالألبومين والهيستيدين، أما السيرولوبلازمين فيُصنَّع في الكبد وينقل النحاس إلى الأنسجة المحيطية.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Une fois dans la circulation portale, le cuivre est principalement lié à l'albumine et à l'histidine [...] La céruleoplasmine est synthétisée dans le foie et transporte le cuivre vers les tissus périphériques"
+        },
+        {
+          "id": "biochemistry_q58",
+          "question": "",
+          "questionFr": "Les éléments suivants ont un effet antioxydant sauf un lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Sélénium",
+            "Zinc",
+            "Vitamine E",
+            "Fluor",
+            "Vitamine C"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "دور الفلور بنيوي في العظام والأسنان وليس مضاد أكسدة.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "oligo-éléments antioxydants : cuivre, zinc, manganèse, sélénium"
+        },
+        {
+          "id": "biochemistry_q59",
+          "question": "",
+          "questionFr": "La maladie de Wilson est caractérisée par les éléments suivants sauf un lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "la cuprémie est basse",
+            "des troubles neurologiques",
+            "la céruléoplasmine sanguine est basse",
+            "la protéine ATP7B est déficitaire",
+            "comme le cuivre, la céruléoplasmine est éliminée en excès dans les urines"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "النحاس هو الذي يُطرح بكثرة في البول بينما السيرولوبلازمين ينخفض في الدم.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Céruloplasmine sérum < 0.1 g/L (diminuée)"
+        },
+        {
+          "id": "biochemistry_q61",
+          "question": "",
+          "questionFr": "A propos de l'iode, cocher la proposition inexacte :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "les besoins en iode sont élevés chez la femme qui allaite",
+            "son déficit est à l'origine d'un déficit intellectuel",
+            "il est peu soluble dans l'eau sous forme d'iodure",
+            "on le retrouve dans les produits laitiers",
+            "il stimule la thermogenèse"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "اليود كعنصر حر قليل الذوبان بالماء لكن أملاحه (اليوديد) عالية الذوبان.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'iode est peu soluble dans l'eau, mais ses sels (iodures, iodates) le sont bien davantage"
+        },
+        {
+          "id": "biochemistry_q72",
+          "question": "",
+          "questionFr": "Le fer est un oligoélément indispensable à la vie dont les besoins journaliers chez l'homme adulte sont d'environ :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "10 à 20 mg/j",
+            "1 mg/j",
+            "100 µg/j",
+            "5 g/j",
+            "50 mg/j"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Les besoins quotidiens sont d'environ : 1 mg chez l'homme, 2 mg chez la femme en période d'activité génitale"
+        },
+        {
+          "id": "biochemistry_q73",
+          "question": "",
+          "questionFr": "L'anhydrase carbonique est une enzyme indispensable à l'équilibre acido-basique dont le cofacteur est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le Fer",
+            "Le Cuivre",
+            "Le Zinc",
+            "Le Manganèse",
+            "Le Sélénium"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Cofacteurs d'enzymes: indispensable à l'activité enzymatique, ex: l'anhydrase carbonique dont le cofacteur est le Zn"
+        },
+        {
+          "id": "biochemistry_q74",
+          "question": "",
+          "questionFr": "L'oligoélément qui renforce la solidité des tissus conjonctifs en reliant le collagène aux mucopolysaccharides est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le Fluor",
+            "Le Silicium",
+            "Le Nickel",
+            "Le Cobalt",
+            "Le Molybdène"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "le Silicium relie les fibres de collagène à celles de mucopolysaccharides des tissus conjonctifs"
+        },
+        {
+          "id": "biochemistry_q75",
+          "question": "",
+          "questionFr": "Parmi les oligoéléments suivants, lequel possède une excrétion essentiellement urinaire ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le Cuivre",
+            "Le Fer",
+            "Le Manganèse",
+            "Le Chrome",
+            "Le Silicium"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Éléments à excrétion essentiellement urinaire : Cr, Co, Se, Mo"
+        },
+        {
+          "id": "biochemistry_q76",
+          "question": "",
+          "questionFr": "Le cuivre est absorbé au pôle apical de l'entérocyte principalement par :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La ferroportine",
+            "La protéine CTR1",
+            "L'ATP7B",
+            "La ferritine",
+            "La céruléoplasmine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "CTR1: Copper Transport Protein 1 [...] assure l'entrée du cuivre dans l'entérocyte au niveau de la bordure en brosse"
+        },
+        {
+          "id": "biochemistry_q77",
+          "question": "",
+          "questionFr": "La maladie de Menkes est une affection génétique liée à l'oligoélément :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Fer",
+            "Cuivre",
+            "Zinc",
+            "Sélénium",
+            "Iode"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "maladie de Menkes [...] due à des mutations du gène ATP7A codant la protéine de transport du cuivre, ATP7A, caractérisée par un défaut d'absorption du cuivre alimentaire"
+        },
+        {
+          "id": "biochemistry_q78",
+          "question": "",
+          "questionFr": "L'inhalation chronique de poussières de manganèse chez l'adulte est responsable d'un syndrome parkinsonien appelé :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Wilsonisme",
+            "Manganisme",
+            "Hémosidérose",
+            "Silicose",
+            "Maladie de Keshan"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Chez l'adulte, l'excès chronique pourrait se traduire par un syndrome parkinsonien appelé manganisme"
+        },
+        {
+          "id": "biochemistry_q91",
+          "question": "",
+          "questionFr": "Dans le métabolisme du fer, l'hormone peptidique hépatique régulatrice clé qui bloque et dégrade la ferroportine est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La transferrine",
+            "L'hepcidine",
+            "La ferritine",
+            "La céruléoplasmine",
+            "L'héphaestine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Hepcidine : contrôle la sortie du fer en bloquant et dégradant la ferroportine"
+        },
+        {
+          "id": "biochemistry_q92",
+          "question": "",
+          "questionFr": "La protéine intracellulaire assurant le stockage spécifique du fer sous forme soluble et non toxique est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La transferrine",
+            "La ferritine",
+            "La ferroportine",
+            "L'hémosidérine",
+            "L'albumine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Dans les tissus, le métal peut aussi se fixer sur des protéines dites de stockage soit spécifiques comme la Ferritine"
+        },
+        {
+          "id": "biochemistry_q93",
+          "question": "",
+          "questionFr": "Les métallothionéines sont des protéines non spécifiques riches en cystéine retenant plusieurs métaux tels que :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Cuivre, zinc, cadmium",
+            "Iode, chlore, brome",
+            "Sodium, potassium, lithium",
+            "Silicium, fluor, carbone",
+            "Azote, phosphore, soufre"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "métallothionéines qui par leurs nombreux groupes thiols (elles contiennent 50 % de cystéine) retiennent de nombreux métaux (cuivre, zinc, manganèse, cadmium, plomb ou mercure)"
+        },
+        {
+          "id": "biochemistry_q94",
+          "question": "",
+          "questionFr": "L'oligoélément dont la carence profonde est responsable de la maladie de Keshan (cardiomyopathie) est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le Silicium",
+            "Le Sélénium",
+            "Le Zinc",
+            "Le Fluor",
+            "Le Manganèse"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Une valeur effondrée (<0,40 μmol/L) est retrouvée dans les maladies de Keshan (cardiomyopathie) et de Kashin-Beck"
+        },
+        {
+          "id": "biochemistry_q95",
+          "question": "",
+          "questionFr": "Les besoins quotidiens en iode chez l'adulte et chez la femme qui allaite sont respectivement de :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "150 µg/j et 290 µg/j",
+            "10 mg/j et 50 mg/j",
+            "1 µg/j et 2 µg/j",
+            "500 mg/j et 1000 mg/j",
+            "12 mg/j et 25 mg/j"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Adulte : 150 mcg/jour [...] Femmes qui allaitent : 290 mcg/jour"
+        },
+        {
+          "id": "biochemistry_q96",
+          "question": "",
+          "questionFr": "L'oligoélément qui entre dans la structure moléculaire des hormones thyroïdiennes (T3 et T4) pour leur conférer leur forme active est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le Sélénium",
+            "L'Iode",
+            "Le Zinc",
+            "Le Cuivre",
+            "Le Cobalt"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "participent directement à la structure moléculaire de l'hormone comme l'iode dans les hormones thyroïdiennes pour lui donner sa forme active"
+        },
+        {
+          "id": "biochemistry_q97",
+          "question": "",
+          "questionFr": "Une pneumopathie professionnelle ancienne due à l'inhalation chronique de poussières de silice chez les mineurs est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le manganisme",
+            "La silicose",
+            "La sélénose",
+            "L'hémochromatose",
+            "Le béri-béri"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'inhalation chronique de silicium [...] expose à une maladie des poumons, la silicose (c'est la plus ancienne pneumopathie professionnelle décrite au XVI siècle)"
+        },
+        {
+          "id": "biochemistry_q98",
+          "question": "",
+          "questionFr": "Dans la maladie de Wilson, le traitement médical chélateur de référence permettant d'éliminer le cuivre dans les urines est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La D-Pénicillamine",
+            "Le sulfate de fer",
+            "L'acide ascorbique",
+            "La pyridoxine",
+            "Le calcitriol"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "on donne des chélateurs de Cuivre : D-Penicillamine qui permettent d'éliminer le cuivre en s'y associant, le complexe devient non toxique"
+        },
+        {
+          "id": "biochemistry_q100",
+          "question": "",
+          "questionFr": "L'oligoélément indispensable constitutif de la vitamine B12 (cobalamine) complexé au sein du cycle corrinique est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Le Zinc",
+            "Le Fer",
+            "Le Cuivre",
+            "Le Cobalt",
+            "Le Nickel"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "C'est le cas du cobalt complexé au sein du cycle corrinique de la vitamine B 12"
+        }
+      ]
+    },
+    {
+      "id": "biochemistry_lesson3",
+      "title": "الجهاز الهضمي",
+      "titleFr": "Digestif",
+      "titleEn": "Digestive system",
+      "questions": [
+        {
+          "id": "biochemistry_q63",
+          "question": "",
+          "questionFr": "A propos de la digestion de l'amidon : cocher la proposition juste :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La digestion de l'amidon est initiée dans l'estomac par l'acidité gastrique",
+            "L'alpha amylase transforme l'amidon en glucose",
+            "La saccharase isomaltase est responsable de la digestion de 75% du maltose",
+            "La lactase hydrolyse le lactose en galactose et fructose",
+            "Toutes ces propositions sont fausses"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الحمض المعدي يوقف الأميلاز، والأميلاز تحوّل النشا إلى مالتوز ومالتوتريوز، واللاكتاز تعطي جلوكوزًا وغالاكتوزًا.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": null
+        },
+        {
+          "id": "biochemistry_q64",
+          "question": "",
+          "questionFr": "L'absorption intestinale des protéines :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "peut se faire sous forme d'acides aminés",
+            "peut se faire sous forme de dipeptides",
+            "les acides aminés sont absorbés par co-transport sodium dépendant",
+            "le Pept 1 est un transporteur tertiaire",
+            "toutes les propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'absorption des produits de digestion des protéines se fait sous forme d'acides aminés libres (co-transport Na+-dépendant) et de di- et tri-peptides via PepT1"
+        },
+        {
+          "id": "biochemistry_q65",
+          "question": "",
+          "questionFr": "A propos du gros intestin : cocher la réponse fausse :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est le siège de la concentration des matières fécales",
+            "voit sa sécrétion limitée à celle du mucus",
+            "est le siège d'une activité métabolique importante",
+            "se termine par le canal anal doté de deux sphincters",
+            "est responsable de la synthèse de la vitamine K par sa flore microbienne"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "القولون يفرز أيضًا البيكربونات والبوتاسيوم إلى جانب المخاط.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La flore bactérienne colique synthétise la vitamine K"
+        },
+        {
+          "id": "biochemistry_q66",
+          "question": "",
+          "questionFr": "Au cours de l'absorption des glucides alimentaires :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "le glucose franchit la membrane apicale par le GLUT2",
+            "le galactose franchit la membrane basale par le GLUT5",
+            "le fructose nécessite pour son absorption l'intervention du Na+",
+            "le glucose et le galactose sont absorbés via les mêmes transporteurs",
+            "toutes ces propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "يشترك الجلوكوز والغالاكتوز في الناقل الصوديومي القمي SGLT-1 وفي GLUT2 عند القاعدة.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Le glucose et le galactose sont pris en charge au pôle apical par le même co-transporteur Na+/glucose SGLT-1"
+        },
+        {
+          "id": "biochemistry_q67",
+          "question": "",
+          "questionFr": "Les sels qui composent la sécrétion biliaire :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sont des molécules ayant pour origine le cholestérol",
+            "sont sécrétés à raison de 74%",
+            "sont repris par le cycle entéro-hépatique",
+            "ont un rôle émulsifiant des graisses alimentaires",
+            "toutes les propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Les sels biliaires dérivent du cholestérol [...] représentent 74% des lipides biliaires, émulsifient les graisses et sont réabsorbés par le cycle entérohépatique"
+        },
+        {
+          "id": "biochemistry_q68",
+          "question": "",
+          "questionFr": "Les lipides biliaires doivent être répartis de la façon suivante :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Les sels biliaires 74%, le cholestérol 6%, les phospholipides 20%",
+            "Les sels biliaires 6%, le cholestérol 20%, les phospholipides 74%",
+            "Les sels biliaires 20%, le cholestérol 75%, les phospholipides 5%",
+            "Les sels biliaires 80%, le cholestérol 10%, les phospholipides 10%",
+            "Les sels biliaires 30%, le cholestérol 50%, les phospholipides 20%"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "Répartition des lipides biliaires : Sels biliaires 74%, phospholipides (lécithines) 20%, cholestérol 6%"
+        },
+        {
+          "id": "biochemistry_q69",
+          "question": "",
+          "questionFr": "A propos des enzymes pancréatiques :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sont toutes des enzymes actives",
+            "les enzymes glycolytiques sont des zymogènes",
+            "sont synthétisées par les canaux pancréatiques",
+            "sont toutes actives à l'intérieur du pancréas",
+            "voient leur sécrétion augmentée par la CCK"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La cholécystokinine (CCK) est l'hormone de la sécrétion pancréatique enzymatique : elle stimule l'excrétion des enzymes acinaires"
+        },
+        {
+          "id": "biochemistry_q70",
+          "question": "",
+          "questionFr": "L'absorption intestinale du glucose :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "a lieu exclusivement dans le duodénum",
+            "nécessite la présence du GLUT 2 sur la membrane apicale de l'entérocyte",
+            "est un transport passif nécessitant la présence du GLUT5 au niveau basolatéral",
+            "est un transport actif nécessitant la présence du SGLUT1 sur la membrane apicale",
+            "permet à celui-ci de rejoindre le compartiment lymphatique via le GLUT2"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "L'absorption apicale du glucose est un transport actif secondaire couplé au sodium par le transporteur SGLT-1"
+        },
+        {
+          "id": "biochemistry_q71",
+          "question": "",
+          "questionFr": "Toutes les fonctions suivantes sont assurées par la flore microbienne colique sauf une laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "la production de la vitamine K",
+            "l'acidification du contenu permettant l'absorption du Ca2+ et du Mg2+",
+            "l'absorption du Na+ et de l'eau sous l'effet de l'aldostérone",
+            "la production d'acides gras volatils à partir de résidus glucidiques",
+            "la production de l'ammoniac"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "امتصاص الصوديوم والماء بتأثير الألدوستيرون وظيفة الخلايا الظهارية للقولون وليست وظيفة الفلورا البكتيرية.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": null
+        }
+      ]
+    }
+  ]
+}

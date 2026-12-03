@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digestive System Unit – Question Bank</title>
+
+<!-- Phase 6: apply the saved language BEFORE first paint (no RTL/LTR flash). app.js re-applies it fully. -->
+<script>
+try {
+  var __l = localStorage.getItem('lang');
+  if (__l === 'fr' || __l === 'en') { document.documentElement.lang = __l; document.documentElement.dir = 'ltr'; }
+} catch (e) {}
+</script>
+
+<!-- Phase 6: PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#8B0000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Digestive QBank">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🩺%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <div id="particles"></div>
+  <svg class="heartbeat" viewBox="0 0 1200 200" preserveAspectRatio="none">
+    <path pathLength="1000" d="M0 100H300L330 100L350 40L380 170L410 20L440 100H700L730 100L750 60L780 150L810 100H1200"/>
+  </svg>
+</div>
+
+<nav class="navbar">
+  <a class="brand" href="#" data-go="home"><i class="fa-solid fa-staff-snake"></i><span data-i18n="brand"></span></a>
+  <div class="nav-actions">
+    <!-- Phase 6: offline download (progress bar sits at the bottom edge of the button) -->
+    <button class="nav-btn offline-btn" id="offline-btn" type="button" data-i18n-aria="offlineAria" data-i18n-title="offlineAria">
+      <span class="off-ico" id="offline-ico" aria-hidden="true">📥</span><span class="lbl" id="offline-lbl" data-i18n="offline"></span>
+      <span class="off-prog" aria-hidden="true"><i></i></span>
+    </button>
+
+    <!-- Phase 6: one button cycles AR → FR → EN → AR (shows the CURRENT language) -->
+    <button class="nav-btn lang-cycle" id="lang-cycle" type="button" data-lang-cycle data-i18n-aria="langAria" data-i18n-title="langAria">
+      <i class="fa-solid fa-language" aria-hidden="true"></i><span class="lang-cur" id="lang-cur">AR</span>
+    </button>
+
+    <button class="nav-btn" data-go="review" id="nav-review"><i class="fa-solid fa-arrows-rotate"></i><span class="lbl" data-i18n="review"></span><span class="nav-badge" id="due-badge" hidden>0</span></button>
+    <button class="nav-btn" data-go="wrong"><i class="fa-solid fa-circle-xmark"></i><span class="lbl" data-i18n="wrong"></span></button>
+    <button class="nav-btn" data-go="flashcards"><i class="fa-solid fa-layer-group"></i><span class="lbl" data-i18n="flash"></span></button>
+    <!-- Phase 7: settings (reset data) -->
+    <button class="nav-btn icon-only" id="settings-btn" type="button" data-settings data-i18n-aria="settingsAria" data-i18n-title="settingsAria"><i class="fa-solid fa-gear" aria-hidden="true"></i></button>
+  </div>
+</nav>
+
+<!-- Phase 6: shown only while the device is offline -->
+<div class="offline-bar" id="offline-bar" role="status" hidden>
+  <span aria-hidden="true">📴</span><span data-i18n="offlineBar"></span>
+</div>
+
+<!-- Home -->
+<main id="app" class="view">
+  <header class="hero">
+    <h1 class="title" data-i18n="title"></h1>
+    <p class="subtitle" data-i18n="subtitle"></p>
+  </header>
+
+  <!-- Phase 4: "due for review" reminder (filled by app.js, hidden when nothing is due) -->
+  <button class="due-banner" id="due-banner" data-go="review" hidden>
+    <i class="fa-solid fa-bell"></i><span id="due-text"></span><i class="fa-solid fa-chevron-right flip due-arrow"></i>
+  </button>
+
+  <section class="grid">
+    <button class="card" data-go="anatomy" style="--accent:#FF4757;--i:0">
+      <span class="ico"><i class="fa-solid fa-bone"></i></span>
+      <h2 data-i18n="anatomy"></h2><p class="count" data-count="13"></p>
+    </button>
+    <button class="card" data-go="histology" style="--accent:#E056A0;--i:1">
+      <span class="ico"><i class="fa-solid fa-microscope"></i></span>
+      <h2 data-i18n="histology"></h2><p class="count" data-count="11"></p>
+    </button>
+    <button class="card" data-go="physiology" style="--accent:#FFA502;--i:2">
+      <span class="ico"><i class="fa-solid fa-heart-pulse"></i></span>
+      <h2 data-i18n="physiology"></h2><p class="count" data-count="9"></p>
+    </button>
+    <button class="card" data-go="biochemistry" style="--accent:#2ED3B7;--i:3">
+      <span class="ico"><i class="fa-solid fa-flask"></i></span>
+      <h2 data-i18n="biochemistry"></h2><p class="count" data-count="7"></p>
+    </button>
+
+    <div class="special-wrap" style="--i:4">
+      <button class="card special" data-go="full-exam">
+        <span class="ico"><i class="fa-solid fa-trophy"></i></span>
+        <h2 data-i18n="special"></h2>
+      </button>
+      <p class="caption" data-i18n="caption"></p>
+    </div>
+
+    <!-- Phase 7: Challenge a Friend -->
+    <div class="special-wrap" style="--i:5">
+      <button class="card special challenge" data-go="challenge">
+        <span class="ico" aria-hidden="true">⚔️</span>
+        <h2 data-i18n="challengeCard"></h2>
+      </button>
+      <p class="caption" data-i18n="challengeCap"></p>
+    </div>
+
+    <!-- Phase 8: Upload Your Own Lesson -->
+    <div class="special-wrap" style="--i:6">
+      <button class="card special upload" data-go="upload" id="upload-card">
+        <span class="ico" aria-hidden="true">📤</span>
+        <h2 data-i18n="uploadCard"></h2>
+      </button>
+      <p class="caption" data-i18n="uploadCap"></p>
+    </div>
+
+    <!-- Phase 8: Custom Unit Exam (built-in + uploaded questions). The fixed 40-question Full Unit Exam above is unchanged. -->
+    <div class="special-wrap" style="--i:7">
+      <button class="card special custom-exam" data-go="custom-exam" id="custom-exam-card">
+        <span class="ico" aria-hidden="true">🏆</span>
+        <h2 data-i18n="customExamCard"></h2>
+      </button>
+      <p class="caption" data-i18n="customExamCap"></p>
+    </div>
+  </section>
+
+  <!-- Phase 8: "My Uploaded Lessons" (filled by app.js; stays hidden while there are no uploads) -->
+  <section class="mine-panel" id="my-uploads" aria-labelledby="my-uploads-h" hidden>
+    <div class="mine-head">
+      <h2 id="my-uploads-h" data-i18n="myUploads"></h2>
+      <div class="mine-tools">
+        <button class="btn sm" type="button" id="mine-export" data-i18n="exportAll"></button>
+      </div>
+    </div>
+    <div class="grid mine-grid" id="my-uploads-grid"></div>
+  </section>
+
+  <!-- Phase 7: global stats dashboard (filled by app.js) -->
+  <section class="panel stats-panel" id="home-stats" aria-labelledby="stats-h"></section>
+</main>
+
+<!-- Dynamic views (subject home, quiz, exams, results, review, flashcards) are rendered here -->
+<main id="view" class="view" hidden></main>
+
+<footer class="site-footer">
+  <i class="fa-regular fa-copyright"></i>
+  <span data-i18n="footer"></span>
+  <i class="fa-solid fa-heart"></i>
+</footer>
+
+<!-- Phase 5: PDF progress overlay + off-screen stage used to render report pages -->
+<div class="pdf-busy" id="pdf-busy" role="alert" aria-live="assertive" hidden>
+  <div class="pdf-busy-box"><span class="pdf-spin" aria-hidden="true"></span><span id="pdf-busy-text"></span></div>
+</div>
+<div class="pdf-stage" id="pdf-stage" aria-hidden="true"></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<!-- Screen-reader announcements: exam timer (Phase 3), review/flashcards (Phase 4), language + offline (Phase 6) -->
+<div class="sr-only" id="exam-live" role="status" aria-live="polite"></div>
+
+<!-- Phase 5: PDF export (html2canvas renders HTML -> image, so Arabic shaping/RTL stays correct; jsPDF assembles the pages) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+
+<!-- Phase 6/7/8: all UI strings (AR/FR/EN) + optional question/lesson translation overlay. Must load BEFORE app.js -->
+<script src="translations.js"></script>
+<script src="data-anatomy.js"></script>
+<script src="data-histology.js"></script>
+<script src="data-physiology.js"></script>
+<script src="data-biochemistry.js"></script>
+<!-- NOTE: views.js is intentionally no longer loaded. It was an outdated Phase 3 copy of app.js; running both executed every handler twice. -->
+<!-- Phase 8: uploaded lessons are loaded from localStorage ("user_uploaded_lessons") by app.js and merged at runtime; the data-*.js files are never modified. -->
+<script src="app.js"></script>
+</body>
+</html>

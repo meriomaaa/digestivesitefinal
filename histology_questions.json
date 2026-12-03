@@ -1,0 +1,4044 @@
+{
+  "subject": "histology",
+  "subjectTitle": "Histology",
+  "subjectTitleFr": "Histologie",
+  "subjectTitleEn": "Histology",
+  "examQuestionCount": 15,
+  "lessons": [
+    {
+      "id": "histology_lesson1",
+      "title": "",
+      "titleFr": "APPAREIL DIGESTIF",
+      "titleEn": "",
+      "questions": [
+        {
+          "id": "histology_q1",
+          "question": "",
+          "questionFr": "Dans la cavité buccale : a) L'épithélium est pavimenteux, pluristratifié, non kératinisé sauf en certains endroits. b) La muqueuse buccale repose toujours directement sur un muscle. c) Le chorion de la muqueuse comporte une couche papillaire et une couche conjonctivo-élastique. d) L'épithélium est riche en vaisseaux sanguins. e) Le tissu sous-muqueux est dépourvu de vaisseaux sanguins et de glandes.",
+          "questionEn": "",
+          "options": [
+            "(a, b, c)",
+            "(a, c, d)",
+            "(b, d, e)",
+            "(a, c)",
+            "(a, c, d, e)"
+          ],
+          "optionsFr": [
+            "(a, b, c)",
+            "(a, c, d)",
+            "(b, d, e)",
+            "(a, c)",
+            "(a, c, d, e)"
+          ],
+          "optionsEn": [
+            "(a, b, c)",
+            "(a, c, d)",
+            "(b, d, e)",
+            "(a, c)",
+            "(a, c, d, e)"
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 2,
+          "lessonQuote": "L’épithélium: est pavimenteux, pluristratifié, non kératinisé, dit « épidermoïde », sauf au niveau de la gencive, et du palais osseux où il est kératinisé. 2. Le chorion: comporte: Une couche superficielle papillaire; Une couche profonde: conjonctivo-élastique"
+        },
+        {
+          "id": "histology_q2",
+          "question": "",
+          "questionFr": "Concernant les papilles linguales : a) Les papilles filiformes sont les plus nombreuses et n'ont pas de bourgeons du goût. b) Les papilles fongiformes sont riches en glandes séreuses de Von Ebner. c) Les papilles caliciformes sont disposées en V à l'arrière de la langue. d) Les papilles fongiformes sont réparties sur toute la surface de la langue et possèdent des bourgeons du goût sur leurs faces latérales. e) Les papilles caliciformes sont entourées d'un sillon où débouchent des glandes exocrines.",
+          "questionEn": "",
+          "options": [
+            "(a, b, c)",
+            "(b, c, d)",
+            "(a, b, d)",
+            "(b, d, e)",
+            "(a, c, d, e)"
+          ],
+          "optionsFr": [
+            "(a, b, c)",
+            "(b, c, d)",
+            "(a, b, d)",
+            "(b, d, e)",
+            "(a, c, d, e)"
+          ],
+          "optionsEn": [
+            "(a, b, c)",
+            "(b, c, d)",
+            "(a, b, d)",
+            "(b, d, e)",
+            "(a, c, d, e)"
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 3,
+          "lessonQuote": "Les papilles filiformes: nombreuses... Les papilles caliciformes: elles sont volumineuses, il en existe 9 ou 11, disposées suivant un V... entourées d’un sillon « vallum »... au fond du vallum s’abouchent des glandes salivaires séreuses du chorion « les glandes de Von Ebner »... Les papilles fongiformes: l’épithélium renferme sur les faces latérales des bourgeons du goût"
+        },
+        {
+          "id": "histology_q3",
+          "question": "",
+          "questionFr": "Les glandes salivaires : a) Elles sont de type tubulo-acineuse congloméré où chaque lobe possède un canal excréteur principal qui débouche dans la cavité buccale. b) Elle contient des acini séreux, muqueux ou mixtes. c) Les cellules myoépithéliales entourent les acini et participent à la production des produits de sécrétion. d) L'acinus séreux contient des cellules riches en grains de zymogène. e) La glande sublinguale est exclusivement séreuse.",
+          "questionEn": "",
+          "options": [
+            "(a, b, d)",
+            "(b, d)",
+            "(a, b)",
+            "(a, b, c)",
+            "(a, b, c, d)"
+          ],
+          "optionsFr": [
+            "(a, b, d)",
+            "(b, d)",
+            "(a, b)",
+            "(a, b, c)",
+            "(a, b, c, d)"
+          ],
+          "optionsEn": [
+            "(a, b, d)",
+            "(b, d)",
+            "(a, b)",
+            "(a, b, c)",
+            "(a, b, c, d)"
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "Il y a 03 sortes d’acini: l’acinus séreux, l’acinus muqueux, l’acinus mixte... cellules séreuses: cytoplasme bourré de grains de sécrétion [grains de zymogène]"
+        },
+        {
+          "id": "histology_q4",
+          "question": "",
+          "questionFr": "Quelle(s) particularité(s) histologique(s) distingue l'œsophage des autres segments du tube digestif ? 1. La muqueuse contient un épithélium prismatique simple. 2. La musculaire est exclusivement lisse sur toute sa longueur. 3. La jonction œsophage-estomac montre une transition brutale d'épithélium. 4. La sous-muqueuse ne contient pas de glandes. 5. L'adventice est remplacée par une séreuse sur toute la longueur de l'œsophage.",
+          "questionEn": "",
+          "options": [
+            "(1, 2, 3)",
+            "(3, 4, 5)",
+            "(2, 3, 4)",
+            "(3)",
+            "(4)"
+          ],
+          "optionsFr": [
+            "(1, 2, 3)",
+            "(3, 4, 5)",
+            "(2, 3, 4)",
+            "(3)",
+            "(4)"
+          ],
+          "optionsEn": [
+            "(1, 2, 3)",
+            "(3, 4, 5)",
+            "(2, 3, 4)",
+            "(3)",
+            "(4)"
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "il fait suite à l’épithélium pluristratifié de l’œsophage sans transition au niveau du cardia"
+        },
+        {
+          "id": "histology_q5",
+          "question": "",
+          "questionFr": "La paroi gastrique : 1. Elle est constituée d'un épithélium prismatique simple. 2. Les cellules principales sécrètent du pepsinogène. 3. Les cellules bordantes sécrètent du mucus protecteur. 4. Les cryptes gastriques sont plus profondes dans la région pylorique que dans le fundus. 5. La musculeuse de l'estomac est composée de couches de muscles lisses.",
+          "questionEn": "",
+          "options": [
+            "(1, 3, 5)",
+            "(1, 2, 4, 5)",
+            "(1, 2, 3, 4, 5)",
+            "(1, 2, 3, 5)",
+            "(1, 3, 4, 5)"
+          ],
+          "optionsFr": [
+            "(1, 3, 5)",
+            "(1, 2, 4, 5)",
+            "(1, 2, 3, 4, 5)",
+            "(1, 2, 3, 5)",
+            "(1, 3, 4, 5)"
+          ],
+          "optionsEn": [
+            "(1, 3, 5)",
+            "(1, 2, 4, 5)",
+            "(1, 2, 3, 4, 5)",
+            "(1, 2, 3, 5)",
+            "(1, 3, 4, 5)"
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "l’épithélium de surface: c’est un épithélium prismatique simple... Les cellules principales... sécrètent la pepsinogène... la muqueuse fundique: présente des cryptes basses et larges... la muqueuse pylorique: présente des cryptes profondes et étroites"
+        },
+        {
+          "id": "histology_q6",
+          "question": "",
+          "questionFr": "L'intestin grêle : 1. Il contient des villosités intestinales qui augmentent la surface d'absorption. 2. Les cellules de Paneth, situées au fond des cryptes de Lieberkühn, sécrètent du lysozyme. 3. Les plaques de Peyer sont des formations lymphoïdes présentes surtout dans l'iléon. 4. Les glandes de Brünner sont spécifiques au jéjunum et sécrètent une substance acide. 5. L'entérocyte possède une bordure en brosse qui contient des microvillosités.",
+          "questionEn": "",
+          "options": [
+            "(1, 2, 3)",
+            "(1, 2, 3, 5)",
+            "(1, 2, 3, 4)",
+            "(1, 3, 5)",
+            "(1, 4, 5)"
+          ],
+          "optionsFr": [
+            "(1, 2, 3)",
+            "(1, 2, 3, 5)",
+            "(1, 2, 3, 4)",
+            "(1, 3, 5)",
+            "(1, 4, 5)"
+          ],
+          "optionsEn": [
+            "(1, 2, 3)",
+            "(1, 2, 3, 5)",
+            "(1, 2, 3, 4)",
+            "(1, 3, 5)",
+            "(1, 4, 5)"
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 30,
+          "lessonQuote": "Les villosités... tapisse l’ensemble de muqueuse du grêle... Les cellules de Paneth: Ce sont des cellules séreuses localisées au fond des cryptes... produisent des lysosymes... l’iléon présente à décrire des formations lymphoïdes caractéristiques « les plaques de PEYER »... microvillosités: au pôle apical des entérocytes"
+        },
+        {
+          "id": "histology_q7",
+          "question": "",
+          "questionFr": "Quelle structure de la paroi intestinale est directement impliquée dans l'absorption des nutriments ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Les cellules de Paneth",
+            "Les plaques de Peyer",
+            "Les villosités et microvillosités des entérocytes",
+            "Les glandes de Brünner",
+            "Les cryptes de Lieberkühn"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 32,
+          "lessonQuote": "Les entérocytes: Appelées encore cellules à plateau strié; Elles sont responsables de la fonction d’absorption de l’intestin"
+        },
+        {
+          "id": "histology_q8",
+          "question": "",
+          "questionFr": "Concernant la structure et la fonction du duodénum : 1. Il constitue la portion initiale de l'intestin grêle et reçoit les sécrétions biliaires et pancréatiques. 2. Sa muqueuse contient des glandes de Brünner qui sécrètent un mucus alcalin. 3. Il est dépourvu de villosités intestinales, contrairement au jéjunum et à l'iléon. 4. L'épithélium de sa muqueuse est unistratifié prismatique avec des cellules à plateau strié et des cellules caliciformes. 5. Il présente des valvules conniventes, dès son origine pour augmenter la surface d'absorption.",
+          "questionEn": "",
+          "options": [
+            "(1, 2, 3)",
+            "(1, 4, 5)",
+            "(1, 2, 5)",
+            "(1, 2, 4)",
+            "(1, 2, 3, 4)"
+          ],
+          "optionsFr": [
+            "(1, 2, 3)",
+            "(1, 4, 5)",
+            "(1, 2, 5)",
+            "(1, 2, 4)",
+            "(1, 2, 3, 4)"
+          ],
+          "optionsEn": [
+            "(1, 2, 3)",
+            "(1, 4, 5)",
+            "(1, 2, 5)",
+            "(1, 2, 4)",
+            "(1, 2, 3, 4)"
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 39,
+          "lessonQuote": "Le duodénum: Absence de valvules conniventes; Présence de glandes de LIEBERKÜHN typiques; Présence de glandes particulières « glandes de Brünner »... sécrétion muqueuse et alcaline"
+        },
+        {
+          "id": "histology_q9",
+          "question": "",
+          "questionFr": "La muqueuse colique est caractérisée par : 1. Présence de villosités intestinales 2. Absence de cellules caliciformes 3. Nombreuses cellules à plateau strié 4. Présence de glandes de Lieberkühn profondes et riches en cellules caliciformes 5. Forte activité enzymatique pour la digestion des protéines",
+          "questionEn": "",
+          "options": [
+            "(1, 2)",
+            "(1, 2, 3, 4)",
+            "(2, 5)",
+            "(4)",
+            "(3, 4, 5)"
+          ],
+          "optionsFr": [
+            "(1, 2)",
+            "(1, 2, 3, 4)",
+            "(2, 5)",
+            "(4)",
+            "(3, 4, 5)"
+          ],
+          "optionsEn": [
+            "(1, 2)",
+            "(1, 2, 3, 4)",
+            "(2, 5)",
+            "(4)",
+            "(3, 4, 5)"
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 41,
+          "lessonQuote": "Le côlon: Absence de villosités intestinales; Les glandes de LIEBERKÜHN sont profondes, serrés les unes contres les autres... des cellules caliciformes en très grand nombre"
+        },
+        {
+          "id": "histology_q18",
+          "question": "",
+          "questionFr": "Dans la cavité buccale : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La surface des deux tiers antérieurs de la langue est une surface lisse",
+            "Les bourgeons du goût sont situés au niveau des papilles fongiformes et des papilles caliciformes",
+            "Le muscle de la langue est formé de fibres musculaires lisses entrelacées de manière complexe",
+            "Le plancher de la bouche est recouvert par un épithélium de type épidermoïde non kératinisé",
+            "Le chorion de la muqueuse buccale est un chorion aglandulaire"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "correctIndices": [
+            1,
+            3
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 2,
+          "lessonQuote": "L’épithélium: est pavimenteux, pluristratifié, non kératinisé, dit « épidermoïde »... Les papilles fongiformes: l’épithélium renferme sur les faces latérales des bourgeons du goût... Les papilles caliciformes: l’épithélium renferme des bourgeons du goût"
+        },
+        {
+          "id": "histology_q19",
+          "question": "",
+          "questionFr": "Les glandes salivaires : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Sécrètent une solution contenant de l'amylase et des lysozymes",
+            "Les glandes sous maxillaires sont composées d'un mélange de cellules séreuses et muqueuses",
+            "Les glandes parotides sont constituées de cellules sécrétant du mucus",
+            "Contiennent des canaux striés limités par des cellules qui participent aux modifications de la salive initiale élaborée par les acini",
+            "Sont trouvées à la face interne des lèvres et dans la muqueuse linguale"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "correctIndices": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 8,
+          "lessonQuote": "La glande parotide est une glande purement séreuse... La glande sous maxillaire est une glande mixte... canal excréto-sécréteur ou « canal strié »... participent aux modifications de la salive initiale élaborée par les acini"
+        },
+        {
+          "id": "histology_q20",
+          "question": "",
+          "questionFr": "Dans l'estomac : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'HCl est produit par les cellules principales",
+            "Les cellules principales sécrètent le pepsinogène",
+            "La muqueuse fundique présente des glandes tubuleuses rectilignes constituées de 4 types cellulaires",
+            "La muqueuse pylorique présente des cellules bordantes et des cellules endocrines",
+            "Les cellules endocrines sont disséminées dans l'épithélium de la paroi des glandes gastriques"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "correctIndices": [
+            1,
+            2,
+            4
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 22,
+          "lessonQuote": "Les cellules principales: sécrètent la pepsinogène... Les glandes fundiques: ce sont des glandes tubuleuses simples, rectilignes... renfermant 04 types cellulaires... les cellules endocrines: elles sont disséminées dans l’épithélium de la paroi des glandes gastriques"
+        },
+        {
+          "id": "histology_q21",
+          "question": "",
+          "questionFr": "Dans la paroi de l'intestin grêle : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Les villosités sont des replis de la muqueuse",
+            "Les entérocytes ont une surface hérissée de microvillosités bien développées constituant la bordure en brosse",
+            "Les cellules de Paneth sont essentiellement situées au niveau du fond des glandes intestinales",
+            "Les glandes de Brunner sont de type séreux et sont trouvées dans le duodénum",
+            "Toutes les cellules épithéliales muqueuses dérivent de l'entoblaste"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "correctIndices": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 30,
+          "lessonQuote": "Les villosités: ce sont des expansions du chorion recouvertes par l’épithélium intestinal... Les cellules de Paneth: Ce sont des cellules séreuses localisées au fond des cryptes... Les glandes de Brünner: Ce sont des glandes muqueuses à sécrétion muqueuse et alcaline"
+        },
+        {
+          "id": "histology_q22",
+          "question": "",
+          "questionFr": "Quel est l'élément qui n'appartient pas au système d'amplification de la paroi intestinale :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Anses intestinales",
+            "Valvules conniventes",
+            "Villosités intestinales",
+            "Cryptes intestinales",
+            "Microvillosités"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "La paroi intestinale comporte 03 particularités structurales pour augmenter la surface d’échanges entre la muqueuse et le contenu intestinal: Les valvules conniventes, Les villosités, Les microvillosités"
+        },
+        {
+          "id": "histology_q23",
+          "question": "",
+          "questionFr": "La muqueuse colique est caractérisée par : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Présence des villosités intestinales, et absence des glandes de Lieberkühn",
+            "Absence de villosités intestinales, et présence de glandes de Lieberkühn",
+            "Présence des cellules de Paneth",
+            "Absence de nodules lymphoïdes",
+            "Présence d'entérocytes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "correctIndices": [
+            1,
+            4
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 41,
+          "lessonQuote": "Le côlon: Absence de villosités intestinales... Les glandes de LIEBERKÜHN sont profondes... faites de 03 types de cellules: des entérocytes typiques, des cellules caliciformes en très grand nombre, des cellules endocrines"
+        },
+        {
+          "id": "histology_q24",
+          "question": "",
+          "questionFr": "Parmi les constituants suivants, lequel n'appartient pas au chorion de la villosité intestinale :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des faisceaux de fibres musculaires lisses",
+            "Des glandes muqueuses",
+            "Des vaisseaux lymphatiques",
+            "Des capillaires sanguins",
+            "Des fibres conjonctives"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 35,
+          "lessonQuote": "Le stroma de la villosité intestinale: offre à décrire 04 constituants: un tissu conjonctif lâche; un chylifère central; un réseau de capillaires sanguins; le muscle de BRÜCKE: fascicules musculaires lisses"
+        },
+        {
+          "id": "histology_q26",
+          "question": "",
+          "questionFr": "Concernant la vascularisation sanguine de la paroi gastrique, cochez les propositions justes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Provient du tronc cœliaque",
+            "Comporte un double réseau capillaire intra muqueux, un profond autour des glandes et un superficiel autour des cryptes",
+            "Le réseau capillaire superficiel provient directement du réseau sous séreux",
+            "Comporte des vaisseaux perforants qui traversent la sous muqueuse",
+            "Comporte un réseau sous muqueux"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "correctIndices": [
+            0,
+            1,
+            4
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 26,
+          "lessonQuote": "L’estomac est richement vascularisé, le sang artériel provient du tronc cœliaque... Des vaisseaux perforants qui traversent la musculeuse; Un réseau sous muqueux... Dans la muqueuse: un double réseau capillaire: un profond autour des glandes; un superficiel autour des cryptes"
+        },
+        {
+          "id": "histology_q35",
+          "question": "",
+          "questionFr": "L'un des éléments suivants n'appartient pas à la langue :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Papilles caliciformes",
+            "Epithélium épidermoïde",
+            "Formations lymphoïdes",
+            "Tissu conjonctif",
+            "Des glandes exocrines tubuleuses contournées"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 2,
+          "lessonQuote": "la langue est une masse musculo-conjonctive aplatie, recouverte par une muqueuse de type buccal, hérissée sur sa face supérieure de papilles... au fond du vallum s’abouchent des glandes salivaires séreuses"
+        },
+        {
+          "id": "histology_q36",
+          "question": "",
+          "questionFr": "La couche musculaire de l'œsophage contient : a) Des fibres musculaires lisses dans le 1/3 moyen b) Des fibres musculaires striées dans le 1/4 inférieur c) Une fine lame de conjonctif d) Plexus nerveux de MEISSNER e) Quelques glandes séreuses",
+          "questionEn": "",
+          "options": [
+            "(a, b, d)",
+            "(a, c, d)",
+            "(a, c)",
+            "(a, d)",
+            "(b, c, e)"
+          ],
+          "optionsFr": [
+            "(a, b, d)",
+            "(a, c, d)",
+            "(a, c)",
+            "(a, d)",
+            "(b, c, e)"
+          ],
+          "optionsEn": [
+            "(a, b, d)",
+            "(a, c, d)",
+            "(a, c)",
+            "(a, d)",
+            "(b, c, e)"
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 17,
+          "lessonQuote": "Au niveau du second ¼ sup: elle est mixte lisse et striée... Au niveau de la ½ inf: elle est lisse... entre lesquelles s’intercale le plexus d’AUERBACH"
+        },
+        {
+          "id": "histology_q37",
+          "question": "",
+          "questionFr": "La glande parotide contient : a) Des acini séreux b) Des acini muqueux c) Des croissants de GIANUZZI d) Des îlots lymphoïdes e) Un tissu conjonctif réduit comportant des cellules adipeuses",
+          "questionEn": "",
+          "options": [
+            "(a, d, e)",
+            "(b, d, e)",
+            "(a, c, d, e)",
+            "(a, b, c)",
+            "(b, c, d, e)"
+          ],
+          "optionsFr": [
+            "(a, d, e)",
+            "(b, d, e)",
+            "(a, c, d, e)",
+            "(a, b, c)",
+            "(b, c, d, e)"
+          ],
+          "optionsEn": [
+            "(a, d, e)",
+            "(b, d, e)",
+            "(a, c, d, e)",
+            "(a, b, c)",
+            "(b, c, d, e)"
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "La glande parotide est une glande purement séreuses, source de l’amylase salivaire, elle renferme des ilots lymphoïdes, et des ilots de cellules adipeuses"
+        },
+        {
+          "id": "histology_q38",
+          "question": "",
+          "questionFr": "La muqueuse fundique comporte : a) Un épithélium prismatique simple à pôle apical muqueux fermé b) Des glandes séreuses en tubes droits c) Des glandes de Lieberkühn d) Des cellules pariétales e) Des cryptes basses et larges",
+          "questionEn": "",
+          "options": [
+            "(a, b, e)",
+            "(a, c, e)",
+            "(a, b, d, e)",
+            "(a, d, e)",
+            "(a, c, d, e)"
+          ],
+          "optionsFr": [
+            "(a, b, e)",
+            "(a, c, e)",
+            "(a, b, d, e)",
+            "(a, d, e)",
+            "(a, c, d, e)"
+          ],
+          "optionsEn": [
+            "(a, b, e)",
+            "(a, c, e)",
+            "(a, b, d, e)",
+            "(a, d, e)",
+            "(a, c, d, e)"
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "la muqueuse fundique: présente: des cryptes basses et larges; des glandes tubuleuses et rectilignes... l’épithélium de surface... constitué de cellules à mucus fermées... renferme 04 types cellulaires: mucipares, bordantes [pariétales], principales, endocrines"
+        },
+        {
+          "id": "histology_q39",
+          "question": "",
+          "questionFr": "Concernant la vascularisation sanguine de la paroi gastrique, toutes ces propositions sont justes sauf une laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Provient du tronc cœliaque",
+            "Comporte un réseau sous séreux",
+            "Comporte des vaisseaux perforants qui traversent la sous muqueuse",
+            "Comporte un réseau sous muqueux",
+            "Comporte un réseau intra muqueux"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 26,
+          "lessonQuote": "Des vaisseaux perforants qui traversent la musculeuse; Un réseau sous muqueux"
+        },
+        {
+          "id": "histology_q41",
+          "question": "",
+          "questionFr": "Les valvules conniventes sont des reliefs de la :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Muqueuse",
+            "Sous muqueuse",
+            "Musculeuse",
+            "Muqueuse et la sous muqueuse",
+            "Sous muqueuse et musculeuse"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 30,
+          "lessonQuote": "Les valvules conniventes: ce sont des reliefs de la sous muqueuse"
+        },
+        {
+          "id": "histology_q42",
+          "question": "",
+          "questionFr": "Tous ces éléments appartiennent à la villosité intestinale sauf un lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un épithélium prismatique simple à plateau strié",
+            "Un tissu conjonctif lâche",
+            "Un chylifère central",
+            "Des fascicules du muscle lisse",
+            "Des mucocytes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "épithélium gastrique: constitué de cellules à mucus fermées (mucocytes = cellules mucipares)... épithélium villosité: cellules à plateau strié, cellules caliciformes ou cellules à mucus ouvertes, cellules endocrines"
+        },
+        {
+          "id": "histology_q43",
+          "question": "",
+          "questionFr": "Les glandes de Brünner sont des glandes tubuleuses contournées ramifiées, à sécrétion muqueuse, localisées au niveau de :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La muqueuse de l'estomac",
+            "La sous muqueuse du duodénum",
+            "La sous muqueuse du Jéjunum",
+            "La muqueuse du duodénum uniquement",
+            "La muqueuse du côlon"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 39,
+          "lessonQuote": "Présence de glandes particulières « glandes de Brünner » au niveau de la muqueuse, et peuvent déborder sur la sous muqueuse... En 3 les glandes de Brünner qui caractérisent le duodénum"
+        },
+        {
+          "id": "histology_q45",
+          "question": "",
+          "questionFr": "Les cellules bordantes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Sécrètent la pepsine",
+            "Se localisent dans la région pylorique de l'estomac",
+            "Sont caractérisées par la présence de vésicules sécrétoires de type séreux",
+            "Présentent un système canaliculaire intra cytoplasmique",
+            "Sont pauvres en mitochondries"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 24,
+          "lessonQuote": "Les cellules bordantes ou cellules pariétales: le cytoplasme est riche en mitochondries, et renferme un système canaliculaire intra cytoplasmique, dont les parois sont garnies de microvillosités. les cellules bordantes élaborent l’acide chlorhydrique"
+        },
+        {
+          "id": "histology_q52",
+          "question": "",
+          "questionFr": "Les glandes sous maxillaires se caractérisent par les structures suivantes : (cochez la RF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La présence d'un tissu conjonctif intra lobulaire réduit",
+            "La présence de cellules myo-épithéliales au niveau des acini",
+            "La présence de cellules séreuses",
+            "Une absence des croissants de GIANUZZI",
+            "La présence de canaux excréteurs"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 7,
+          "lessonQuote": "3- l'acinus mixte: renferme à la fois des cellules muqueuses, et des cellules séreuses. Ces derniers s'agencent en périphérie des cellules muqueuses formant le « croissant de GIANUZZI »... La glande sous maxillaire est une glande mixte à prédominance séreuse"
+        },
+        {
+          "id": "histology_q53",
+          "question": "",
+          "questionFr": "L'un des éléments suivants n'appartient pas à la structure histologique de la langue, lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Muscle strie squelettique",
+            "Epithélium épidermoïde",
+            "Des glandes tubuleuses de type séreux",
+            "Un chorion conjonctivo-glandulaires",
+            "Des papilles"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 2,
+          "lessonQuote": "la langue est une masse musculo-conjonctive aplatie, recouverte par une muqueuse de type buccal, hérissée sur sa face supérieure de papilles... au fond du vallum s’abouchent des glandes salivaires séreuses du chorion"
+        },
+        {
+          "id": "histology_q54",
+          "question": "",
+          "questionFr": "Un canal excréteur d'une glande salivaire présentant une lumière étroite bordée par une seule assise de cellules cubiques basses correspond au :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Passage de BOLL",
+            "Canal strié",
+            "Canal excréteur",
+            "Canal collecteur"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 8,
+          "lessonQuote": "1- le canal intercalaire ou « passage de BOLL »: lumière étroite bordée par une seule assise de cellules cubiques basses"
+        },
+        {
+          "id": "histology_q55",
+          "question": "",
+          "questionFr": "Le quart (1/4) inférieur de la paroi de l'œsophage se caractérise par les structures histologiques suivantes : (cochez la RJ) 1- Un épithélium pseudo-stratifié cilié 2- Un chorion de type conjonctivo-glandulaire 3- Un épithélium pluristratifié pavimenteux non kératinisé 4- Une musculature faite de cellules musculaires lisses 5. Un chorion de type conjonctif aglandulaire",
+          "questionEn": "",
+          "options": [
+            "(1+2+3)",
+            "(2+3+4)",
+            "(3+4+5)",
+            "(2+4)"
+          ],
+          "optionsFr": [
+            "(1+2+3)",
+            "(2+3+4)",
+            "(3+4+5)",
+            "(2+4)"
+          ],
+          "optionsEn": [
+            "(1+2+3)",
+            "(2+3+4)",
+            "(3+4+5)",
+            "(2+4)"
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 17,
+          "lessonQuote": "La muqueuse œsophagienne: comporte: un épithélium de type épidermoïde; Un chorion papillaire fait d’un tissu conjonctif lâche, renfermant un infiltrat lymphoïde, des glandes (sécrétant du mucus) réparties dans les portions supérieure et inférieure du tube... Au niveau de la ½ inf: elle est lisse"
+        },
+        {
+          "id": "histology_q56",
+          "question": "",
+          "questionFr": "la muqueuse pylorique se caractérise par : (cochez la RF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des cryptes profondes et étroites",
+            "Des glandes tubuleuses contournées",
+            "La présence de 2 types cellulaires",
+            "La présence de cellules caliciformes",
+            "La présence de cellules endocrines"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "la muqueuse pylorique: présente: des cryptes profondes et étroites; des glandes tubuleuses et contournées... formées d’un épithélium unistratifié simple renfermant 02 types cellulaires reposant sur une lame basale: les mucocytes; Cellules endocrines"
+        },
+        {
+          "id": "histology_q57",
+          "question": "",
+          "questionFr": "examinée en MO, la muqueuse gastrique offre à décrire les couches suivantes sauf une laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Une couche des cryptes",
+            "Une couche de glandes tubuleuses",
+            "Une couche de glandes acineuses",
+            "Une couche lymphoïde"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 20,
+          "lessonQuote": "03 couches superposées: de la lumière gastrique vers l’extérieur on a: - La couche des cryptes; - La couche des glandes; - La couche lymphoïde"
+        },
+        {
+          "id": "histology_q58",
+          "question": "",
+          "questionFr": "Les glandes de Brunner caractérisent la paroi de : (R)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'œsophage",
+            "L'estomac",
+            "Le duodénum",
+            "Le jéjunum",
+            "Le colon"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 39,
+          "lessonQuote": "Le duodénum: ... Présence de glandes particulières « glandes de Brünner »... En 3 les glandes de Brünner qui caractérisent le duodénum"
+        },
+        {
+          "id": "histology_q59",
+          "question": "",
+          "questionFr": "Les glandes de Brunner sont des glandes : (cochez la RJ)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Tubuleuses contournées de la musculeuse duodénale",
+            "acineuses de la sous-muqueuse jéjunale",
+            "séro-muqueuses de la muqueuse gastrique",
+            "Duodénales de type muqueux",
+            "Qui se trouvent au niveau de la sous muqueuse œsophagienne"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 39,
+          "lessonQuote": "Les glandes de Brünner: glandes tubuleuses contournées ramifiées, débouchent au fond des glandes de Lieberkühn. Ce sont des glandes muqueuses à sécrétion muqueuse et alcaline"
+        },
+        {
+          "id": "histology_q60",
+          "question": "",
+          "questionFr": "L'intestin grêle est caractérisé par la présence d'un système d'amplification de surface d'absorption comprenant : (cochez la RF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Plateau strié",
+            "Bordure en brosse",
+            "Valvules conniventes",
+            "Villosité",
+            "Microvillosités"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "La paroi intestinale comporte 03 particularités structurales pour augmenter la surface d’échanges entre la muqueuse et le contenu intestinal: Les valvules conniventes, Les villosités, Les microvillosités"
+        },
+        {
+          "id": "histology_q61",
+          "question": "",
+          "questionFr": "La paroi de l'iléon se caractérise par : 1- La présence de plaques de Peyer 2- La présence de valvules conniventes et de villosités intestinales 3- L'absence de villosités intestinales 4- La présence de glandes de LIEBERKÜHN avec de nombreuses cellules de Paneth 5- L'absence de valvules conniventes",
+          "questionEn": "",
+          "options": [
+            "(1+3+4)",
+            "(1+2+4)",
+            "(1+3+5)",
+            "(1+4+5)"
+          ],
+          "optionsFr": [
+            "(1+3+4)",
+            "(1+2+4)",
+            "(1+3+5)",
+            "(1+4+5)"
+          ],
+          "optionsEn": [
+            "(1+3+4)",
+            "(1+2+4)",
+            "(1+3+5)",
+            "(1+4+5)"
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 40,
+          "lessonQuote": "L’iléon: ... présente à décrire des formations lymphoïdes caractéristiques « les plaques de PEYER »... En 1, valvule connivente. En 2, les villosités intestinales"
+        },
+        {
+          "id": "histology_q64",
+          "question": "",
+          "questionFr": "Le côlon se caractérise par : 1- L'absence de villosités intestinales 2- La présence de follicules clos 3- La présence de glandes de LIEBERKÜHN avec une prédominance en cellules à mucus 4- La présence de villosités intestinales, et une absence de valvules conniventes 5- Une absence totale de villosités intestinales, et de glandes choriales",
+          "questionEn": "",
+          "options": [
+            "(1+3-4)",
+            "(2+3+4)",
+            "(3+4+5)",
+            "(2+3+5)",
+            "(1+2+3)"
+          ],
+          "optionsFr": [
+            "(1+3-4)",
+            "(2+3+4)",
+            "(3+4+5)",
+            "(2+3+5)",
+            "(1+2+3)"
+          ],
+          "optionsEn": [
+            "(1+3-4)",
+            "(2+3+4)",
+            "(3+4+5)",
+            "(2+3+5)",
+            "(1+2+3)"
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 41,
+          "lessonQuote": "Le côlon: Absence de villosités intestinales; Les glandes de LIEBERKÜHN sont profondes... des cellules caliciformes en très grand nombre; La couche lymphoïde est représentée par de volumineux nodules lymphoïdes « follicules clos du côlon »"
+        },
+        {
+          "id": "histology_q69",
+          "question": "",
+          "questionFr": "L'un des éléments suivants n'appartient pas à la structure histologique de la langue :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Epithélium épidermoïde",
+            "Papilles linguales",
+            "Chorion conjonctif",
+            "Des acini sécrétoires",
+            "Des glandes labiales"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 2,
+          "lessonQuote": "la langue est une masse musculo-conjonctive aplatie, recouverte par une muqueuse de type buccal, hérissée sur sa face supérieure de papilles... au fond du vallum s’abouchent des glandes salivaires séreuses du chorion"
+        },
+        {
+          "id": "histology_q70",
+          "question": "",
+          "questionFr": "Les glandes parotides se caractérisent par les structures suivantes : (cochez la RF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La présence de cellules myoépithéliales",
+            "Une prédominance en cellules à mucus",
+            "La présence de formations conjonctives",
+            "La présence de formations lymphoïdes",
+            "La présence de cellules adipeuses"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "La glande parotide est une glande purement séreuses, source de l’amylase salivaire, elle renferme des ilots lymphoïdes, et des ilots de cellules adipeuses"
+        },
+        {
+          "id": "histology_q71",
+          "question": "",
+          "questionFr": "Les glandes de la muqueuse œsophagienne sont des glandes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Tubuleuses contournés",
+            "séreuses",
+            "endocrines",
+            "à mucus",
+            "a pepsine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 17,
+          "lessonQuote": "Un chorion papillaire fait d’un tissu conjonctif lâche, renfermant un infiltrat lymphoïde, des glandes (sécrétant du mucus) réparties dans les portions supérieure et inférieure du tube"
+        },
+        {
+          "id": "histology_q72",
+          "question": "",
+          "questionFr": "la muqueuse fundique se caractérise par : (cochez la RF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des cryptes basses et larges",
+            "Des glandes tubuleuses rectilignes",
+            "La présence de 2 types cellulaires",
+            "La présence de cellules bordantes",
+            "La présence de cellules principales"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "la muqueuse fundique: présente: des cryptes basses et larges; des glandes tubuleuses et rectilignes... renfermant 04 types cellulaires: les cellules mucipares; Les cellules bordantes; Les cellules principales; Les cellules endocrines"
+        },
+        {
+          "id": "histology_q73",
+          "question": "",
+          "questionFr": "L'intestin grêle est caractérisé par la présence d'un système d'amplification de surface d'absorption comprenant: (cochez la RF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Plateau strié",
+            "Bordure en brosse",
+            "Valvules conniventes",
+            "Villosité",
+            "Microvillosités"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "La paroi intestinale comporte 03 particularités structurales pour augmenter la surface d’échanges entre la muqueuse et le contenu intestinal: Les valvules conniventes, Les villosités, Les microvillosités"
+        },
+        {
+          "id": "histology_q74",
+          "question": "",
+          "questionFr": "Les glandes de Brunner sont des glandes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "acineuses de la sous-muqueuse duodénale",
+            "séro-muqueuses de la muqueuse duodénale",
+            "acineuses ramifiées situées dans le duodénum",
+            "Duodénales de type muqueux",
+            "Qui se trouvent au niveau de la sous muqueuse duodénale seulement"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 39,
+          "lessonQuote": "Les glandes de Brünner: ... Ce sont des glandes muqueuses à sécrétion muqueuse et alcaline"
+        },
+        {
+          "id": "histology_q75",
+          "question": "",
+          "questionFr": "La muqueuse colique se caractérise par les éléments suivants : (cochez la RF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Absence de villosités intestinales",
+            "La présence des glandes de Lieberkühn",
+            "L'absence d'entérocytes",
+            "La présence des cellules caliciformes",
+            "La présence de nodules lymphoïdes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 42,
+          "lessonQuote": "elles sont faite de 03 types de cellules: des entérocytes typiques; des cellules caliciformes en très grand nombre; des cellules endocrines"
+        },
+        {
+          "id": "histology_q76",
+          "question": "",
+          "questionFr": "L'un des critères suivants permet de reconnaitre la cellule bordante de l'estomac :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La présence d'un appareil de Golgi très développé",
+            "La présence d'un réticulum endoplasmique granuleux réduit",
+            "La présence de mitochondries peu nombreuses",
+            "La présence de fines vacuoles cytoplasmiques",
+            "La présence d'un système canaliculaire intra cytoplasmique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 24,
+          "lessonQuote": "Les cellules bordantes ou cellules pariétales: ... le cytoplasme est riche en mitochondries, et renferme un système canaliculaire intra cytoplasmique, dont les parois sont garnies de microvillosités"
+        },
+        {
+          "id": "histology_q77",
+          "question": "",
+          "questionFr": "A quelle formation histologique correspond le plexus de Meissner de la paroi digestive :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Formation lymphoïde située dans la muqueuse",
+            "Formation nerveuse située dans la sous muqueuse",
+            "Formation vasculaire située dans la muqueuse",
+            "Formation nerveuse située dans la musculeuse",
+            "Formation vasculaire située dans la muscularismucosae"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 12,
+          "lessonQuote": "2. Plexus de Meissner (plexus sous-muqueux): Localisation : dans la sous-muqueuse"
+        },
+        {
+          "id": "histology_q78",
+          "question": "",
+          "questionFr": "Parmi les éléments suivants, lequel n'appartient pas au chorion de la villosité intestinale:",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Fascicules de fibres musculaires lisses",
+            "Tissu conjonctif glandulaire",
+            "Vaisseaux lymphatiques",
+            "Capillaires sanguins",
+            "Des fibres nerveuses"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 35,
+          "lessonQuote": "Le stroma de la villosité intestinale: offre à décrire 04 constituants: un tissu conjonctif lâche; un chylifère central; un réseau de capillaires sanguins; le muscle de BRÜCKE: fascicules musculaires lisses"
+        },
+        {
+          "id": "histology_q85",
+          "question": "",
+          "questionFr": "Concernant la cavité buccale une proposition est fausse, laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La surface supérieure de la langue est hérissée par des excroissances appelées papilles",
+            "Les bourgeons du goût sont situés à la base des papilles caliciformes et des papilles fongiformes",
+            "Le muscle de la langue est formé de fibres musculaires striées squelettiques",
+            "La langue est tapissé d'un épithélium de type malpighien non kératinisé",
+            "La muqueuse buccale repose sur un tissu conjonctif lâche au niveau des joues"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "Les papilles fongiformes: l’épithélium renferme sur les faces latérales des bourgeons du goût... Les papilles caliciformes: l’épithélium renferme des bourgeons du goût"
+        },
+        {
+          "id": "histology_q86",
+          "question": "",
+          "questionFr": "Concernant la paroi du tube digestif, une proposition est fausse, laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Elle est constituée de 05 tuniques",
+            "La muqueuse est la couche qui borde la lumière, et elle est identique tout le long du tube digestif",
+            "Le plexus de Meissner est situé dans la couche sous-muqueuse",
+            "Le plexus d'Auerbach est situé dans la musculeuse",
+            "L'épithélium de la muqueuse est d'origine entoblastique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "بنية المخاطية تختلف جذرياً باختلاف وظيفة كل جزء: مالبيغي غير متقرن بالمريء، أسطواني إفرازي بالمعدة، امتصاصي مهدب بالمعي الدقيق، وعميق غني بالخلايا الكأسية بالقولون.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 12,
+          "lessonQuote": "La paroi du tube digestif est constituée de 05 tuniques..."
+        },
+        {
+          "id": "histology_q87",
+          "question": "",
+          "questionFr": "Concernant l'œsophage : 1. L'œsophage dérive de l'intestin moyen. 2. L'épithélium de l'œsophage est pavimenteux pluristratifié malpighien kératinisé 3. A la jonction œso-gastrique l'épithélium œsophagien est brutalement remplacé par l'épithélium cylindrique gastrique 4. Le chorion de la muqueuse œsophagienne renferme un infiltrat lymphoïde, et des glandes sécrétant du mucus. 5. La musculeuse de l'œsophage est composée de deux couches, une interne longitudinale et une externe circulaire.",
+          "questionEn": "",
+          "options": [
+            "(1+2+4)",
+            "(1+3+4)",
+            "(3+4)",
+            "(1+3)",
+            "(1+4)"
+          ],
+          "optionsFr": [
+            "(1+2+4)",
+            "(1+3+4)",
+            "(3+4)",
+            "(1+3)",
+            "(1+4)"
+          ],
+          "optionsEn": [
+            "(1+2+4)",
+            "(1+3+4)",
+            "(3+4)",
+            "(1+3)",
+            "(1+4)"
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 17,
+          "lessonQuote": "La muqueuse œsophagienne: comporte: un épithélium de type épidermoïde; Un chorion papillaire fait d’un tissu conjonctif lâche, renfermant un infiltrat lymphoïde, des glandes (sécrétant du mucus)... il fait suite à l’épithélium pluristratifié de l’œsophage sans transition au niveau du cardia"
+        },
+        {
+          "id": "histology_q88",
+          "question": "",
+          "questionFr": "les glandes salivaires : 1. Ce sont des glandes exocrines, tubulo-acineuses, composées, de type congloméré 2. Les glandes sous maxillaires sont composées d'un mélange de cellules séreuses et muqueuses. 3. Les glandes parotides sont constituées de cellules sécrétant du mucus 4. Contiennent des canaux striés limités par des cellules qui réabsorbent les ions",
+          "questionEn": "",
+          "options": [
+            "(1+2+3)",
+            "(2+3+4)",
+            "(1+3+4)",
+            "(1+2+4)",
+            "(1+2)"
+          ],
+          "optionsFr": [
+            "(1+2+3)",
+            "(2+3+4)",
+            "(1+3+4)",
+            "(1+2+4)",
+            "(1+2)"
+          ],
+          "optionsEn": [
+            "(1+2+3)",
+            "(2+3+4)",
+            "(1+3+4)",
+            "(1+2+4)",
+            "(1+2)"
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "Ce sont des glandes exocrines, tubulo-acineuses, composées, de type congloméré... La glande sous maxillaire est une glande mixte... le canal strié: le pôle basal contient des striations, caractéristique d’une activité d’échange ioniques... La glande parotide est une glande purement séreuse"
+        },
+        {
+          "id": "histology_q89",
+          "question": "",
+          "questionFr": "La muqueuse pylorique comporte : 1. un épithélium prismatique simple à pôle apical muqueux fermé 2. des glandes séreuses en tubes droits 3. des glandes de Lieberkühn 4. des cellules pariétales 5. des cryptes étroites et profondes",
+          "questionEn": "",
+          "options": [
+            "(1+2+4)",
+            "(1+2+5)",
+            "(1+2)",
+            "(1+4)",
+            "(1+5)"
+          ],
+          "optionsFr": [
+            "(1+2+4)",
+            "(1+2+5)",
+            "(1+2)",
+            "(1+4)",
+            "(1+5)"
+          ],
+          "optionsEn": [
+            "(1+2+4)",
+            "(1+2+5)",
+            "(1+2)",
+            "(1+4)",
+            "(1+5)"
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "la muqueuse pylorique: présente: des cryptes profondes et étroites; des glandes tubuleuses et contournées... l’épithélium de surface... constitué de cellules à mucus fermées"
+        },
+        {
+          "id": "histology_q90",
+          "question": "",
+          "questionFr": "Examinée au MO au fort grossissement avec des techniques spéciales, les glandes fundiques apparaissent formées des cellules suivantes sauf une, laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Cellules mucipares",
+            "Cellules principales",
+            "Cellules bordantes",
+            "Cellules de Paneth",
+            "Cellules endocrines"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 22,
+          "lessonQuote": "Les glandes fundiques: ... renfermant 04 types cellulaires: les cellules mucipares; Les cellules bordantes; Les cellules principales; Les cellules endocrines"
+        },
+        {
+          "id": "histology_q91",
+          "question": "",
+          "questionFr": "Quel est l'élément qui n'appartient pas au système d'amplification de la paroi intestinale :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Valvules conniventes",
+            "Villosités intestinales",
+            "Glandes de Lieberkühn",
+            "Microvillosités",
+            "Anses intestinales"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الإجابة e، وكذلك c (Glandes de Lieberkühn).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "La paroi intestinale comporte 03 particularités structurales pour augmenter la surface d’échanges entre la muqueuse et le contenu intestinal: Les valvules conniventes, Les villosités, Les microvillosités"
+        },
+        {
+          "id": "histology_q92",
+          "question": "",
+          "questionFr": "les plaques de PEYER sont : (cochez la réponse juste) 1. De volumineux nodules lymphoïdes fusionnés 2. des follicules lymphoïdes isolés 3. situés à cheval sur la muqueuse et la celluleuse 4. situés dans la musculeuse 5. situés dans l'iléon",
+          "questionEn": "",
+          "options": [
+            "(1, 3, 5)",
+            "(2, 4, 5)",
+            "(2, 3, 5)",
+            "(1, 4, 5)",
+            "(1, 5)"
+          ],
+          "optionsFr": [
+            "(1, 3, 5)",
+            "(2, 4, 5)",
+            "(2, 3, 5)",
+            "(1, 4, 5)",
+            "(1, 5)"
+          ],
+          "optionsEn": [
+            "(1, 3, 5)",
+            "(2, 4, 5)",
+            "(2, 3, 5)",
+            "(1, 4, 5)",
+            "(1, 5)"
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 40,
+          "lessonQuote": "L’iléon: ... des formations lymphoïdes caractéristiques « les plaques de PEYER »: volumineux nodules lymphoïdes fusionnés, situé à cheval sur la muqueuse et la celluleuse"
+        },
+        {
+          "id": "histology_q93",
+          "question": "",
+          "questionFr": "La muqueuse colique est caractérisée par : 1. Présence des villosités intestinales, et absence des glandes de Lieberkühn 2. Absence de villosités intestinales, et présence de glandes de Lieberkühn 3. Présence des cellules de Paneth 4. Absence de nodules lymphoïdes 5. Présence d'entérocytes",
+          "questionEn": "",
+          "options": [
+            "(1+4)",
+            "(1+5)",
+            "(2+3)",
+            "(2+4)",
+            "(2+5)"
+          ],
+          "optionsFr": [
+            "(1+4)",
+            "(1+5)",
+            "(2+3)",
+            "(2+4)",
+            "(2+5)"
+          ],
+          "optionsEn": [
+            "(1+4)",
+            "(1+5)",
+            "(2+3)",
+            "(2+4)",
+            "(2+5)"
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 41,
+          "lessonQuote": "Le côlon: Absence de villosités intestinales... Les glandes de LIEBERKÜHN sont profondes... faites de 03 types de cellules: des entérocytes typiques, des cellules caliciformes en très grand nombre, des cellules endocrines"
+        },
+        {
+          "id": "histology_q94",
+          "question": "",
+          "questionFr": "Examinée au MO au fort grossissement avec des techniques spéciale, les glandes fundiques apparaissent formées de :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Cellule à mucus, des cellules à HCL, et des cellules principales",
+            "Des cellules à mucus uniquement",
+            "Des cellules principales, des cellules endocrines, des cellules bordantes, et des cellules mucipares",
+            "Des cellules endocrines, des cellules à HCl, et des cellules principales",
+            "Des entérocytes, des cellules à HCL, des cellules endocrines et des cellules principales"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 22,
+          "lessonQuote": "Les glandes fundiques: ... renfermant 04 types cellulaires reposant sur une lame basale: les cellules mucipares; Les cellules bordantes; Les cellules principales; Les cellules endocrines"
+        },
+        {
+          "id": "histology_q97",
+          "question": "",
+          "questionFr": "La papille linguale est constituée d'un axe conjonctivo-vasculaire, et un épithélium de type épidermoïde.",
+          "questionEn": "",
+          "options": [
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Vrai",
+            "Faux"
+          ],
+          "optionsEn": [
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            ""
+          ],
+          "pageNumber": 3,
+          "lessonQuote": "Chaque papille linguale comporte: 1. Un axe conjonctivo-vasculaire principale unique ou ramifié; 2. Un épithélium de revêtement de type épidermoïde"
+        },
+        {
+          "id": "histology_q98",
+          "question": "",
+          "questionFr": "La glande parotide est une glande salivaire de type :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Muqueux",
+            "Mixte à prédominance muqueux",
+            "Mixte à prédominance séreux",
+            "Séreux",
+            "Toutes ces propositions sont fausses"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "La glande parotide est une glande purement séreuses, source de l’amylase salivaire"
+        },
+        {
+          "id": "histology_q99",
+          "question": "",
+          "questionFr": "Le système nerveux intrinsèque du tube digestif :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "se compose de deux plexus situés entre les deux couches musculaires",
+            "est considéré comme un petit cerveau",
+            "son plexus d'Auerbach est responsable des sécrétions gastro-intestinales",
+            "son plexus de Meissner est responsable du contrôle moteur",
+            "aucune de ces propositions n'est juste"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 15,
+          "lessonQuote": "Les plexus nerveux intrinsèques (système nerveux entérique): Ils fonctionnent presque comme un « cerveau intestinale »"
+        },
+        {
+          "id": "histology_q100",
+          "question": "",
+          "questionFr": "Le système digestif possède un système nerveux propre à lui, ce dernier :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "assure tout seul la motilité digestive",
+            "se nomme système extrinsèque",
+            "est formé de 3 plexus",
+            "comporte un plexus myentérique situé dans la sous muqueuse",
+            "son système de Meissner s'occupe surtout des sécrétions gastro-intestinales et du débit sanguin local"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "الإجابة C أو E.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 15,
+          "lessonQuote": "Les plexus nerveux intrinsèques... ils sont au nombre de 3: 1. Plexus d’Auerbach... 2. Plexus de Meissner: Rôle : régulation des glandes, de la vascularisation... 3. Plexus d’Isisawa"
+        }
+      ]
+    },
+    {
+      "id": "histology_lesson2",
+      "title": "",
+      "titleFr": "Les glandes annexes TD",
+      "titleEn": "",
+      "questions": [
+        {
+          "id": "histology_q10",
+          "question": "",
+          "questionFr": "Le foie : 1. C'est la plus volumineuse glande de l'organisme. 2. Il est exclusivement exocrine et sécrète uniquement la bile. 3. Son activité endocrine inclut la production de protéines sanguines. 4. Il est interposé sur la circulation porto-cave. 5. Son origine embryologique est mésoblastique.",
+          "questionEn": "",
+          "options": [
+            "(1, 2, 3)",
+            "(1, 3, 4)",
+            "(1, 3, 5)",
+            "(1, 4, 5)",
+            "(1, 2, 5)"
+          ],
+          "optionsFr": [
+            "(1, 2, 3)",
+            "(1, 3, 4)",
+            "(1, 3, 5)",
+            "(1, 4, 5)",
+            "(1, 2, 5)"
+          ],
+          "optionsEn": [
+            "(1, 2, 3)",
+            "(1, 3, 4)",
+            "(1, 3, 5)",
+            "(1, 4, 5)",
+            "(1, 2, 5)"
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 2,
+          "lessonQuote": "Le foie est la plus volumineuse glande de l’organisme... C’est une glande amphicrine, interposée sur la circulation porto-cave... la sécrétion endocrine: regroupe de nombreuses protéines sanguines... Le foie a une origine entoblastique"
+        },
+        {
+          "id": "histology_q11",
+          "question": "",
+          "questionFr": "Concernant l'organisation histologique du foie, toutes ces propositions sont justes sauf :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La capsule de Glisson est formée de fibres conjonctives.",
+            "Les espaces portes contiennent une branche de la veine porte, une branche de l'artère hépatique et un canal biliaire.",
+            "Le lobule hépatique est limité complètement par une capsule conjonctive dense.",
+            "La veine centro- lobulaire est située au centre du lobule hépatique.",
+            "Les espaces portes sont aussi appelés espaces de Kiernan."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 3,
+          "lessonQuote": "Découpé par des travées conjonctives incomplètes en lobules... limité incomplètement par des plages conjonctives: espaces portes, ou espaces de KIERNAN"
+        },
+        {
+          "id": "histology_q12",
+          "question": "",
+          "questionFr": "Concernant la vascularisation du foie : 1. Le foie possède un double système vasculaire : fonctionnel et nourricier. 2. Le système porto-sus hépatique est purement artériel. 3. La veine centro-lobulaire collecte le sang des sinusoïdes et le draine vers la veine sus- hépatique. 4. L'artère hépatique contribue à la circulation fonctionnelle du foie. 5. Les capillaires sinusoïdes assurent les échanges entre le sang et les hépatocytes.",
+          "questionEn": "",
+          "options": [
+            "(1, 2, 3, 5)",
+            "(1, 2, 3, 4)",
+            "(1, 2, 3, 4, 5)",
+            "(1)",
+            "(1, 3, 5)"
+          ],
+          "optionsFr": [
+            "(1, 2, 3, 5)",
+            "(1, 2, 3, 4)",
+            "(1, 2, 3, 4, 5)",
+            "(1)",
+            "(1, 3, 5)"
+          ],
+          "optionsEn": [
+            "(1, 2, 3, 5)",
+            "(1, 2, 3, 4)",
+            "(1, 2, 3, 4, 5)",
+            "(1)",
+            "(1, 3, 5)"
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "Le lobule hépatique possède un double système vasculaire sanguin: 1- un système fonctionnel: Purement veineux, issu de la veine porte... Ce réseau est drainé par la veine centro lobulaire... gagne la veine sus hépatique... 2- un système nourricier: Artério-veineux, provenant des ramifications interlobulaires des branches de l’artère hépatique"
+        },
+        {
+          "id": "histology_q13",
+          "question": "",
+          "questionFr": "Concernant le pancréas exocrine : 1. Le pancréas exocrine est une glande séreuse pure. 2. Les acini pancréatiques contiennent des cellules centro-acineuses. 3. Contrairement aux glandes salivaires, le pancréas possède des cellules myoépithéliales. 4. Les acini séreux contiennent des cellules riches en grains de mucigènes. 5. Le pancréas exocrine est organisé en lobules séparés par du tissu conjonctif.",
+          "questionEn": "",
+          "options": [
+            "(1, 2, 5)",
+            "(1, 2, 4)",
+            "(1, 3, 4)",
+            "(1, 2, 3)",
+            "(2, 3, 5)"
+          ],
+          "optionsFr": [
+            "(1, 2, 5)",
+            "(1, 2, 4)",
+            "(1, 3, 4)",
+            "(1, 2, 3)",
+            "(2, 3, 5)"
+          ],
+          "optionsEn": [
+            "(1, 2, 5)",
+            "(1, 2, 4)",
+            "(1, 3, 4)",
+            "(1, 2, 3)",
+            "(2, 3, 5)"
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 9,
+          "lessonQuote": "Le pancréas exocrine est une glande séreuse pure... par rapport à l’acinus salivaire il existe 2 différences importantes: L’absence de cellules myoépithéliales, La présence de cellules centro-acineuses"
+        },
+        {
+          "id": "histology_q14",
+          "question": "",
+          "questionFr": "Concernant les canaux excréteurs du pancréas : 1. Les tubes intercalaires sont bordés par un épithélium cubique simple. 2. Les canaux intra-lobulaires contiennent des cellules striées comme dans les glandes salivaires. 3. Les canaux interlobulaires possèdent un épithélium prismatique simple. 4. Le canal de Wirsung est le canal excréteur principal du pancréas. 5. Le sphincter d'ODDI régule uniquement l'écoulement du suc pancréatique dans le duodénum.",
+          "questionEn": "",
+          "options": [
+            "(1, 3, 4)",
+            "(1, 2, 5)",
+            "(2, 3, 4)",
+            "(1, 3, 4, 5)",
+            "(1, 2, 3, 4)"
+          ],
+          "optionsFr": [
+            "(1, 3, 4)",
+            "(1, 2, 5)",
+            "(2, 3, 4)",
+            "(1, 3, 4, 5)",
+            "(1, 2, 3, 4)"
+          ],
+          "optionsEn": [
+            "(1, 3, 4)",
+            "(1, 2, 5)",
+            "(2, 3, 4)",
+            "(1, 3, 4, 5)",
+            "(1, 2, 3, 4)"
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 9,
+          "lessonQuote": "1- Les tubes intercalaires: ils sont bordés par un épithélium cubique simple; 2- Les conduits intra lobulaires... on ne retrouve pas des cellules striées comme celles des canaux intra lobulaires des glandes salivaires; 3- Les canaux interlobulaires... leurs épithélium est prismatique simple; canal excréteur principal, le canal de Wirsung"
+        },
+        {
+          "id": "histology_q15",
+          "question": "",
+          "questionFr": "Concernant la paroi de la vésicule biliaire, toutes ces propositions sont justes sauf :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La muqueuse comporte un épithélium prismatique simple avec des cellules à plateau strié.",
+            "La musculeuse contient une organisation plexiforme au niveau du corps de la vésicule.",
+            "L'adventice est remplacée par un feuillet péritonéal sur la face péritonéale de la vésicule.",
+            "Les replis muqueux disparaissent lorsque la vésicule est remplie de bile.",
+            "La vésicule biliaire possède des glandes tubulo-acineuses dans la muqueuse."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 8,
+          "lessonQuote": "Muqueuse: comporte de nombreux replis muqueux, lié à l’état de vacuité de l’organe, ces replis disparaissent lorsque la vésicule est pleine. l’épithélium est prismatique simple contient des cellules à plateau strié, et des cellules caliciformes, et de rares cellules endocrines. La musculeuse: une couche plexiforme au niveau du corps... Le feuillet viscéral du péritoine remplace l’adventice"
+        },
+        {
+          "id": "histology_q16",
+          "question": "",
+          "questionFr": "Concernant les voies biliaires, toutes ces propositions sont justes sauf :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La vésicule biliaire est tapissée par un épithélium prismatique simple.",
+            "Les canaux biliaires extra-hépatiques sont bordés par un épithélium stratifié.",
+            "Les replis muqueux de la vésicule biliaire disparaissent lorsqu'elle est pleine.",
+            "L'adventice des voies biliaires est riche en fibres élastiques.",
+            "Les glandes tubuleuses ramifiées sont présentes dans le chorion des voies biliaires."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 7,
+          "lessonQuote": "Une muqueuse: un épithélium unistratifié, fait de cellules prismatiques, portant un plateau strié apical"
+        },
+        {
+          "id": "histology_q17",
+          "question": "",
+          "questionFr": "Concernant la veine centro-lobulaire du foie : 1. Elle est constituée d'un endothélium simple reposant sur une fine lame basale. 2. Elle reçoit le sang des capillaires sinusoïdes hépatiques. 3. Elle transporte un sang riche en oxygène pour nourrir les hépatocytes. 4. Sa paroi est riche en fibres musculaires lisses pour réguler le flux sanguin. 5. Elle draine le sang vers les veines sus-hépatiques, puis vers la veine cave inférieure.",
+          "questionEn": "",
+          "options": [
+            "(1, 2, 5)",
+            "(1, 2, 4, 5)",
+            "(1, 4)",
+            "(2, 3, 5)",
+            "(2, 5)"
+          ],
+          "optionsFr": [
+            "(1, 2, 5)",
+            "(1, 2, 4, 5)",
+            "(1, 4)",
+            "(2, 3, 5)",
+            "(2, 5)"
+          ],
+          "optionsEn": [
+            "(1, 2, 5)",
+            "(1, 2, 4, 5)",
+            "(1, 4)",
+            "(2, 3, 5)",
+            "(2, 5)"
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "Ce réseau est drainé par la veine centro lobulaire, qui chemine dans l’axe du lobule, gagne la veine sus lobulaire, puis la veine sus hépatique, qui se termine dans la veine cave inférieure"
+        },
+        {
+          "id": "histology_q25",
+          "question": "",
+          "questionFr": "Les glandes sublinguales se caractérisent par la présence des constituants suivants, sauf un lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La présence de cellules acineuses de type séreux",
+            "La présence de cellules myo- épithéliales",
+            "La présence de cellules centro-acineuses",
+            "Une prédominance en cellules à mucus",
+            "La présence de canaux excréteurs"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "par rapport à l’acinus salivaire il existe 2 différences importantes: L’absence de cellules myoépithéliales, La présence de cellules centro-acineuses"
+        },
+        {
+          "id": "histology_q27",
+          "question": "",
+          "questionFr": "L'espace porte comporte : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Une artère branche de l'artère hépatique",
+            "Une veine branche de la veine hépatique",
+            "Des capillaires lymphatiques",
+            "Canalicule biliaire",
+            "Une veine branche de la veine porte"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "correctIndices": [
+            0,
+            2,
+            4
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "l’espace porte: 1- une artère branche de l’artère hépatique; 2- une veine branche de la veine porte; 3- des fentes ou capillaires lymphatiques; 4- canal biliaire"
+        },
+        {
+          "id": "histology_q28",
+          "question": "",
+          "questionFr": "Le vaisseau efférent du foie est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La veine porte",
+            "La veine cave inférieure",
+            "L'artère hépatique",
+            "La veine sus-hépatique",
+            "L'aorte"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "Ce réseau est drainé par la veine centro lobulaire... gagne la veine sus lobulaire, puis la veine sus hépatique, qui se termine dans la veine cave inférieure"
+        },
+        {
+          "id": "histology_q29",
+          "question": "",
+          "questionFr": "Le système vasculaire nourricier du lobule hépatique est : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un système vasculaire purement veineux intercalé entre la veine porte et la veine centro lobulaire",
+            "Un système vasculaire provenant des ramifications interlobulaires des branches de l'artère hépatique",
+            "Un système vasculaire artério-veineux intercalé entre l'artère hépatique et la veine porte",
+            "Un système hépatico-sus hépatique",
+            "Un système purement artériel représenté par le réseau capillaire sinusoïde"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "correctIndices": [
+            1,
+            3
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "2- un système nourricier: Artério-veineux, provenant des ramifications interlobulaires des branches de l’artère hépatique, c’est le système « hépatico-sus hépatique »"
+        },
+        {
+          "id": "histology_q30",
+          "question": "",
+          "questionFr": "L'espace de DISSE est : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un espace qui sépare 02 hépatocytes adjacents",
+            "Un espace qu'on peut voir en Microscopie optique",
+            "Un espace situé entre les travées de Remak",
+            "Un espace qui sépare les pôles vasculaires hépatocytaires des capillaires sinusoïdes",
+            "Un espace qu'on peut voir en microscopie électronique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "correctIndices": [
+            3,
+            4
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "cellule endothéliale: séparée de l’hépatocyte par un espace « espace de DISSE »... Hépatocyte en Microscopie Electronique: Espace de Disse"
+        },
+        {
+          "id": "histology_q31",
+          "question": "",
+          "questionFr": "La cellule de Kuppfer, est une cellule :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Phagocytaire",
+            "De soutien",
+            "Epithéliale",
+            "De stockage",
+            "De renouvellement"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "la cellule de Küpffer: cellule phagocytaire, situé dans la lumière du capillaire, participe à l’épuration du sang pouvant phagocyter les bactéries et parasites circulants"
+        },
+        {
+          "id": "histology_q32",
+          "question": "",
+          "questionFr": "Dans le concept d'organisation lobulaire du foie, une proposition est fausse laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La branche de la veine porte se situe à la périphérie du lobule.",
+            "Les espaces portes sont en périphérie du lobule.",
+            "Le trajet de la bile produite par les hépatocytes s'effectue vers la périphérie du lobule.",
+            "Le trajet du sang s'effectue de l'espace porte, vers la veine centro lobulaire.",
+            "Les travées d'hépatocytes s'étendent entre la veine porte et l'artère hépatique du lobule."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "S’étend de la veine centro-lobulaire, aux espaces portes... Les cellules hépatiques « hépatocytes » disposées en travées radiaires « travées de REMAK »"
+        },
+        {
+          "id": "histology_q33",
+          "question": "",
+          "questionFr": "Les cellules de ITO : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "On les trouve dans l'espace de DISSE",
+            "Sont des cellules phagocytaires",
+            "Sont responsables du renouvellement des hépatocytes",
+            "Ce sont des cellules de stockage",
+            "Ce sont des cellules de défense"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "correctIndices": [
+            0,
+            3
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "La cellule de Ito: se trouve dans l’espace de DISSE; elle stocke la graisse"
+        },
+        {
+          "id": "histology_q34",
+          "question": "",
+          "questionFr": "Le pancréas : (cochez les réponses justes)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Comporte des unités sécrétantes acineuses",
+            "Est constituée de cellules à sécrétion séreuse et muqueuse",
+            "Comporte des cellules myo- épithéliales à la périphérie de l'acinus",
+            "Comporte des cellules centro-acineuses",
+            "Est une glande amphicrine homotypique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "correctIndices": [
+            0,
+            3
+          ],
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 9,
+          "lessonQuote": "Le pancréas exocrine est une glande séreuse pure... Les acini séreux... L’absence de cellules myoépithéliales, La présence de cellules centro-acineuses"
+        },
+        {
+          "id": "histology_q40",
+          "question": "",
+          "questionFr": "Le vaisseau efférent du foie est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La veine porte",
+            "La veine cave inférieure",
+            "L'artère hépatique",
+            "La veine sus hépatique",
+            "L'aorte"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "Ce réseau est drainé par la veine centro lobulaire... gagne la veine sus lobulaire, puis la veine sus hépatique"
+        },
+        {
+          "id": "histology_q44",
+          "question": "",
+          "questionFr": "Dans le concept d'organisation lobulaire du foie, une proposition est fausse laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La branche de la veine porte se situe à la périphérie du lobule.",
+            "Les espaces portes sont en périphérie du-lobule.",
+            "Le trajet de la bile produite par les hépatocytes s'effectue vers la périphérie du lobule.",
+            "Le trajet du sang s'effectue de l'espace porte, vers la veine-centro lobulaire.",
+            "Les travées d'hépatocytes s'étendent entre la veine porte et l'artère hépatique du lobule."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "B- le parenchyme intralobulaire: S’étend de la veine centro-lobulaire, aux espaces portes... Les cellules hépatiques « hépatocytes » disposées en travées radiaires « travées de REMAK »"
+        },
+        {
+          "id": "histology_q46",
+          "question": "",
+          "questionFr": "Le système vasculaire fonctionnel du lobule hépatique est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un système vasculaire purement veineux intercalé entre la branche de la veine porte et la veine centro lobulaire",
+            "Un système vasculaire provenant des ramifications de l'artère hépatique",
+            "Un système vasculaire artério- veineux intercalés entre l'artère hépatique et la veine porte",
+            "Un système vasculaire purement veineux intercalé entre l'artère péri lobulaire et la veine péri lobulaire",
+            "Un système artériel représenté par le réseau capillaire sinusoïde"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "1- un système fonctionnel: Purement veineux, issu de la veine porte, c’est le « système porto-sus hépatique »... drainé par la veine centro lobulaire"
+        },
+        {
+          "id": "histology_q47",
+          "question": "",
+          "questionFr": "Les cellules de ITO :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "On les trouvent dans les capillaires sinusoïdes",
+            "Sont des cellules phagocytaires",
+            "Sont responsable du renouvellement des hépatocytes",
+            "Ce sont des cellules de stockage",
+            "Ce sont des cellules de défense"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "La cellule de Ito: se trouve dans l’espace de DISSE; elle stocke la graisse"
+        },
+        {
+          "id": "histology_q48",
+          "question": "",
+          "questionFr": "Lequel des critères énumérés ci-dessous permet de reconnaitre le pancréas exocrine par rapport à la parotide ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des cellules acineuses de types séreux",
+            "Les cellules centro- acineuses",
+            "Les canaux excréteurs intra lobulaires",
+            "Les canaux excréteurs intercalaires",
+            "Les cellules myoépithéliales"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "par rapport à l’acinus salivaire il existe 2 différences importantes: L’absence de cellules myoépithéliales, La présence de cellules centro-acineuses"
+        },
+        {
+          "id": "histology_q49",
+          "question": "",
+          "questionFr": "La paroi de la vésicule biliaire comporte les éléments suivants sauf un, lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Une muqueuse avec de nombreux replis, liés à l'état de vacuité de l'organe",
+            "Une couche musculaire longitudinale interne, et circulaire externe au niveau du col de l'organe",
+            "Une musculeuse plexiforme au niveau du corps de la vésicule",
+            "Un épithélium prismatique simple fait de cellules à plateau strié, et des cellules mucipares, et de rares cellules endocrines",
+            "Un feuillet viscéral sur la face péritonéale de la vésicule biliaire"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "في الدرس تسمى هذه الخلايا caliciformes (الخلايا الكأسية).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 8,
+          "lessonQuote": "l’épithélium est prismatique simple contient des cellules à plateau strié, et des cellules caliciformes, et de rares cellules endocrines"
+        },
+        {
+          "id": "histology_q50",
+          "question": "",
+          "questionFr": "Les canaux biliaires intra-hépatiques sont des conduits véhiculant la bile et délimités par :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un épithélium cylindrique pseudostratifié",
+            "Un épithélium cubique simple",
+            "Un épithélium endothéliforme dépourvu de membrane basale",
+            "Une simple dépression en gouttière des parois des cellules hépatiques adjacentes",
+            "Une simple dépression en gouttière des parois des cellules endothéliales adjacentes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "canal biliaire: section de conduit à lumière large bordée d’un épithélium cubique simple"
+        },
+        {
+          "id": "histology_q51",
+          "question": "",
+          "questionFr": "Le sang qui pénètre dans le foie par l'artère hépatique :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Est fortement oxygéné",
+            "Chemine dans le système fonctionnel du foie",
+            "Contient des métabolites de l'hémoglobine produits dans la rate",
+            "Est déversé dans des capillaires vrais inter hépatocytaires",
+            "Contient de la bile formée par les hépatocytes à partir des métabolites"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "2- un système nourricier: Artério-veineux, provenant des ramifications interlobulaires des branches de l’artère hépatique, c’est le système « hépatico-sus hépatique »"
+        },
+        {
+          "id": "histology_q62",
+          "question": "",
+          "questionFr": "Les canalicules biliaires sont de fins conduits véhiculant la bile et délimités par :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un épithélium cylindrique reposant sur une membrane basale",
+            "Un épithélium unistratifié cubique reposant sur une membrane basale",
+            "Un épithélium endothéliforme dépourvu de membrane basale",
+            "Une simple dépression en gouttière des parois des cellules endothéliales adjacentes",
+            "Une simple dépression en gouttière des parois des hépatocytes adjacentes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "Hépatocyte en Microscopie Electronique: Pôle biliaire: Canalicule biliaire"
+        },
+        {
+          "id": "histology_q63",
+          "question": "",
+          "questionFr": "Le parenchyme intra lobulaire du foie comporte les constituants suivants sauf un lequel :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des travées hépatiques",
+            "Des capillaires sinusoïdes",
+            "Une trame conjonctive de soutien",
+            "Des capillaires fenêtrés",
+            "Des canalicules biliaires"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "B- le parenchyme intalobulaire: S’étend de la veine centro-lobulaire, aux espaces portes, on lui reconnait 4 types de constituants: - Les cellules hépatiques « hépatocytes » disposées en travées radiaires « travées de REMAK »; - Des capillaires sanguins « capillaires radiés » du foie: Ce sont des capillaires sinusoïdes; - Une trame conjonctive de soutien « fibres grillagées »; - Les canalicules biliaires"
+        },
+        {
+          "id": "histology_q65",
+          "question": "",
+          "questionFr": "Concernant le lobule hépatique, toute ces propositions sont justes sauf une laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Les espaces portes se trouvent en périphérie du lobule",
+            "Le trajet du sang va de la périphérie vers le centre du lobule",
+            "Le trajet de la bile produite par les hépatocytes s'effectue vers la périphérie du lobule",
+            "Entre les travées des hépatocytes, se localisent les capillaires sinusoïdes",
+            "La branche de la veine porte se trouve au centre du lobule"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 3,
+          "lessonQuote": "centré par une lacune vasculaire: la veine centro-lobulaire... A- l’espace porte [en périphérie]: ... une veine branche de la veine porte"
+        },
+        {
+          "id": "histology_q66",
+          "question": "",
+          "questionFr": "Les cellules de Kupffer sont des macrophages du lobule hépatique, on les trouve surtout au niveau :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des espaces de Disse",
+            "Des espaces portes",
+            "A l'intérieur des capillaires sinusoïdes",
+            "Dans la capsule hépatique",
+            "Dans les canalicules biliaires"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "la cellule de Küpffer: cellule phagocytaire, situé dans la lumière du capillaire, participe à l’épuration du sang"
+        },
+        {
+          "id": "histology_q67",
+          "question": "",
+          "questionFr": "Comparé à l'acinus séreux de la glande salivaire, l'acinus séreux du pancréas se caractérise par :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La présence de cellules myo-épithéliales et l'absence de cellules centro-acineuse",
+            "La présence de cellules centro-acineuses et l'absence de cellules myo-épithéliales",
+            "La présence de cellules séreuses et de cellules myo-épithéliales",
+            "L'absence de cellules séreuses et la présence de cellules centro-acineuses"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "par rapport à l’acinus salivaire il existe 2 différences importantes: L’absence de cellules myoépithéliales, La présence de cellules centro-acineuses"
+        },
+        {
+          "id": "histology_q68",
+          "question": "",
+          "questionFr": "Le système vasculaire nourricier du lobule hépatique est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un système vasculaire purement veineux intercalé entre la veine porte et la veine centro lobulaire",
+            "Un système vasculaire provenant des ramifications interlobulaires des branches de l'artère hépatique",
+            "Un système artério-veineux intercalé entre l'artère hépatique et la veine porte",
+            "Un système vasculaire artériel représenté par le réseau capillaire sinusoïde",
+            "Un système vasculaire purement veineux intercalé entre la veine hépatique et la veine porte"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "2- un système nourricier: Artério-veineux, provenant des ramifications interlobulaires des branches de l’artère hépatique, c’est le système « hépatico-sus hépatique »"
+        },
+        {
+          "id": "histology_q79",
+          "question": "",
+          "questionFr": "Le parenchyme intra lobulaire du foie comporte les éléments suivants sauf un lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Des cellules hépatiques",
+            "Des capillaires sanguins",
+            "Des canalicules biliaires",
+            "Des capillaires lymphatiques",
+            "Des fibres grillagées"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "A- l’espace porte: 3- des fentes ou capillaires lymphatiques... B- le parenchyme intalobulaire: ... on lui reconnait 4 types de constituants: - Les cellules hépatiques... - Des capillaires sanguins... - Une trame conjonctive de soutien « fibres grillagées » - Les canalicules biliaires"
+        },
+        {
+          "id": "histology_q80",
+          "question": "",
+          "questionFr": "Le système vasculaire fonctionnel du lobule hépatique est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un système vasculaire purement veineux intercalé entre la veine porte et la veine centrolobulaire",
+            "Un système vasculaire provenant des ramifications de l'artère hépatique",
+            "Un système artério-veineux intercalé entre l'artère hépatique et la veine porte",
+            "Un système vasculaire artériel représenté par le réseau capillaire sinusoïde",
+            "Un système vasculaire purement veineux intercalé entre la veine hépatique et la veine porte"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "1- un système fonctionnel: Purement veineux, issu de la veine porte, c’est le « système porto-sus hépatique »... Ce réseau est drainé par la veine centro lobulaire"
+        },
+        {
+          "id": "histology_q81",
+          "question": "",
+          "questionFr": "Les travées de Remak du foie correspondent aux :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Hépatocytes + fibres grillagées",
+            "Hépatocytes + cellules endothéliales",
+            "Hépatocytes + capillaires sinusoïdes",
+            "Hépatocytes + capillaires sinusoïdes + fibres grillagées",
+            "Hépatocytes + canalicules biliaires"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "Les cellules hépatiques « hépatocytes » disposées en travées radiaires « travées de REMAK »... Pôle biliaire: Canalicule biliaire"
+        },
+        {
+          "id": "histology_q82",
+          "question": "",
+          "questionFr": "Au niveau du foie, la cellule de Küpffer est une cellule :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Endothéliale",
+            "Phagocytaire",
+            "Glandulaire",
+            "Nerveuse",
+            "Situé dans la veine centro lobulaire"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "la cellule de Küpffer: cellule phagocytaire, situé dans la lumière du capillaire, participe à l’épuration du sang"
+        },
+        {
+          "id": "histology_q83",
+          "question": "",
+          "questionFr": "Les cellules de ITO sont des cellules de :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Soutien",
+            "Défense",
+            "Renouvellement",
+            "Stockage des lipides",
+            "Synthèse"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "La cellule de Ito: se trouve dans l’espace de DISSE; elle stocke la graisse"
+        },
+        {
+          "id": "histology_q84",
+          "question": "",
+          "questionFr": "Les constituants de l'espace porte sont : (cochez la RF)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "une artère branche de l'artère hépatique",
+            "une veine branche de la veine porte",
+            "des capillaires lymphatiques",
+            "canalicule biliaire",
+            "des fibres nerveuses amyéliniques"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "A- l’espace porte: 1- une artère branche de l’artère hépatique; 2- une veine branche de la veine porte; 3- des fentes ou capillaires lymphatiques; 4- canal biliaire; 5- des fibres nerveuses amyéliniques"
+        },
+        {
+          "id": "histology_q95",
+          "question": "",
+          "questionFr": "La glande sublinguale se caractérise par la présence des constituants suivants, sauf un lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "La présence de cellules acineuses de type séreux",
+            "La présence de cellules myo- épithéliales",
+            "La présence de cellules centro acineuses",
+            "Une prédominance en cellules à mucus",
+            "La présence de canaux excréteurs"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "par rapport à l’acinus salivaire il existe 2 différences importantes: L’absence de cellules myoépithéliales, La présence de cellules centro-acineuses"
+        },
+        {
+          "id": "histology_q96",
+          "question": "",
+          "questionFr": "la paroi de la vésicule biliaire comporte les éléments suivants sauf un, lequel ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Une muqueuse avec de nombreux replis, liés à l'état de vacuité de l'organe",
+            "Une couche musculaire longitudinale interne, et circulaire externe au niveau du col de l'organe",
+            "Une musculeuse plexiforme au niveau du corps de la vésicule",
+            "Un épithélium prismatique simple fait de cellules à plateau strié, et des cellules mucipares, et de rares cellules endocrines",
+            "Un feuillet viscéral sur la face péritonéale de la vésicule biliaire"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 8,
+          "lessonQuote": "l’épithélium est prismatique simple contient des cellules à plateau strié, et des cellules caliciformes, et de rares cellules endocrines"
+        }
+      ]
+    }
+  ]
+}

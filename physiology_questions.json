@@ -1,0 +1,3409 @@
+{
+  "subject": "physiology",
+  "subjectTitle": "Physiology",
+  "subjectTitleFr": "Physiologie",
+  "subjectTitleEn": "Physiology",
+  "examQuestionCount": 15,
+  "lessons": [
+    {
+      "id": "physiology_lesson1",
+      "title": "",
+      "titleFr": "La phase bucco-œsophagienne de la digestion",
+      "titleEn": "",
+      "questions": [
+        {
+          "id": "physiology_q1",
+          "question": "",
+          "questionFr": "A propos de la sécrétion salivaire :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "elle est assurée par deux paires de glandes majeures",
+            "elle est sous le contrôle hormonal",
+            "elle est aqueuse et abondante quand elle est régulée par le système parasympathique",
+            "la salive primaire est hypotonique par rapport au plasma",
+            "elle est composée d'enzymes comme la lipase et l'alpha amylase"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 20,
+          "lessonQuote": "Le système parasympathique stimule la sécrétion d'une salive aqueuse et abondante"
+        },
+        {
+          "id": "physiology_q14",
+          "question": "",
+          "questionFr": "Le système nerveux intrinsèque du tube digestif :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "se compose de deux plexus situés entre les deux couches musculaires",
+            "est considéré comme un petit cerveau",
+            "son plexus d'Auerback est responsable des sécrétions gastro-intestinales",
+            "son plexus de Meissner est responsable du contrôle moteur",
+            "aucune de ces propositions n'est juste"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "Le système digestif possède un système intrinsèque appelé système nerveux entérique (petit cerveau"
+        },
+        {
+          "id": "physiology_q15",
+          "question": "",
+          "questionFr": "A propos des fonctions du système digestif :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "la fonction motrice est le résultat de la contraction du muscle strié de la paroi digestive",
+            "la fonction sécrétoire se résume à la sécrétion de substances organiques spécifiques",
+            "la fonction de digestion a lieu essentiellement dans l'estomac",
+            "la fonction d'absorption a lieu essentiellement au niveau de l'intestin grêle",
+            "toutes ces propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 14,
+          "lessonQuote": "4. ABSORPTION: Intestin grêle (siège principal): fait passer dans le sang ou la lymphe les petites molécules absorbables"
+        },
+        {
+          "id": "physiology_q26",
+          "question": "",
+          "questionFr": "Le débit salivaire est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "constant tout au long de la journée",
+            "augmenté par la mastication",
+            "augmenté par les médicaments anti cholinergiques",
+            "augmenté lors du sommeil",
+            "modulé par la sécrétine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 18,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q41",
+          "question": "",
+          "questionFr": "Le sphincter supérieur de l'œsophage (SSO) :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est une zone de basse pression au repos",
+            "est formé de musculature lisse",
+            "s'ouvre lors de la déglutition par arrêt de la stimulation vagale / cholinergique",
+            "reste ouvert pendant l'inspiration",
+            "est sous contrôle hormonal"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "Lors de la déglutition le muscle crico-pharyngien se relâche, le SSO s’ouvre (cette brève relaxation du SSO est due à l’arrêt de la stimulation vagale / par inhibition des efférences excitatrices cholinergiques). 💡"
+        },
+        {
+          "id": "physiology_q42",
+          "question": "",
+          "questionFr": "A propos de la sécrétion salivaire : 1/ la salive primaire est hypotonique par rapport au plasma 2/ la glande parotide est contrôlée par le noyau salivaire supérieur 3/ les canaux salivaires sont imperméables à l'eau 4/ le système nerveux sympathique est responsable d'une sécrétion visqueuse peu abondante 5/ les médicaments anticholinergiques inhibent la sécrétion salivaire",
+          "questionEn": "",
+          "options": [
+            "1,7,4",
+            "3,4,5",
+            "1,3,4",
+            "1,3",
+            "3,4"
+          ],
+          "optionsFr": [
+            "1,7,4",
+            "3,4,5",
+            "1,3,4",
+            "1,3",
+            "3,4"
+          ],
+          "optionsEn": [
+            "1,7,4",
+            "3,4,5",
+            "1,3,4",
+            "1,3",
+            "3,4"
+          ],
+          "correctIndex": 1,
+          "explanation": "اللعاب الأولي إيزوتوني (Isotonique) وليس ناقص التوتر.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 20,
+          "lessonQuote": "Le système sympathique stimule la sécrétion d'une salive visqueuse et peu abondante ... Les canaux salivaires sont imperméables à l'eau ... Les médicaments anti cholinergiques inhibent la sécrétion salivaire par inhibition du parasympathique"
+        },
+        {
+          "id": "physiology_q55",
+          "question": "",
+          "questionFr": "La sécrétion salivaire est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "assurée par deux paires de glandes majeures",
+            "exclusivement sous la dépendance du SNA",
+            "stimulée par la sécrétine",
+            "faite uniquement d'eau, d'électrolytes",
+            "hypertonique par rapport au plasma"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "الغدد الكبرى ثلاثة أزواج، واللعاب ناقص التوتر (Hypotonique).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "Il n’existe pas de régulation hormonale de la sécrétion salivaire (dépend exclusivement du système nerveux autonome : parasympathique et sympathique"
+        },
+        {
+          "id": "physiology_q56",
+          "question": "",
+          "questionFr": "La salive primaire est : 1/ isotonique par rapport au plasma 2/ le produit des cellules canalaires 3/ transformée en salive définitive par réabsorption de sodium et de chlore 4/ sécrétée par les acini des glandes salivaires",
+          "questionEn": "",
+          "options": [
+            "1+4",
+            "1+3",
+            "2,3,4",
+            "1+3+4",
+            "2,4"
+          ],
+          "optionsFr": [
+            "1+4",
+            "1+3",
+            "2,3,4",
+            "1+3+4",
+            "2,4"
+          ],
+          "optionsEn": [
+            "1+4",
+            "1+3",
+            "2,3,4",
+            "1+3+4",
+            "2,4"
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 20,
+          "lessonQuote": "La salive primaire est sécrétée au niveau des acini, elle est isotonique au plasma... dans les canaux striés, il y a réabsorption active de Na+ et Cl-sans réabsorption d'eau ce qui rend la salive définitive hypotonique"
+        },
+        {
+          "id": "physiology_q70",
+          "question": "",
+          "questionFr": "Le système digestif possède un système nerveux propre à lui, ce dernier :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "assure tout seul la motilité digestive",
+            "se nomme système extrinsèque",
+            "est formé de 3 plexus",
+            "comporte un plexus myentérique situé dans la sous muqueuse",
+            "son système de Meissner s'occupe surtout des sécrétions gastro-intestinales et du débit sanguin local"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "بينما الضفيرة العضلية المعوية لأورباخ تقع بين الطبقتين العضليتين وتختص بالحركية، والجهاز الذاتي يتكامل مع الجهاز الخارجي ولا يعمل معزولاً كلياً.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "Le plexus sous-muqueux (de Meissner) : il s’occupe surtout de la sécrétion gastro-intestinale et du débit sanguin local"
+        }
+      ]
+    },
+    {
+      "id": "physiology_lesson2",
+      "title": "",
+      "titleFr": "Phase Gastrique 2025",
+      "titleEn": "",
+      "questions": [
+        {
+          "id": "physiology_q2",
+          "question": "",
+          "questionFr": "Le rythme électrique de base des cellules musculaires gastriques : 1/ est secondaire a des dépolarisations régulières des cellules de Cajal 2/ est responsable des ondes lentes non propagées 3/ est caractérisé par une réponse tri-phasique 4/ la phase 3 est une repolarisation en plateau",
+          "questionEn": "",
+          "options": [
+            "1+2",
+            "1+3",
+            "1+4",
+            "2+3",
+            "2+4"
+          ],
+          "optionsFr": [
+            "1+2",
+            "1+3",
+            "1+4",
+            "2+3",
+            "2+4"
+          ],
+          "optionsEn": [
+            "1+2",
+            "1+3",
+            "1+4",
+            "2+3",
+            "2+4"
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 28,
+          "lessonQuote": "Les cellules interstitielles de Cajal (CIC) sont responsables de l’automatisme... donnent naissance à un rythme électrique de base appelé ondes lentes... Les ondes lentes sont caractérisées par : une dépolarisation rapide (A), une repolarisation partielle (B), une repolarisation en plateau (C) [phase 3] et une repolarisation complète (D"
+        },
+        {
+          "id": "physiology_q3",
+          "question": "",
+          "questionFr": "L'activité mécanique contractile de l'estomac : 1/ est indépendante aux ondes lentes de dépolarisation 2/ sa propagation est liée à la fréquence des potentiels de point 3/ sa fréquence est réglée par la fréquence des potentiels à plateau 4/ sa puissance est proportionnelle à la fréquence des potentiels d'action",
+          "questionEn": "",
+          "options": [
+            "1+2+3",
+            "1+2+4",
+            "2+3+4",
+            "1+3+4",
+            "3+4"
+          ],
+          "optionsFr": [
+            "1+2+3",
+            "1+2+4",
+            "2+3+4",
+            "1+3+4",
+            "3+4"
+          ],
+          "optionsEn": [
+            "1+2+3",
+            "1+2+4",
+            "2+3+4",
+            "1+3+4",
+            "3+4"
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 31,
+          "lessonQuote": "La fréquence des contractions mécaniques est réglée par la fréquence des ondes lentes [potentiels à plateau] alors la puissance de l’activité mécanique est proportionnelle à la fréquence des PA [potentiels d'action]"
+        },
+        {
+          "id": "physiology_q4",
+          "question": "",
+          "questionFr": "Le réflexe entéro-gastrique :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est secondaire à la distension gastrique",
+            "est un réflexe inhibiteur de péristaltisme intestinal",
+            "son action inhibitrice est principalement endocrine",
+            "se voit dans la phase post prondiale",
+            "aucun de c'est prposition sont exact"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "المنبه الرئيسي للانعكاس المعوي المعدي هو عوامل معوية/عفجية كالحموضة والأسمولية والدهون وليس امتلاء المعدة، كما أن تثبيطه عصبي هرموني مشترك.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 42,
+          "lessonQuote": "La régulation de la VG est neuro-hormonale, elle est à la fois gastrique (favorisant l’évacuation) et duodénale (freinant l’évacuation par rétrocontrôle négatif) = Réflexe entéro-gastrique"
+        },
+        {
+          "id": "physiology_q5",
+          "question": "",
+          "questionFr": "La sécrétion acide gastrique implique l'intervention des éléments suivants, sauf :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "des pompes Na+/K+ électrogènes",
+            "des pompes Na+/H+ électroneutres",
+            "des pompes H+/K+ électroneutre",
+            "des canaux à chlore",
+            "l'anhydrase carbonique cytosolique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "الإفراز الحامضي في الخلية الجدارية يعتمد حصراً على مضخة البروتون H+/K+ ATPase والتبادل الأيوني للكلور وحمض الكربونيك، ومضخة Na+/K+ ليست هي الآلية المفرزة لـ H+ في تجويف المعدة.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 18,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q16",
+          "question": "",
+          "questionFr": "Le suc gastrique comporte tous les éléments suivants sauf :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "le KCl",
+            "le mucus",
+            "le pepsinogène",
+            "la gastrine",
+            "la lipase"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "الغاسترين هرمون يفرز في الدم (Sécrétion endocrine)، بينما مكونات العصارة المعدية الإفرازية الخارجية (Suc gastrique exocrine) تحتوي: HCl, KCl, NaCl, Mucus, Pepsinogène, Lipase.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q17",
+          "question": "",
+          "questionFr": "Une inhibition paracrine de la sécrétion acide gastrique est le fait :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "de la gastrine",
+            "de la sécrétine",
+            "de l'histamine",
+            "de la cholécystokinine (CCK)",
+            "des prostaglandines (ou somatostatine)"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "التثبيط نظير الصماوي (Paracrine) يتم أساساً عبر السوماتوستاتين المفرزة موضعياً والبروستاغلاندينات الواقية للمخاطية.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 12,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q18",
+          "question": "",
+          "questionFr": "Le potentiel à plateau est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "une dépolarisation rapide des cellules de Cajal",
+            "à l'origine d'une activité mécanique puissante",
+            "secondaire à une stimulation cholinergique",
+            "secondaire à la distension gastrique",
+            "aucune proposition n'est juste"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الجهد الهضبي لا يسبب بذاته تقلصاً ميكانيكياً قوياً (spikes)، بل هو موجات بطيئة ناتجة عن التذبذب الذاتي لخلايا كاخال.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "responsable des ondes de dépolarisation lentes (fluctuations cycliques = potentiel à plateau : 3 cycles/minute"
+        },
+        {
+          "id": "physiology_q27",
+          "question": "",
+          "questionFr": "Une stimulation paracrine de la sécrétion acide gastrique est le fait :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "de la gastrine",
+            "de la somatostatine",
+            "de l'histamine",
+            "de l'acétylcholine",
+            "des prostaglandines"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 17,
+          "lessonQuote": "2- L’histamine : Sécrétée par les cellules ECL, Agit par voie paracrine via des récepteurs membranaires H2, Stimule la sécrétion acide par activation des cellules pariétales"
+        },
+        {
+          "id": "physiology_q28",
+          "question": "",
+          "questionFr": "La phase céphalique de régulation de la sécrétion acide gastrique : 1/ est neurosensorielle 2/ produit essentiellement du mucus 3/ se termine par l'inhibition de la sécrétion acide 4/ représente 10% de la sécrétion acide maximale",
+          "questionEn": "",
+          "options": [
+            "1+2",
+            "1+4",
+            "3+4",
+            "1+2+3",
+            "2+3+4"
+          ],
+          "optionsFr": [
+            "1+2",
+            "1+4",
+            "3+4",
+            "1+2+3",
+            "2+3+4"
+          ],
+          "optionsEn": [
+            "1+2",
+            "1+4",
+            "3+4",
+            "1+2+3",
+            "2+3+4"
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 21,
+          "lessonQuote": "1- Phase céphalique : Elle est purement nerveuse, déclenchée par des stimuli psycho sensoriels... La réponse représente 10% de la sécrétion acide maximale, et elle dure ≈ 30 minutes"
+        },
+        {
+          "id": "physiology_q29",
+          "question": "",
+          "questionFr": "Les contractions pyloriques sont :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "permanentes de faibles amplitudes",
+            "phasiques de fortes amplitudes",
+            "coordonnées aux contractions antrales dans la 1ère heure postprandiale",
+            "coordonnées aux contractions duodénales dans la 2ème heure postprandiale",
+            "suffisantes pour assurer la vidange gastrique selon la théorie russe"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 36,
+          "lessonQuote": "V/ Motricité du pylore : Le pylore présente une activité tonique permanente sur laquelle se surimposent des contractions phasiques de forte amplitude au rythme maximale de 3/min"
+        },
+        {
+          "id": "physiology_q30",
+          "question": "",
+          "questionFr": "Selon la théorie classique de la vidange gastrique, l'ouverture du pylore est conditionnée par :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "un chyme neutre, isotonique, isotherme et une inhibition vagale",
+            "un chyme neutre, hypertonique, isotherme et une stimulation vagale",
+            "un chyme alcalin, isotonique, isotherme et une inhibition vagale",
+            "un chyme alcalin, hypertonique, isotherme et une stimulation vagale",
+            "un chyme alcalin, isotonique, isotherme et une stimulation vagale"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 38,
+          "lessonQuote": "Ainsi l’ouverture du pylore est conditionnée par la réunion d’ : une température du chyme alimentaire à 37°c, un PH alcalin supérieur à 6,5, une iso osmolarité par rapport au plasma, une stimulation vagale (Théorie classique : Russe"
+        },
+        {
+          "id": "physiology_q40",
+          "question": "",
+          "questionFr": "Au maximum de stimulation, la sécrétion gastrique est composée principalement : 1/ d'HCl 2/ de NaCl 3/ de KCl 4/ de HCO3-",
+          "questionEn": "",
+          "options": [
+            "1+2",
+            "2+3",
+            "1+3",
+            "1+4",
+            "1+3+4"
+          ],
+          "optionsFr": [
+            "1+2",
+            "2+3",
+            "1+3",
+            "1+4",
+            "1+3+4"
+          ],
+          "optionsEn": [
+            "1+2",
+            "2+3",
+            "1+3",
+            "1+4",
+            "1+3+4"
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 9,
+          "lessonQuote": "Au maximum de stimulation la sécrétion n’est pratiquement faite que d’HCl et du KCl"
+        },
+        {
+          "id": "physiology_q43",
+          "question": "",
+          "questionFr": "À propos de la gastrine :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est libérée par des cellules G fundiques",
+            "a une action exclusivement gastrique",
+            "est le principal stimulateur de la sécrétion acide durant la phase céphalique",
+            "est inhibée par l'élévation du pH gastrique",
+            "aucune proposition n'est juste"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "خلايا G تقع في الغار البوابي (Glandes pyloriques) وليس في قاع المعدة (Fundus)، والغاسترين يفرز في الدم وله تأثيرات خارج المعدة، والمرحلة الرأسية يسيطر عليها العصب المبهم والأستيل كولين، وانخفاض الـ pH (دون 3) هو الذي يثبط الغاسترين وليس ارتفاعه. وبالتالي جميع الخيارات خاطئة.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 13,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q44",
+          "question": "",
+          "questionFr": "Durant la phase intestinale de régulation de la sécrétion acide gastrique : 1/ les cellules pariétales sont activées par la gastrine 2/ la distension duodénale inhibe la sécrétion acide 3/ l'action du contenu calorique dudènal est majeure 4/ la somatostatine est le principal facteur inhibiteur",
+          "questionEn": "",
+          "options": [
+            "1+2",
+            "2+3",
+            "2+3+4",
+            "1+2+3",
+            "1+2+3+4"
+          ],
+          "optionsFr": [
+            "1+2",
+            "2+3",
+            "2+3+4",
+            "1+2+3",
+            "1+2+3+4"
+          ],
+          "optionsEn": [
+            "1+2",
+            "2+3",
+            "2+3+4",
+            "1+2+3",
+            "1+2+3+4"
+          ],
+          "correctIndex": 1,
+          "explanation": "وصول الكيموس للعفج وتمدده يطلق منعكسات هرمونية وعصبية مثبطة لإفراز وحركية المعدة. الإجابة B (2+3) أو C.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 23,
+          "lessonQuote": "Inhibiteurs (facteurs duodénaux et intestinaux) : La distension duodénale, l'osmolarité, l'acidité, les acides gras... Sécrétine, CCK"
+        },
+        {
+          "id": "physiology_q45",
+          "question": "",
+          "questionFr": "Concernant l'activité motrice de l'estomac, les spikes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sont des ondes de dépolarisation lente",
+            "représentent l'activité électrique des cellules de Cajal propulsive postprandiale",
+            "sont générés par la distension duodénale",
+            "engendrent une activité mécanique",
+            "aucune proposition n'est juste"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 30,
+          "lessonQuote": "Sur lesquelles viennent se greffer des potentiels de dépolarisation rapide (spikes) responsables des contractions... la puissance de l’activité mécanique est proportionnelle à la fréquence des PA (spikes"
+        },
+        {
+          "id": "physiology_q46",
+          "question": "",
+          "questionFr": "Le réflexe entéro-gastrique :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est secondaire à la distension gastrique",
+            "est un réflexe long",
+            "inhibe la vidange gastrique",
+            "est inhibée par la vagotomie",
+            "les propositions C et D sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "هذا المنعكس يثبط الإفراغ المعدي ويعتمد جزئياً على المسار المبهمي المشترك (Vago-vagal).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 42,
+          "lessonQuote": "La régulation de la VG est neuro-hormonale, elle est à la fois gastrique (favorisant l’évacuation) et duodénale (freinant l’évacuation par rétrocontrôle négatif) = Réflexe entéro-gastrique"
+        },
+        {
+          "id": "physiology_q57",
+          "question": "",
+          "questionFr": "A propos de la sécrétion d'HCl, les ions H+ : 1- proviennent de la dissociation intracellulaire de l'H2CO3 2- leur sécrétion est assurée par la pompe H/Na ATPase 3- sont d'origine exclusivement fundique 4- leur sécrétion est inhibée par les AINS",
+          "questionEn": "",
+          "options": [
+            "1+2",
+            "1+3",
+            "2+3",
+            "2+4",
+            "1+4 (أو 3+1)"
+          ],
+          "optionsFr": [
+            "1+2",
+            "1+3",
+            "2+3",
+            "2+4",
+            "1+4 (أو 3+1)"
+          ],
+          "optionsEn": [
+            "1+2",
+            "1+3",
+            "2+3",
+            "2+4",
+            "1+4 (أو 3+1)"
+          ],
+          "correctIndex": 1,
+          "explanation": "الأيونات H+ تفرزها الخلايا الجدارية حصراً في قاع المعدة (Glandes fundiques)، وضخها يتم عبر مضخة H+/K+ ATPase وليس H/Na.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 8,
+          "lessonQuote": "Les ions H+ proviennent de l’hydratation du CO2 sous l’action de l’anhydrase carbonique formant H2CO3 qui se dissocie en H+ et HCO3"
+        },
+        {
+          "id": "physiology_q58",
+          "question": "",
+          "questionFr": "La lipase gastrique est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "activée par la trypsine",
+            "inhibée par l'acidité gastrique",
+            "absente chez le nouveau-né",
+            "indispensable pour la digestion des phospholipides",
+            "aucune proposition n'est juste"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الليباز المعدي يفرز نشطاً ولا يحتاج للتريبسين، ويعمل في الوسط الحمضي وتوجد لدى حديثي الولادة لتهضم دهون الحليب.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 14,
+          "lessonQuote": "La lipase gastrique : sécrétée par les cellules principales, active en milieu acide 'l'hydrolyse des lipides commence donc dans l'estomac'"
+        },
+        {
+          "id": "physiology_q59",
+          "question": "",
+          "questionFr": "Concernant la motricité gastrique, le rythme électrique de base :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est d'origine distal",
+            "génère des ondes rapides, non propulsives",
+            "est propulsive selon une vitesse de 1cm/sec",
+            "est responsable d'un potentiel à plateau cyclique",
+            "est sous une commande neuro hormonale"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "Le rythme électrique de base démarre du pace maker... responsable des ondes de dépolarisation lentes (fluctuations cycliques = potentiel à plateau : 3 cycles/ minute"
+        },
+        {
+          "id": "physiology_q60",
+          "question": "",
+          "questionFr": "Selon la théorie classique de la vidange gastrique, l'ouverture du pylore est favorisée par :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "un pH Alcalin",
+            "un chyme hypertonique",
+            "un liquide froid",
+            "le stress",
+            "toutes les propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 38,
+          "lessonQuote": "l'ouverture du pylore est conditionnée par la réunion d’ : une température du chyme alimentaire à 37°c, un PH alcalin supérieur à 6,5, une iso osmolarité"
+        },
+        {
+          "id": "physiology_q66",
+          "question": "",
+          "questionFr": "A propos du suc gastrique :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "C'est la première des sécrétions acides digestives",
+            "C'est une solution aqueuse riche en HCl",
+            "Provient uniquement des cellules pariétales et des cellules principales",
+            "Comporte une activité bactéricide vis-à-vis de toutes les bactéries",
+            "Aucune proposition n'est juste"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "العصارة المعدية ليست قاتلة لجميع البكتيريا لأن جرثومة المعدة HP تفلت منها.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 8,
+          "lessonQuote": "Une solution incolore, visqueuse, acide (pH=1)... Au maximum de stimulation la sécrétion n’est pratiquement faite que d’HCl et du KCl"
+        },
+        {
+          "id": "physiology_q67",
+          "question": "",
+          "questionFr": "Il est vrai que la vidange gastrique est ralentie par l'augmentation du : 1/ Tonus vagal 2/ Contenu calorique du repas 3/ Volume du repas ingéré 4/ Contenu en fibres alimentaires",
+          "questionEn": "",
+          "options": [
+            "1, 2",
+            "2, 3",
+            "3, 4",
+            "2, 4",
+            "1, 2, 4"
+          ],
+          "optionsFr": [
+            "1, 2",
+            "2, 3",
+            "3, 4",
+            "2, 4",
+            "1, 2, 4"
+          ],
+          "optionsEn": [
+            "1, 2",
+            "2, 3",
+            "3, 4",
+            "2, 4",
+            "1, 2, 4"
+          ],
+          "correctIndex": 0,
+          "explanation": "الخيار 2: المحتوى الحراري يبطئ الإفراغ، وزيادة السعرات والدهون تؤخر الإفراغ المعدي.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 40,
+          "lessonQuote": "Le contenu calorique du repas est un élément essentiel qui régule directement la vidange gastrique pour assurer un débit d’évacuation proche de 150 kcal / h"
+        },
+        {
+          "id": "physiology_q71",
+          "question": "",
+          "questionFr": "L'inhibition de la sécrétion acide gastrique : 1/ Est neuro-hormonale 2/ Se limite à la somatostatine comme facteur gastrique 3/ Est l'effet direct de la cholécystokinine 4/ Ne se voit dans la phase intestinale de régulation",
+          "questionEn": "",
+          "options": [
+            "1,2",
+            "1,3",
+            "3,4",
+            "1,2,3",
+            "2,3,4"
+          ],
+          "optionsFr": [
+            "1,2",
+            "1,3",
+            "3,4",
+            "1,2,3",
+            "2,3,4"
+          ],
+          "optionsEn": [
+            "1,2",
+            "1,3",
+            "3,4",
+            "1,2,3",
+            "2,3,4"
+          ],
+          "correctIndex": 1,
+          "explanation": "إفراز الحمض وتثبيطه تنظمه آليات عصبية وهرمونية (Neuro-hormonale)، وتتدخل فيه هرمونات معوية كالكوليسيستوكينين والسكريتين.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 13,
+          "lessonQuote": "L’activité sécrétoire est modulée en permanence par voie endocrine (gastrine, sécrétine...), paracrine (histamine, somatostatine...) et nerveuse"
+        },
+        {
+          "id": "physiology_q72",
+          "question": "",
+          "questionFr": "Les spikes :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Sont des ondes de dépolarisation lente",
+            "Représentent l'activité électrique des cellules de Cajal",
+            "Sont générés par la distension gastrique",
+            "Engendrent une activité mécanique propulsive inter digestive",
+            "Les propositions C et D sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "تمدد جدار المعدة بالبلعة ينبه منعكسات عصبية تزيد من تواتر جهود العمل السريعة (Spikes) التي تبنى فوق الموجات البطيئة فتولد تقلصات ميكانيكية عضلية قوية. الإجابة C أو D حسب صياغة دورها في إحداث التقلص الحركي.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 30,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q78",
+          "question": "",
+          "questionFr": "La digestion des protéines alimentaires : 1/ nécessite une dénaturation grossière par la présence du HCl 2/ est initiée par l'action de la pepsine sécrétée sous forme active par les cellules principales 3/ est assurée essentiellement par des protéases pancréatiques 4/ a comme produit final uniquement des acides aminés",
+          "questionEn": "",
+          "options": [
+            "1, 2, 3",
+            "2, 3, 4",
+            "3, 4",
+            "1, 3",
+            "1, 4"
+          ],
+          "optionsFr": [
+            "1, 2, 3",
+            "2, 3, 4",
+            "3, 4",
+            "1, 3",
+            "1, 4"
+          ],
+          "optionsEn": [
+            "1, 2, 3",
+            "2, 3, 4",
+            "3, 4",
+            "1, 3",
+            "1, 4"
+          ],
+          "correctIndex": 3,
+          "explanation": "يكتمل الهضم الفعلي في المعي بالإنزيمات البنكرياسية والمعوية. البيبسين يفرز كطليعة غير نشطة (Pepsinogène)، ونواتج الهضم النهائية تشمل أحماضاً أمينية وببتيدات ثنائية وثلاثية وليست أحماضاً أمينية فقط.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 12,
+          "lessonQuote": "L’HCl dénature les protéines facilitant l'action enzymatique"
+        }
+      ]
+    },
+    {
+      "id": "physiology_lesson3",
+      "title": "",
+      "titleFr": "LA FONCTION BILIO-PANCRÉATIQUE",
+      "titleEn": "",
+      "questions": [
+        {
+          "id": "physiology_q6",
+          "question": "",
+          "questionFr": "Les enzymes pancréatiques de la digestion des protéines : 1/ sont sécrétées sous forme active 2/ la trypsine et la chymotrypsine sont des endopeptidases 3/ le trypsinogène active en trypsine par l'action de l'entérokinase pancréatique 4/ sécrèté en réponse de l'arrivée des lipides et proteines dans le dudènom 5/ les carboxypeptidases A et B sont des exopeptidases",
+          "questionEn": "",
+          "options": [
+            "1,2,5",
+            "2,3,4",
+            "2,4",
+            "3,4,5",
+            "2,4,5"
+          ],
+          "optionsFr": [
+            "1,2,5",
+            "2,3,4",
+            "2,4",
+            "3,4,5",
+            "2,4,5"
+          ],
+          "optionsEn": [
+            "1,2,5",
+            "2,3,4",
+            "2,4",
+            "3,4,5",
+            "2,4,5"
+          ],
+          "correctIndex": 4,
+          "explanation": "الإنزيمات تفرز كطلائع غير نشطة (Zymogènes) استجابة لوصول البروتينات والدهون للمعي عبر CCK. العبارة 1 خاطئة لأنها تفرز كطلائع غير نشطة، والعبارة 3 خاطئة لأن الإنتيروكيناز معوي (Entérokinase intestinale) وليس بنكرياسياً.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La trypsine, la chymotrypsine... sont des endopeptidases ... Les carboxypeptidases A et B sont des exopeptidases"
+        },
+        {
+          "id": "physiology_q7",
+          "question": "",
+          "questionFr": "A propos de la sécrétion biliaire :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "c'est le produit exocrine du foie",
+            "son principal rôle est de faciliter l'absorption des graisses alimentaires",
+            "voit son débit augmenté par la sécrétine et la CCK",
+            "son composant principal est les sels biliaires",
+            "toutes ces propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الصفراء إفراز خارجي للكبد، تحفزها السكريتين وCCK، ودورها الرئيسي استحلاب وامتصاص الشحوم عبر الأملاح الصفراوية.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "La bile est le produit de la sécrétion exocrine du foie ... La sécrétine, la CCK... stimulent la sécrétion biliaire"
+        },
+        {
+          "id": "physiology_q19",
+          "question": "",
+          "questionFr": "Le suc pancréatique : 1/ est le produit du parenchyme endocrine du pancréas 2/ est composé essentiellement d'enzymes actives 3/ voit son débit augmenté par la sécrétine et la cholécystokinine 4/ est un liquide incolore, visqueux à pH neutre à peu alcalin",
+          "questionEn": "",
+          "options": [
+            "1,2",
+            "1,2,3",
+            "3",
+            "3,4",
+            "1,3,4"
+          ],
+          "optionsFr": [
+            "1,2",
+            "1,2,3",
+            "3",
+            "3,4",
+            "1,3,4"
+          ],
+          "optionsEn": [
+            "1,2",
+            "1,2,3",
+            "3",
+            "3,4",
+            "1,3,4"
+          ],
+          "correctIndex": 2,
+          "explanation": "إفراز العصارة البنكرياسية خارجي (Exocrine) وليس صماوياً، والإنزيمات الهاضمة للبروتينات تفرز غير نشطة (Zymogènes). الإجابة C أو العبارة 3.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": "la sécrétion bicarbonatée est stimulée par la libération de sécrétine... alors que la sécrétion enzymatique est stimulée par la libération de CCK"
+        },
+        {
+          "id": "physiology_q20",
+          "question": "",
+          "questionFr": "A propos des enzymes pancréatiques :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sont toutes des enzymes actives",
+            "les enzymes glycolytiques sont des zymogènes",
+            "sont synthétisées par les canaux pancréatiques",
+            "sont toutes actives à l'intérieur du pancréas",
+            "voient leur sécrétion augmentée par la CCK"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 28,
+          "lessonQuote": "alors que la sécrétion enzymatique est stimulée par la libération de CCK en réponse à l’arrivée dans le duodénum de lipides et de protéines"
+        },
+        {
+          "id": "physiology_q31",
+          "question": "",
+          "questionFr": "La sécrétion biliaire répond à toutes ces propositions sauf une laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "c'est la fonction exocrine du foie",
+            "ses principaux lipides sont les sels biliaires",
+            "est stimulée par la cholécystokinine",
+            "est rythmée par les repas",
+            "est inhibée par le système nerveux parasympathique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الجهاز نظير الودي منشط وليس مثبطاً.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 14,
+          "lessonQuote": "La stimulation vagale [parasympathique] du foie peut multiplier par 2 le taux normal de production de la bile ... Le parasympathique stimule la contraction vésiculaire"
+        },
+        {
+          "id": "physiology_q32",
+          "question": "",
+          "questionFr": "Les lipides biliaires doivent être répartis de la façon suivante :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Les sels biliaires 74%, le cholestérol 6%, les phospholipides 20%",
+            "Les sels biliaires 6%, le cholestérol 20%, les phospholipides 74%",
+            "Les sels biliaires 20%, le cholestérol 75%, les phospholipides 5%",
+            "Les sels biliaires 80%, le cholestérol 10%, les phospholipides 10%",
+            "Les sels biliaires 30%, le cholestérol 50%, les phospholipides 20%"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "النسبة الفيزيولوجية للدهون الصفراوية في الكبد هي: 74% أملاح صفراوية (Sels biliaires)، 20% فوسفوليبيدات (Lécithine)، و6% كولسترول (Cholestérol) للحفاظ على ذوبانية الكولسترول ومنع تشكل الحصيات.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": null,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q33",
+          "question": "",
+          "questionFr": "Le cycle entérohépatique : 1/ sert à économiser le travail du foie 2/ concerne les sels biliaires et le cholestérol 3/ concerne les sels biliaires et les phospholipides 4/ concerne une partie de la bilirubine",
+          "questionEn": "",
+          "options": [
+            "3, 4",
+            "1,3",
+            "1,2",
+            "1,2,3",
+            "1,2,3,4"
+          ],
+          "optionsFr": [
+            "3, 4",
+            "1,3",
+            "1,2",
+            "1,2,3",
+            "1,2,3,4"
+          ],
+          "optionsEn": [
+            "3, 4",
+            "1,3",
+            "1,2",
+            "1,2,3",
+            "1,2,3,4"
+          ],
+          "correctIndex": 2,
+          "explanation": "الهدف الأساسي هو إعادة تدوير الأملاح الصفراوية والكولسترول لاقتصاد عمل الكبد. الإجابة C أو D باختلاف التصنيف.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 26,
+          "lessonQuote": "Les sels biliaires poursuivent le chemin pour être absorbés au niveau de l’iléon par un mécanisme actif et retournent au foie par le système porte « cycle entérohépatique"
+        },
+        {
+          "id": "physiology_q34",
+          "question": "",
+          "questionFr": "La cholécystokinine (CCK) est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "l'hormone de la sécrétion pancréatique enzymatique",
+            "l'hormone de la vidange vésiculaire",
+            "sécrétée par les cellules I de l'intestin",
+            "sécrétée en réponse à l'arrivée des lipides dans le duodénum",
+            "toutes les propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "CCK هي الهرمون المحفز الرئيسي لإفراز الإنزيمات البنكرياسية وتفرزها خلايا I في المعي.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 19,
+          "lessonQuote": "La CCK est l’hormone de la vidange vésiculaire ... sécrétée en réponse à l’arrivée dans le duodénum de lipides et de protéines"
+        },
+        {
+          "id": "physiology_q47",
+          "question": "",
+          "questionFr": "La sécrétion biliaire :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est la fonction endocrine du foie",
+            "est faite de mucus et de nombreuse enzymes",
+            "est inhibée par la cholécystokinine",
+            "est accentuée par la présence de sels biliaire dans le sang portal",
+            "est stable au cours du nycthémère"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 16,
+          "lessonQuote": "La présence d’une grande concentration de sels biliaires dans le sang porte augmente aussi le taux de production de la bile... cholérèse sels biliaires dépendante"
+        },
+        {
+          "id": "physiology_q48",
+          "question": "",
+          "questionFr": "Les sels biliaires : 1/ sont des molécules amphipathiques 2/ sont synthétisés à partir du cholestérol 3/ représentent 10% des lipides biliaires 4/ servent à l'absorption des protéines",
+          "questionEn": "",
+          "options": [
+            "2,3",
+            "3,4",
+            "2,3,4",
+            "1,2",
+            "1,3"
+          ],
+          "optionsFr": [
+            "2,3",
+            "3,4",
+            "2,3,4",
+            "1,2",
+            "1,3"
+          ],
+          "optionsEn": [
+            "2,3",
+            "3,4",
+            "2,3,4",
+            "1,2",
+            "1,3"
+          ],
+          "correctIndex": 3,
+          "explanation": "نسبتها 70-75% من ليبيدات الصفراء وليس 10%، وتخدم هضم وامتصاص الدهون وليس البروتينات.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "Les sels biliaires: sont des molécules synthétisées par les hépatocytes à partir du cholestérol... molécules amphiphatiques... Ils représentent 70 à 75% des lipides biliaires"
+        },
+        {
+          "id": "physiology_q49",
+          "question": "",
+          "questionFr": "A propos de la sécrétion pancréatique :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "le parenchyme endocrine représente 90% du tissu parenchymateux",
+            "le pancréas est une glande mixte a prédominance endocrine",
+            "le pancréas exocrine est organisé en acini responsables de la sécrétion bicarbonatée",
+            "les canaux excréteurs sont responsables de la sécrétion enzymatique",
+            "toutes ces propositions sont fausses"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "الجزء الإفرازي الخارجي (Exocrine) هو السائد، والأسيني مسؤولة عن الإفراز الإنزيمي بينما الخلايا القنوية تفرز الماء والبيكربونات؛ بالتالي جميع الخيارات مقلوبة وخاطئة.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 22,
+          "lessonQuote": "Le parenchyme pancréatique exocrine présente 90% du tissu parenchymateux (donc à prédominance exocrine ... les acini sont responsables de la sécrétion enzymatique alors que les cellules canalaires sécrètent l’eau et les bicarbonates"
+        },
+        {
+          "id": "physiology_q50",
+          "question": "",
+          "questionFr": "A propos des enzymes pancréatiques : 1/ les enzymes glycolytiques sont des zymogènes 2/ les enzymes protéolytiques sont élaborées par les cellules canalaire 3/ la trypsine est une endopeptidase 4/ sont toutes activées par l'entérokinase 5/ la lipase nécessite la présence d'un cofacteur pour son action",
+          "questionEn": "",
+          "options": [
+            "1,2",
+            "2,5",
+            "1,2,3",
+            "4,5",
+            "3,5"
+          ],
+          "optionsFr": [
+            "1,2",
+            "2,5",
+            "1,2,3",
+            "4,5",
+            "3,5"
+          ],
+          "optionsEn": [
+            "1,2",
+            "2,5",
+            "1,2,3",
+            "4,5",
+            "3,5"
+          ],
+          "correctIndex": 4,
+          "explanation": "الإنزيمات السكرية تفرز نشطة، والإنزيمات تفرزها خلايا الأسيني وليس القنوات، والإنتيروكيناز ينشط التريبسين فقط الذي ينشط بدوره البقية.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 24,
+          "lessonQuote": "La trypsine... est une endopeptidase ... la lipase pancréatique... nécessite la présence d'un cofacteur: la colipase"
+        },
+        {
+          "id": "physiology_q61",
+          "question": "",
+          "questionFr": "Les sels qui composent la sécrétion biliaire :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sont des molécules ayant pour origine le cholestérol",
+            "sont sécrétés à raison de 74%",
+            "sont repris par le cycle entéro-hépatique",
+            "ont un rôle émulsifiant des graisses alimentaires",
+            "toutes les propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "synthétisées par les hépatocytes à partir du cholestérol ... représentent 70 à 75% des lipides biliaires ... Le foie récupère ainsi 95% des sels biliaires... cycle entérohépatique"
+        },
+        {
+          "id": "physiology_q62",
+          "question": "",
+          "questionFr": "Les enzymes protéolytiques de la sécrétion pancréatique sont :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sécrétées sous forme active",
+            "toutes des endopeptidases",
+            "toutes des zymogènes activées par l'entérokinase intestinale",
+            "produites par les cellules canalaires pancréatiques",
+            "diminuées par l'arrivée des lipides dans le duodénum"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "الأدق في المعنى الفيزيولوجي العام: تنشط عبر شلال يبدأ بإنزيم الإنتيروكيناز المعوي.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 23,
+          "lessonQuote": "sécrétées sous forme de pro-enzymes inactives (zymogènes)... le trypsinogène est activé en trypsine par l'entérokinase intestinale, la trypsine active ensuite les autres proenzymes"
+        },
+        {
+          "id": "physiology_q63",
+          "question": "",
+          "questionFr": "La sécrétion pancréatique répond à toutes ces propositions sauf une laquelle :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "C'est une sécrétion alcaline",
+            "caractérisée par son capital enzymatique",
+            "ses enzymes amylolytiques sont sécrétées sous forme active",
+            "est rythmée par les repas",
+            "voit son débit réduit par la sécrétine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 28,
+          "lessonQuote": "La sécrétine... est le plus puissant agent stimulant de la sécrétion pancréatique d'eau et de bicarbonates (donc elle augmente son débit et ne le réduit pas"
+        },
+        {
+          "id": "physiology_q64",
+          "question": "",
+          "questionFr": "La sécrétine :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "stimule la sécrétion bicarbonatée",
+            "est sécrétée par les cellules S duodénales",
+            "est sécrétée en réponse à l'arrivée d'un chyme acide dans le duodénum",
+            "stimule la sécrétion biliaire",
+            "toutes ces réponses sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 15,
+          "lessonQuote": "La sécrétine : hormone sécrétée par les cellules S... en réponse à l'acidité... stimulant de la sécrétion pancréatique d’eau et de bicarbonates... La sécrétine stimule la sécrétion biliaire"
+        },
+        {
+          "id": "physiology_q73",
+          "question": "",
+          "questionFr": "A propos de la sécrétion biliaire : 1/ elle représente le produit exocrine du pancréas 2/ son rôle principal est de favoriser l'absorption des graisses alimentaires 3/ elle est composée de nombreuses enzymes 4/ c'est une sécrétion permanente qui est de même rythmée par les repas",
+          "questionEn": "",
+          "options": [
+            "1,2",
+            "1,3",
+            "2,3",
+            "3,4",
+            "2,4"
+          ],
+          "optionsFr": [
+            "1,2",
+            "1,3",
+            "2,3",
+            "3,4",
+            "2,4"
+          ],
+          "optionsEn": [
+            "1,2",
+            "1,3",
+            "2,3",
+            "3,4",
+            "2,4"
+          ],
+          "correctIndex": 4,
+          "explanation": "الصفراء خالية من الإنزيمات الهاضمة وهي إفراز كبدي وليس بنكرياسياً.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "La bile est le produit de la sécrétion exocrine du foie... son rôle principal est de favoriser l'absorption des graisses alimentaires... La sécrétion de la bile par le foie est continue mais son excrétion dans le duodénum est intermittente rythmée par les repas"
+        },
+        {
+          "id": "physiology_q74",
+          "question": "",
+          "questionFr": "Les sels biliaires composant la bile : 1/ sont des molécules synthétisées à partir du cholestérol 2/ représentent 20% des lipides biliaires 3/ ont un rôle émulsifiant permettant l'action de la lipase 4/ subissent un cycle entérohépatique",
+          "questionEn": "",
+          "options": [
+            "1, 2, 3",
+            "2, 3, 4",
+            "1, 3",
+            "1, 3, 4",
+            "2, 3"
+          ],
+          "optionsFr": [
+            "1, 2, 3",
+            "2, 3, 4",
+            "1, 3",
+            "1, 3, 4",
+            "2, 3"
+          ],
+          "optionsEn": [
+            "1, 2, 3",
+            "2, 3, 4",
+            "1, 3",
+            "1, 3, 4",
+            "2, 3"
+          ],
+          "correctIndex": 3,
+          "explanation": "نسبتها 70-75% من ليبيدات الصفراء وليس 20%؛ فالـ 20% مخصصة للفوسفوليبيدات.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "Les sels biliaires sont des molécules synthétisées par les hépatocytes à partir du cholestérol ... rôle émulsifiant permettant l'action de la lipase ... Le foie récupère ainsi 95% des sels biliaires... cycle entérohépatique"
+        },
+        {
+          "id": "physiology_q75",
+          "question": "",
+          "questionFr": "Les enzymes protéolytiques composant le suc pancréatique : 1/ sont des protéines sécrétées sous forme inactive 2/ la trypsine et la chymotrypsine sont des exopeptidases 3/ le trypsinogène est activé en trypsine par l'entérokinase 4/ voient leur sécrétion augmentée par la sécrétine",
+          "questionEn": "",
+          "options": [
+            "1, 2",
+            "1, 3",
+            "2, 3",
+            "3, 4",
+            "2, 3, 4"
+          ],
+          "optionsFr": [
+            "1, 2",
+            "1, 3",
+            "2, 3",
+            "3, 4",
+            "2, 3, 4"
+          ],
+          "optionsEn": [
+            "1, 2",
+            "1, 3",
+            "2, 3",
+            "3, 4",
+            "2, 3, 4"
+          ],
+          "correctIndex": 1,
+          "explanation": "التريبسين والكيموتريبسين هما Endopeptidases وليسا Exopeptidases، والإفراز الإنزيمي تحفزه CCK وليس السكريتين.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 23,
+          "lessonQuote": "Les enzymes protéolytiques sont sécrétées sous forme de précurseurs inactifs (zymogènes ... Le trypsinogène est activé en trypsine par une enzyme de la bordure en brosse : l'entérokinase"
+        },
+        {
+          "id": "physiology_q79",
+          "question": "",
+          "questionFr": "Les enzymes pancréatiques protéolytiques sont : 1/ élaborées par les cellules canalaires 2/ des endopeptidases 3/ transformées en enzymes actives par l'entérokinase 4/ synthétisées d'emblée sous forme active",
+          "questionEn": "",
+          "options": [
+            "1, 2",
+            "3, 4",
+            "3 (أو 3+2)",
+            "1, 2, 3",
+            "2, 3, 4"
+          ],
+          "optionsFr": [
+            "1, 2",
+            "3, 4",
+            "3 (أو 3+2)",
+            "1, 2, 3",
+            "2, 3, 4"
+          ],
+          "optionsEn": [
+            "1, 2",
+            "3, 4",
+            "3 (أو 3+2)",
+            "1, 2, 3",
+            "2, 3, 4"
+          ],
+          "correctIndex": 2,
+          "explanation": "الإنزيمات تفرزها خلايا الأسيني وليس القنوات، وتفرز غير نشطة، وتضم إندوببتيداز وإكسوببتيداز معاً. الإجابة C أو العبارة 3 دقيقة في مسار التنشيط.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 23,
+          "lessonQuote": "Le trypsinogène est activé en trypsine par l'entérokinase intestinale, puis la trypsine active les autres proenzymes"
+        }
+      ]
+    },
+    {
+      "id": "physiology_lesson4",
+      "title": "",
+      "titleFr": "La physiologie intestinale I",
+      "titleEn": "",
+      "questions": [
+        {
+          "id": "physiology_q8",
+          "question": "",
+          "questionFr": "La digestion des protéines :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "commence dès la mastication",
+            "nécessite la présence de la pepsine sécrétée sous forme active",
+            "est achevée par les peptidases intestinales",
+            "a comme produit final, des acides aminés uniquement",
+            "toutes les propositions sont justes."
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "البيبسين يفرز غير نشط، والناتج النهائي يشمل أحماضاً أمينية وببتيدات ثنائية وثلاثية (وليس أحماضاً أمينية فقط).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 15,
+          "lessonQuote": "Le relais est ensuite pris par les peptidases entérocytaires localisées dans la bordure en brosse mais surtout en intra-entérocytaire... aboutit à un mélange d’AA et de di et tri peptides"
+        },
+        {
+          "id": "physiology_q9",
+          "question": "",
+          "questionFr": "La vitamine B12 : (cocher la réponse fausse)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est une vitamine d'origine animale",
+            "peut être synthétisée par le microbiote intestinal",
+            "est une vitamine indispensable à l'érythropoïèse",
+            "est absorbée au niveau duodénal",
+            "nécessite du FI pour son absorption"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "الامتصاص يتم في اللفائفي (Iléon) وليس في العفج (Duodénum).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "Le complexe vit B12 –FI sera absorbé dans l’iléon par un récepteur spécifique"
+        },
+        {
+          "id": "physiology_q21",
+          "question": "",
+          "questionFr": "La digestion de l'amidon : 1/ nécessite l'insalivation de l'amylase salivaire et gastrique 2/ est achevée par l'action des oligosacarides et l'enterosyte 3/ a comme produit finale le glucose dont l'absorption se fait par transport facilité au niveau apical 4/ fait intervenir le GLUT2 qui transfert le glucose dans la circulation lymphatique",
+          "questionEn": "",
+          "options": [
+            "1,2,3",
+            "2,3",
+            "3,4",
+            "2",
+            "1,4"
+          ],
+          "optionsFr": [
+            "1,2,3",
+            "2,3",
+            "3,4",
+            "2",
+            "1,4"
+          ],
+          "optionsEn": [
+            "1,2,3",
+            "2,3",
+            "3,4",
+            "2",
+            "1,4"
+          ],
+          "correctIndex": 3,
+          "explanation": "لا توجد أميلاز معدية، وامتصاص الغلوكوز في القطب القمي يتم بنقل نشط عبر SGLUT1 وليس انتشاراً ميسراً، والـ GLUT2 ينقله إلى الشعيرات الدموية (Porte) وليس اللمفاوية. العبارة 2 فقط صحيحة.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 9,
+          "lessonQuote": "2. la digestion intestinale par les oligosaccharidases de l’entérocyte... La saccharase isomaltase est la principale enzyme de la bordure en brosse"
+        },
+        {
+          "id": "physiology_q22",
+          "question": "",
+          "questionFr": "Au cours de l'absorption des glucides alimentaires :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "le glucose franchit la membrane apicale par le GLUT2",
+            "le galactose franchit la membrane basale par le GLUT5",
+            "le fructose nécessite pour son absorption l'intervention du Na+",
+            "le glucose et le galactose sont absorbés via les mêmes transporteurs",
+            "toutes ces propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "كلاهما يمتص عبر نفس الناقل في الغشاء القمي وهو SGLUT1، بينما الفركتوز يدخل عبر GLUT5 دون صوديوم.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 12,
+          "lessonQuote": "Le glucose et le galactose franchissent le pôle apical de la cellule intestinale par l’intermédiaire d’une protéine de cotransport 'le symport Na+ glucose ou SGLUT1'"
+        },
+        {
+          "id": "physiology_q36",
+          "question": "",
+          "questionFr": "L'absorption intestinale du glucose :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "a lieu exclusivement dans le duodénum",
+            "nécessite la présence du GLUT 2 sur la membrane apicale de l'entérocyte",
+            "est un transport passif nécessitant la présence du GLUT5 au niveau basolatéral de l'entérocyte",
+            "est un transport actif nécessitant la présence du SGLUT1 sur la membrane apicale de l'entérocyte",
+            "permet à celui-ci de rejoindre le compartiment lymphatique via le GLUT2"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 12,
+          "lessonQuote": "Le glucose et le galactose franchissent le pôle apical de la cellule intestinale par l’intermédiaire d’une protéine de cotransport 'le symport Na+ glucose ou SGLUT1'"
+        },
+        {
+          "id": "physiology_q37",
+          "question": "",
+          "questionFr": "La digestion des triglycérides alimentaires : 1/ nécessite une émulsification préalable par l'effet combiné de la motricité gastrique et des sels biliaires 2/ commence dans la cavité buccale 3/ requière la présence de la lipase aidée par son cofacteur, la colipase 4/ aboutit à la formation des micelles",
+          "questionEn": "",
+          "options": [
+            "1,2",
+            "2,3",
+            "1,3,4",
+            "2,4",
+            "1,2,3,4"
+          ],
+          "optionsFr": [
+            "1,2",
+            "2,3",
+            "1,3,4",
+            "2,4",
+            "1,2,3,4"
+          ],
+          "optionsEn": [
+            "1,2",
+            "2,3",
+            "1,3,4",
+            "2,4",
+            "1,2,3,4"
+          ],
+          "correctIndex": 2,
+          "explanation": "العبارة 2 خاطئة لأن الهضم يبدأ في المعدة بواسطة الليباز المعدي وليس في الفم.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 20,
+          "lessonQuote": "La motricité gastrique permet l'émulsification des lipides... Dans le grêle, les sels biliaires permettent une émulsification plus fine ... La lipase pancréatique transforme les TG... en présence d’un cofacteur la colipase ... se transforment en particules plus fines... appelées micelles ... l'hydrolyse des lipides commence donc dans l'estomac"
+        },
+        {
+          "id": "physiology_q51",
+          "question": "",
+          "questionFr": "L'absorption intestinale du glucose :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "a lieu exclusivement dans le jéjunum",
+            "nécessite la présence du GLUT 5 sur la membrane apicale de l'entérocyte",
+            "est un transport passif nécessitant la présence du GLUT4 au niveau basolatéral de l'entérocyte",
+            "est un transport actif nécessitant la présence du sodium pour passer la membrane apicale de l'entérocyte",
+            "permet à celui-ci de rejoindre le compartiment lymphatique via le GLUT2"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 12,
+          "lessonQuote": "Le glucose et le galactose franchissent le pôle apical de la cellule intestinale par l’intermédiaire d’une protéine de cotransport 'le symport Na+ glucose ou SGLUT1' (transport actif secondaire"
+        },
+        {
+          "id": "physiology_q52",
+          "question": "",
+          "questionFr": "La digestion des triglycérides alimentaires : 1/ nécessite une émulsification préalable par l'effet combiné de la motricité gastrique et des sels biliaires 2/ commence dans la cavité gastrique 3/ requière la présence de la lipase aidée par son cofacteur, la colipase 4/ aboutit à la formation des micelles",
+          "questionEn": "",
+          "options": [
+            "1,2",
+            "2,3",
+            "1,3,4",
+            "2,4",
+            "1,2,3,4"
+          ],
+          "optionsFr": [
+            "1,2",
+            "2,3",
+            "1,3,4",
+            "2,4",
+            "1,2,3,4"
+          ],
+          "optionsEn": [
+            "1,2",
+            "2,3",
+            "1,3,4",
+            "2,4",
+            "1,2,3,4"
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 20,
+          "lessonQuote": "La motricité gastrique permet l'émulsification... dans le grêle les sels biliaires permettent une émulsification plus fine ... L'hydrolyse des lipides commence dans l'estomac ... La lipase... en présence d'un cofacteur la colipase ... aboutit à la formation des micelles"
+        },
+        {
+          "id": "physiology_q65",
+          "question": "",
+          "questionFr": "A propos de l'absorption des glucides :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "le glucose franchit la membrane apicale par diffusion facilitée",
+            "le GLUT 5 est une protéine spécifique au galactose",
+            "le glucose et le galactose quittent l'entérocyte par le GLUT 2",
+            "le GLUT 1 assure un transport actif",
+            "les sucres simples gagnent la circulation lymphatique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 13,
+          "lessonQuote": "Le glucose, le galactose et le fructose quittent l’entérocyte au niveau du pôle baso-latéral par diffusion facilitée faisant intervenir un même transporteur le GLUT 2"
+        },
+        {
+          "id": "physiology_q68",
+          "question": "",
+          "questionFr": "A propos de la digestion des glucides :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "la digestion de l'amidon est initiée dans l'estomac par l'acidité gastrique",
+            "l'alpha amylase transforme l'amidon en glucose",
+            "la saccharase-isomaltase est responsable de la digestion de 75% du maltose",
+            "la lactase hydrolyse le lactose en galactose et fructose",
+            "toutes ces propositions sont fausses"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "هضم النشا يبدأ في الفم وليس المعدة، والألفا أميلاز تحوله إلى مالتوز ودكسترين وليس غلوكوزاً حراً، واللاكتاز يحلل اللاكتوز إلى غلوكوز وغالاكتوز (وليس فركتوز).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 8,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q69",
+          "question": "",
+          "questionFr": "L'absorption des protéines :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "peut se faire sous forme d'acides aminés",
+            "peut se faire sous forme de dipeptides",
+            "les acides aminés sont absorbés par co-transport sodium dépendant",
+            "le Pept 1 est un transporteur tertiaire",
+            "toutes les propositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 16,
+          "lessonQuote": "L’absorption des acides aminés libres se fait par des systèmes de cotransport Na+-dépendants... les di et tripeptides sont absorbés par le transporteur PepT1 couplé au gradient de protons H+. 💡"
+        },
+        {
+          "id": "physiology_q81",
+          "question": "",
+          "questionFr": "Le site d'absorption de la vitamine B12 est :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "duodénum",
+            "jéjunum",
+            "iléon",
+            "côlon",
+            "duodénum et jéjunum"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 29,
+          "lessonQuote": "Le complexe vit B12 –FI sera absorbé dans l’iléon par un récepteur spécifique"
+        },
+        {
+          "id": "physiology_q82",
+          "question": "",
+          "questionFr": "Le fer a comme transporteur sanguin :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "la transferrine",
+            "la ferritine",
+            "la céruleoplasmine",
+            "une métallothionine",
+            "la transcobalamine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "الفيريتين هو بروتين التخزين داخل الخلايا، بينما الترانسفيرين هو ناقل الحديد في الدم.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 32,
+          "lessonQuote": "Dans la circulation sanguine, le fer ferrique (Fe3+) se lie à une protéine de transport spécifique : la transferrine"
+        },
+        {
+          "id": "physiology_q83",
+          "question": "",
+          "questionFr": "Chez un individu qui se nourrit exclusivement de protéines d'origine animale, il se peut qu'il développe une carence vitaminique, laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "L'acide pantothénique",
+            "La thiamine",
+            "L'acide ascorbique (Vitamine C)",
+            "La niacine",
+            "La cobalamine"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "حمض الأسكوربيك (فيتامين C) يتواجد حصراً في المصادر النباتية (الحمضيات والخضار الطازجة) ويغيب تماماً عن اللحوم والمصادر الحيوانية، بخلاف فيتامين B12 المتوفر بكثرة في البروتين الحيواني.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 28,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q84",
+          "question": "",
+          "questionFr": "L'absorption du fer dans l'intestin est augmentée dans chacune des circonstances suivantes, sauf une, laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "Un régime alimentaire contenant une proportion élevée de fer sous forme hème que sous la forme non hème",
+            "Une certaine quantité d'acide ascorbique est prise par voie orale en même temps que le fer non hème",
+            "En cas d'hémorragie importante",
+            "En cas d'un exercice musculaire intensif",
+            "Le fer d'origine alimentaire sous la forme non hème se trouve à l'état ferreux"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "امتصاص الحديد يزداد بحاجة الجسم كحالات النزف ونقص الحديد، وبوجود فيتامين C الذي يرجع الحديد إلى الحالة الثنائية القابلة للامتصاص (Fe2+)، وبوجود الحديد الهيمي سريع الامتصاص؛ بينما الجهد العضلي بذاته لا يعد عاملاً فيزيولوجياً مباشراً يزيد كفاءة الامتصاص المعوي للحديد.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 31,
+          "lessonQuote": null
+        }
+      ]
+    },
+    {
+      "id": "physiology_lesson5",
+      "title": "",
+      "titleFr": "La physiologie intestinale II",
+      "titleEn": "",
+      "questions": [
+        {
+          "id": "physiology_q10",
+          "question": "",
+          "questionFr": "Le péristaltisme : (cocher la réponse fausse)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est composé par des ondes phasiques",
+            "est initié par la déglutition s'il est primaire",
+            "est le mouvement propulsif de base du tube digestif",
+            "est influencé par la nature du bolus",
+            "sert à mélanger les aliments avec les secrétions digestives"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "Les contractions péristaltiques: ondes propagées... servent à propulser le contenu de l’intestin grêle... Attention – à ne pas confondre la segmentation avec le péristaltisme! (La segmentation sert à malaxer/mélanger"
+        },
+        {
+          "id": "physiology_q11",
+          "question": "",
+          "questionFr": "Le complexe moteur migrant (CMM) :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sert à vider l'intestin grêle",
+            "se compose de deux phases",
+            "sa deuxième phase est une période d'activité régulière",
+            "se déroule en période digestive",
+            "dure plus de 120 min"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "يتكون من 3 مراحل، مدته من 90 إلى 120 دقيقة، ويحدث أثناء فترة ما بين الوجبات (interdigestive).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 6,
+          "lessonQuote": "Du point de vue fonctionnel, le CMM permet de vider l’intestin grêle des résidus alimentaires et d’éviter sa colonisation par des bactéries coliques"
+        },
+        {
+          "id": "physiology_q12",
+          "question": "",
+          "questionFr": "Les mouvements de segmentation (cocher la réponse fausse) :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "servent à propulser le contenu intestinal",
+            "sont très intenses au moment des repas",
+            "servent à malaxer le contenu intestinal",
+            "sont des ondes non propagées",
+            "sont déclenchés par le système nerveux parasympathique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "Les contractions de segmentation: ondes non propagées: elles servent à malaxer... produit un malaxage mais pas de mouvements net en avant du chyme"
+        },
+        {
+          "id": "physiology_q13",
+          "question": "",
+          "questionFr": "A propos de la motricité-recto anale :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "elle est soumise à un contrôle hormonal",
+            "elle est assurée par deux sphincters interne et externe",
+            "le sphincter interne est composé d'une musculature striée",
+            "le sphincter externe est involontaire",
+            "tous ses prositions sont justes"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 24,
+          "lessonQuote": "La motricité recto anale est responsable des phénomènes de continence et de défécation... assurée par le sphincter interne lisse et le sphincter externe strié sous contrôle volontaire"
+        },
+        {
+          "id": "physiology_q23",
+          "question": "",
+          "questionFr": "A propos des ondes phasiques au niveau de l'intestin grêle : 1/ sont observées en période inter digestive 2/ permettent la progression du contenu intestinal 3/ les péristaltiques sont des ondes propagées 4/ les ondes de segmentation assurent le malaxage du contenu intestinal",
+          "questionEn": "",
+          "options": [
+            "2,4",
+            "1,2,3",
+            "3,4",
+            "2,3",
+            "1,2,4"
+          ],
+          "optionsFr": [
+            "2,4",
+            "1,2,3",
+            "3,4",
+            "2,3",
+            "1,2,4"
+          ],
+          "optionsEn": [
+            "2,4",
+            "1,2,3",
+            "3,4",
+            "2,3",
+            "1,2,4"
+          ],
+          "correctIndex": 2,
+          "explanation": "الإجابة (3+4)، أو (2+3+4) في حال شملت التمعج.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 4,
+          "lessonQuote": "Les ondes phasiques: elles provoquent une augmentation de pression à début et à fin nets: le péristaltisme, la segmentation ... Les contractions de segmentation: ondes non propagées: elles servent à malaxer ... Les contractions péristaltiques: ondes propagées... servent à propulser"
+        },
+        {
+          "id": "physiology_q24",
+          "question": "",
+          "questionFr": "Le gros intestin assure toutes ces fonctions sauf une laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "la réabsorption de l'eau et du sodium par sa partie proximale",
+            "l'hydrolyse des protéines endogènes par ses peptidases bactériennes",
+            "l'hydrolyse des glucides non digestibles",
+            "la synthèse de la vitamine K par sa flore microbienne",
+            "l'absorption des vitamines liposolubles"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 4,
+          "explanation": "أما الفيتامينات الذوابة في الدسم فتمتص في المعي الدقيق بالانتشار السلبي مع المذيلات.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 16,
+          "lessonQuote": "Comme l’essentiel de la digestion et de l’absorption ont lieu dans l’intestin grêle... Il possède une capacité de réabsorption de l’eau et des électrolytes... rôle nutritionnel: synthèse de la vit K... hydrolyse des protéines endogènes... hydrolyse des glucides non digestibles"
+        },
+        {
+          "id": "physiology_q25",
+          "question": "",
+          "questionFr": "La motricité recto-anale est : 1/ responsable des phénomènes de continence et de défécation 2/ soumise à un contrôle nerveux hautement intégré 3/ assurée par l'épaississement de la musculature lisse formant le sphincter externe de l'anus 4/ régit uniquement par la volonté",
+          "questionEn": "",
+          "options": [
+            "1,2",
+            "1,2,3",
+            "2,3",
+            "3,4",
+            "2,3,4"
+          ],
+          "optionsFr": [
+            "1,2",
+            "1,2,3",
+            "2,3",
+            "3,4",
+            "2,3,4"
+          ],
+          "optionsEn": [
+            "1,2",
+            "1,2,3",
+            "2,3",
+            "3,4",
+            "2,3,4"
+          ],
+          "correctIndex": 0,
+          "explanation": "المصرة الخارجية عضل مخطط إرادي وليست ملساء، والوظيفة ليست إرادية فقط بل انعكاسية (لاإرادية) أيضاً.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 24,
+          "lessonQuote": "La motricité recto anale est responsable des phénomènes de continence et de défécation. Cette motricité est soumise à un contrôle nerveux hautement intégré"
+        },
+        {
+          "id": "physiology_q35",
+          "question": "",
+          "questionFr": "La motricité de l'estomac (Le complexe moteur migrant - CMM) : (cocher la réponse fausse)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sert à vider le grêle",
+            "se déroule en période digestive",
+            "se compose de trois phases",
+            "parcoure le grêle en 90 à 120 min",
+            "prend fin à la valvule iléo-caecale"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "A. EN PÉRIODE INTER DIGESTIVE... Ce phénomène appelé complexe moteur migrant (CMM) débute au niveau du pace maker gastrique... Lors de la période digestive le déroulement du CMM est immédiatement interrompu"
+        },
+        {
+          "id": "physiology_q38",
+          "question": "",
+          "questionFr": "Toutes les fonctions suivantes sont assurées par la flore microbienne colique sauf une laquelle ?",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "la production de la vitamine K",
+            "l'acidification du contenu permettant l'absorption du Ca++ et du Mg++",
+            "l'absorption du Na+ et de l'eau sous l'effet de l'aldostérone",
+            "la production d'acides gras volatils à partir de résidus glucidiques",
+            "la production de l'ammoniac"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 2,
+          "explanation": "امتصاص الماء والصوديوم بتأثير الألدوستيرون هو وظيفة خلوية لظهارة القولون (Cellules épithéliales coliques) وليس من وظائف الفلورا البكتيرية المعوية (التي تقوم بالتخمير، تركيب فيتامين K، إنتاج الأمونياك والأحماض الدهنية الطيارة).",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 18,
+          "lessonQuote": null
+        },
+        {
+          "id": "physiology_q39",
+          "question": "",
+          "questionFr": "Le gros intestin :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est le siège de complexes migrants moteurs",
+            "est le siège d'ondes péristaltiques et segmentaires",
+            "hydrate les matières avant leur évacuation",
+            "assure l'échange du Na+ avec le K+ régulé par l'ADH",
+            "est dépourvu de toute activité métabolique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 1,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 20,
+          "lessonQuote": "Le repas provoque une activation de la motricité colique pendant environ 2 h, cette activation porte à la fois sur les mouvements segmentaires et péristaltiques"
+        },
+        {
+          "id": "physiology_q53",
+          "question": "",
+          "questionFr": "Les mouvements de segmentation au niveau du grêle :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "sont des ondes propagées",
+            "servent à propulser le contenu intestinal",
+            "sont très intenses entres les repas",
+            "sont accentués par le système nerveux parasympathique",
+            "sont des ondes toniques a début et fin nets"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "حركات التقطيع هي موجات غير ممتدة (Non propagées) تهدف للخلط، والخلط يقل بين الوجبات ويزداد بعدها.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "La stimulation parasympathique augmente la contraction du muscle lisse intestinal"
+        },
+        {
+          "id": "physiology_q54",
+          "question": "",
+          "questionFr": "La flore microbienne du colon assure les fonctions suivantes : 1/ la synthèse de la vitamine K 2/ l'absorption du zinc et du calcium par acidification du milieu 3/ la production d'amines volatiles mitogènes par décarboxylation 4/ l'absorption du sodium et de l'eau sous l'effet de l'aldostérone 5/ la production d'AG volatiles à partir de résidus lipidique",
+          "questionEn": "",
+          "options": [
+            "1,2",
+            "1,2,3",
+            "2,3",
+            "1,5",
+            "2,4,5"
+          ],
+          "optionsFr": [
+            "1,2",
+            "1,2,3",
+            "2,3",
+            "1,5",
+            "2,4,5"
+          ],
+          "optionsEn": [
+            "1,2",
+            "1,2,3",
+            "2,3",
+            "1,5",
+            "2,4,5"
+          ],
+          "correctIndex": 1,
+          "explanation": "امتصاص الماء والصوديوم بالألدوستيرون وظيفة الخلايا الظهارية وليس البكتيريا، والأحماض الدهنية الطيارة تنتج من تخمير السكريات وليس الدسم.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 18,
+          "lessonQuote": "1- rôle nutritionnel tel que la synthèse de la vitamine K; l’acidification du contenu colique et absorption du calcium, magnésium et zinc. 2- décarboxylés avec production d’amines volatiles mitogènes"
+        },
+        {
+          "id": "physiology_q76",
+          "question": "",
+          "questionFr": "Le complexe moteur migrant (CMM) : 1/ débute au niveau du pace maker gastrique et propage jusqu'à l'anus 2/ s'observe en période inter digestive 3/ se caractérise par une activité régulière durant sa phase II 4/ se déclenche en réponse à des pics de motiline 5/ s'interrompe au cours des périodes digestives",
+          "questionEn": "",
+          "options": [
+            "1, 2, 4",
+            "2, 3, 4",
+            "2, 5",
+            "2, 4, 5",
+            "1, 2, 5"
+          ],
+          "optionsFr": [
+            "1, 2, 4",
+            "2, 3, 4",
+            "2, 5",
+            "2, 4, 5",
+            "1, 2, 5"
+          ],
+          "optionsEn": [
+            "1, 2, 4",
+            "2, 3, 4",
+            "2, 5",
+            "2, 4, 5",
+            "1, 2, 5"
+          ],
+          "correctIndex": 3,
+          "explanation": "المركب ينتهي عند الدسام الدقاقي الأعوري (Valvule iléo-caecale) ولا يصل للشرج، ومرحلته المنتظمة هي المرحلة II وليست III.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 5,
+          "lessonQuote": "Ce phénomène appelé CMM s'observe en période inter digestive... généré par le SN intrinsèque et par la motiline... Lors de la période digestive le déroulement du CMM est immédiatement interrompu ... Valvule iléo-caecale"
+        },
+        {
+          "id": "physiology_q77",
+          "question": "",
+          "questionFr": "A propos du gros intestin : (cocher la réponse fausse)",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "est le siège de la concentration des matières fécales",
+            "voit sa sécrétion limitée à celle du mucus",
+            "est le siège d'une activité métabolique importante",
+            "se termine par le canal anal doté de deux sphincters, interne volontaire et externe involontaire",
+            "est responsable de la synthèse de la vitamine K par sa flore microbienne"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 3,
+          "explanation": "الخيار D عكس الوظيفة وجعل الداخلي إرادياً والخارجي لاإرادياً.",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 24,
+          "lessonQuote": "assurée par le sphincter interne lisse (involontaire) et le sphincter externe strié (volontaire"
+        },
+        {
+          "id": "physiology_q80",
+          "question": "",
+          "questionFr": "Les mouvements de segmentation au sein de l'intestin grêle :",
+          "questionEn": "",
+          "options": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "optionsFr": [
+            "servent à malaxer le contenu intestinal",
+            "servent à propulser le contenu intestinal",
+            "sont des ondes propagées",
+            "sont très intenses entre les repas",
+            "sont accentués par le système nerveux sympathique"
+          ],
+          "optionsEn": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "correctIndex": 0,
+          "explanation": "",
+          "explanationFr": "",
+          "explanationEn": "",
+          "wrongExplanations": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          "pageNumber": 10,
+          "lessonQuote": "Les contractions de segmentation : ondes non propagées : elles servent à malaxer le contenu de l’intestin grêle... produit un malaxage mais pas de mouvements net en avant du chyme"
+        }
+      ]
+    }
+  ]
+}
